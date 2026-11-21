@@ -93,6 +93,17 @@ The APKs are the same signed builds as on each app's Releases page.
 - **An app's signing key changed:** the update run fails on purpose. Put the new SHA-256 in that app's `AllowedAPKSigningKeys`.
 - **Update now:** Actions → *Update F-Droid repo* → *Run workflow*.
 - **Signing:** the repo index is signed with the key in the `REPO_KEYSTORE_BASE64` and `REPO_KEYSTORE_PASSWORD` secrets and the `REPO_KEY_ALIAS` variable. Never change this key, or users have to re-add the repo.
+- **After every publish** the run checks the live repo the way a store app would: it downloads the signed index from GitHub Pages, checks its signature and fingerprint with the F-Droid tools, waits until it is the index it just signed, and checks that every app is in it and every file it lists is served. A failure there turns the run red even though the publish went through.
+
+### Mirror
+
+A mirror is a second address serving an exact copy of the signed repo. Store apps use it when GitHub Pages can't be reached, and because the index and every APK are checked against the CtrlF-Droid key and the hashes in the index, a mirror can't change anything. The mirror only needs a server you control; it pulls the repo itself, so it needs no GitHub access and no signing key.
+
+1. **On the server** (any Linux machine with Python 3 and Java, which the F-Droid tools use to check the index signature): install Java (`sudo apt install default-jdk-headless`), then the F-Droid tools in their own folder with the same pinned versions the workflow uses: `python3 -m venv ~/ctrlf-mirror && ~/ctrlf-mirror/bin/pip install --require-hashes -r fdroid-requirements.txt` (copy [`.github/fdroid-requirements.txt`](.github/fdroid-requirements.txt) and [`scripts/mirror_sync.py`](scripts/mirror_sync.py) from this repo).
+2. **Sync it once, then every hour** (for example with cron): `~/ctrlf-mirror/bin/python mirror_sync.py "https://voidedkn0x.github.io/CtrlF-Droid/repo?fingerprint=<fingerprint>" /srv/ctrlf-droid`, with the fingerprint from [fingerprint.txt](https://voidedkn0x.github.io/CtrlF-Droid/fingerprint.txt). It checks the index signature, then the SHA-256 of every file, and only then swaps the new copy into `/srv/ctrlf-droid/repo`; if anything is wrong, the mirror keeps its last good copy. The whole repo is about 900 MB.
+3. **Serve `/srv/ctrlf-droid` over HTTPS** with a real certificate, at an address whose path ends in `/fdroid`, so the repo is at `https://<your host>/fdroid/repo/` (F-Droid expects that layout for mirrors). For example in nginx: `location /fdroid/ { alias /srv/ctrlf-droid/; }`.
+4. **Check it** from any machine: `python mirror_sync.py --check "https://<your host>/fdroid/repo?fingerprint=<fingerprint>"`.
+5. **List it in the repo:** create `config/mirrors.yml` in this repo with one line, `- https://<your host>/fdroid`, and push. The next run puts the mirror in the signed index (store apps pick it up on their next refresh) and from then on checks it after every publish, as a warning only, since the mirror syncs on its own schedule. To stop using a mirror, delete the line (or the file); keep the mirror running for a few days after that, until store apps have refreshed.
 
 ## Support
 
