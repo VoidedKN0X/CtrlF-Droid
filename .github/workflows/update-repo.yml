@@ -63,16 +63,20 @@ jobs:
           echo "$bt" >> "$GITHUB_PATH"
           echo "Using apksigner $("$bt/apksigner" --version) from $bt"
 
-      - name: Download and check the latest APK and release notes of every app
+      - name: Download and check the latest APK, two earlier ones and the release notes of every app
         # Fails closed: only "this app has no release yet" (GitHub answers 404) or "its
         # latest release has no .apk" skips an app. Any other error is retried and then
         # stops the run, so a GitHub hiccup can't publish an index with an app missing.
+        # The two releases before the latest stay in the repo so people can roll back;
+        # their APKs go through exactly the same checks, and any failure stops the run too.
         env:
           GH_TOKEN: ${{ github.token }}
+          KEEP_OLDER: "2"
         run: |
           set -euo pipefail
           mkdir -p repo/icons
           cp assets/icon.png repo/icons/icon.png
+          : > "$RUNNER_TEMP/releases.jsonl"
           tries=4
           failed=0
 
@@ -87,6 +91,21 @@ jobs:
               cat "$err" >&2
               if grep -q '(HTTP 404)' "$err"; then
                 return 2
+              fi
+              if [ "$n" -lt "$tries" ]; then
+                echo "Attempt $n of $tries failed; trying again in $((n * 15))s"
+                sleep "$((n * 15))"
+              fi
+            done
+            return 1
+          }
+
+          # Writes the 30 newest releases of repo $1 as a JSON list to file $2. Returns 1 on any error.
+          all_releases() {
+            local n
+            for n in $(seq 1 "$tries"); do
+              if gh api "repos/$1/releases?per_page=30" > "$2"; then
+                return 0
               fi
               if [ "$n" -lt "$tries" ]; then
                 echo "Attempt $n of $tries failed; trying again in $((n * 15))s"
@@ -112,6 +131,42 @@ jobs:
             return 1
           }
 
+          # Downloads, checks and adds every APK of one release of repo $1, described by the
+          # release JSON in file $2. $3 is "latest" or "older" (a rollback copy, which must
+          # have a lower versionCode than the latest). Returns 0 when all were added, 1 when
+          # a check failed, 2 when GitHub couldn't be reached (stop trying other apps).
+          add_release() {
+            local app="$1" release="$2" role="$3" tag expected got apk older=()
+            local dl="$RUNNER_TEMP/dl/${app#*/}"
+            tag=$(jq -r '.tag_name // ""' "$release")
+            expected=$(jq -r '[.assets[]?.name | select(endswith(".apk"))] | length' "$release")
+            if [ -z "$tag" ] || [[ "$tag" == -* ]]; then
+              echo "::error::A release of $app has no usable tag"
+              return 1
+            fi
+            if ! download_apks "$app" "$tag" "$dl"; then
+              echo "::error::Couldn't download the APK of $app $tag after $tries attempts"
+              return 2
+            fi
+            got=$(find "$dl" -maxdepth 1 -type f -name '*.apk' | wc -l)
+            if [ "$got" != "$expected" ]; then
+              echo "::error::Expected $expected APK(s) from release $tag of $app but got $got"
+              return 1
+            fi
+            # The release notes become that version's "What's new" in F-Droid clients.
+            jq -r '.body // ""' "$release" > "$RUNNER_TEMP/notes.md"
+            if [ "$role" = older ]; then
+              older=(--older)
+            fi
+            for apk in "$dl"/*.apk; do
+              # Checks the GitHub digest, package name, source repo and signing certificate,
+              # then moves the APK into repo/ under a safe name.
+              python scripts/add_apk.py "$app" "$apk" "$RUNNER_TEMP/notes.md" repo \
+                --release "$release" --record "$RUNNER_TEMP/releases.jsonl" "${older[@]}" || return 1
+            done
+            return 0
+          }
+
           while read -r app; do
             if ! [[ "$app" =~ ^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$ ]]; then
               echo "::error::Bad line in apps.txt: $app"
@@ -119,7 +174,6 @@ jobs:
               continue
             fi
             echo "::group::$app"
-            dl="$RUNNER_TEMP/dl/${app#*/}"
             release="$RUNNER_TEMP/release.json"
             status=0
             latest_release "$app" "$release" || status=$?
@@ -134,39 +188,43 @@ jobs:
               echo "::endgroup::"
               break  # GitHub is having trouble; don't spend minutes retrying every other app
             fi
-            tag=$(jq -r '.tag_name // ""' "$release")
-            expected=$(jq -r '[.assets[]?.name | select(endswith(".apk"))] | length' "$release")
-            if [ -z "$tag" ] || [[ "$tag" == -* ]]; then
-              echo "::error::The latest release of $app has no usable tag"
-              failed=1
-              echo "::endgroup::"
-              continue
-            fi
-            if [ "$expected" = 0 ]; then
+            if [ "$(jq -r '[.assets[]?.name | select(endswith(".apk"))] | length' "$release")" = 0 ]; then
               echo "::warning::No APK found in the latest release of $app; skipped"
               echo "::endgroup::"
               continue
             fi
-            if ! download_apks "$app" "$tag" "$dl"; then
-              echo "::error::Couldn't download the APK of $app after $tries attempts"
-              failed=1
-              echo "::endgroup::"
-              break
+            status=0
+            add_release "$app" "$release" latest || status=$?
+            if [ "$status" = 2 ]; then failed=1; echo "::endgroup::"; break; fi
+            if [ "$status" != 0 ]; then failed=1; echo "::endgroup::"; continue; fi
+
+            # Rollback copies: the newest $KEEP_OLDER published, non-draft, non-prerelease
+            # releases before the latest one that have an APK.
+            if [ "$KEEP_OLDER" -gt 0 ]; then
+              if ! all_releases "$app" "$RUNNER_TEMP/all-releases.json"; then
+                echo "::error::Couldn't list the releases of $app from GitHub after $tries attempts"
+                failed=1
+                echo "::endgroup::"
+                break
+              fi
+              jq -c --arg tag "$(jq -r '.tag_name' "$release")" --arg pub "$(jq -r '.published_at // ""' "$release")" \
+                 --argjson n "$KEEP_OLDER" '
+                [ .[] | select((.draft | not) and (.prerelease | not) and .tag_name != $tag
+                               and (.published_at // "") != "" and .published_at < $pub
+                               and ([.assets[]?.name | select(endswith(".apk"))] | length) > 0) ]
+                | sort_by(.published_at) | reverse | .[:$n] | .[]' "$RUNNER_TEMP/all-releases.json" \
+                > "$RUNNER_TEMP/older.jsonl"
+              i=0
+              while read -r older_release; do
+                i=$((i + 1))
+                printf '%s\n' "$older_release" > "$RUNNER_TEMP/older-$i.json"
+                echo "Rollback copy $i: $(jq -r '.tag_name' "$RUNNER_TEMP/older-$i.json")"
+                status=0
+                add_release "$app" "$RUNNER_TEMP/older-$i.json" older || status=$?
+                if [ "$status" != 0 ]; then failed=1; break; fi
+              done < "$RUNNER_TEMP/older.jsonl"
+              if [ "$status" = 2 ]; then echo "::endgroup::"; break; fi
             fi
-            got=$(find "$dl" -maxdepth 1 -type f -name '*.apk' | wc -l)
-            if [ "$got" != "$expected" ]; then
-              echo "::error::Expected $expected APK(s) from the latest release of $app but got $got"
-              failed=1
-              echo "::endgroup::"
-              continue
-            fi
-            # The release notes become the app's "What's new" in F-Droid clients.
-            jq -r '.body // ""' "$release" > "$RUNNER_TEMP/notes.md"
-            for apk in "$dl"/*.apk; do
-              # Checks package name, source repo and signing certificate, then
-              # moves the APK into repo/ under a safe name.
-              python scripts/add_apk.py "$app" "$apk" "$RUNNER_TEMP/notes.md" repo || failed=1
-            done
             echo "::endgroup::"
           done < <(grep -v '^#' apps.txt | sed '/^$/d')
           if [ "$failed" != 0 ]; then
@@ -174,6 +232,11 @@ jobs:
             exit 1
           fi
           ls -la repo
+
+      - name: Keep the repo under GitHub Pages' size limit
+        # GitHub Pages sites may be no larger than 1 GB. If the APKs are over 900 MiB,
+        # rollback copies are dropped (oldest first); the latest versions are never touched.
+        run: python scripts/rollback_budget.py repo 900
 
       - name: Check that no published app would go missing
         # Compares the checked APKs with the index that is live right now, before the
@@ -240,7 +303,7 @@ jobs:
         run: python scripts/check_published.py index "$RUNNER_TEMP/published-index-v1.json" repo/index-v1.json
 
       - name: Build the website
-        run: python scripts/build_site.py "$FINGERPRINT"
+        run: python scripts/build_site.py "$FINGERPRINT" "$RUNNER_TEMP/releases.jsonl"
 
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
