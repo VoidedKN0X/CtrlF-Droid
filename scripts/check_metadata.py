@@ -8,9 +8,14 @@ files in this repo and needs nothing but PyYAML (already installed with the
 F-Droid tools). It exits non-zero unless all of these hold:
   * every line in apps.txt is one owner/repo, and no app is listed twice,
   * every metadata/<package>.yml is named after a valid package name, is valid
-    YAML and has the fields the workflow relies on: Name and Summary (one line
-    of text each), SourceCode (https://github.com/<owner>/<repo>) and
-    AllowedAPKSigningKeys (one or more SHA-256 fingerprints),
+    YAML and has the fields the workflow relies on: Name (one line of text),
+    SourceCode (https://github.com/<owner>/<repo>) and AllowedAPKSigningKeys
+    (one or more SHA-256 fingerprints), and no Summary or Description (those
+    would hide every translation),
+  * every listing has its text in metadata/<package>/en-US/summary.txt and
+    description.txt within F-Droid's limits, every other language folder is a
+    real language code, and every screenshot is a real PNG or JPEG of a sane
+    size (see listing.py for the layout),
   * no two listings point at the same SourceCode repo,
   * every app in apps.txt has a listing.
 A listing whose app is not in apps.txt is only a warning: that is how an app is
@@ -22,6 +27,8 @@ import sys
 from pathlib import Path
 
 import yaml
+
+from listing import check_app_folder
 
 REPO_RE = re.compile(r"^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$")
 PACKAGE_RE = re.compile(r"^[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z][A-Za-z0-9_]*)+$")
@@ -67,10 +74,17 @@ def check_listing(meta_file: Path, errors: list):
         errors.append(f"metadata/{name}: expected a list of 'Field: value' lines")
         return None
 
-    for field in ("Name", "Summary"):
-        value = meta.get(field)
-        if not isinstance(value, str) or not value.strip() or "\n" in value.strip():
-            errors.append(f"metadata/{name}: {field} must be one line of text")
+    value = meta.get("Name")
+    if not isinstance(value, str) or not value.strip() or "\n" in value.strip():
+        errors.append(f"metadata/{name}: Name must be one line of text")
+    elif len(value.strip()) > 50:
+        errors.append(f"metadata/{name}: Name is longer than F-Droid's 50 characters")
+    for field in ("Summary", "Description"):
+        if field in meta:
+            errors.append(
+                f"metadata/{name}: move {field} to metadata/{meta_file.stem}/en-US/{field.lower()}.txt. "
+                "In the .yml it would replace the listing in every language, translations included."
+            )
 
     keys = meta.get("AllowedAPKSigningKeys")
     if not isinstance(keys, list) or not keys or not all(SHA256_RE.match(str(k)) for k in keys):
@@ -98,6 +112,7 @@ def main() -> int:
     listings = {}  # SourceCode owner/repo, lower-cased -> listing file name
     files = sorted((root / "metadata").glob("*.yml"))
     for meta_file in files:
+        check_app_folder(root, meta_file.stem, errors, warnings)
         source = check_listing(meta_file, errors)
         if source is None:
             continue
