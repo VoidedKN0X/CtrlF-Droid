@@ -1,0 +1,21 @@
+Ontdek, vraag aan en beheer films en series op je zelfgehoste Seerr-, Jellyseerr- of Overseerr-server.
+
+* Aanmelden met Jellyfin/Emby (Quick Connect), Plex of een Seerr-account
+* Ontdekken met de schuifbalken en filters van de webinterface, plus zoeken
+* Titelpagina's met beoordelingen, cast, collecties, aanbevelingen en een knop Afspelen voor je mediaserver
+* Films en series aanvragen, ook in 4K, met seizoenen kiezen en geavanceerde opties
+* Aanvragen goedkeuren of weigeren met een veegbeweging
+* Meldingen voor je aanvragen en problemen, meteen via ntfy, met Goedkeuren/Weigeren voor beheerders (niet terwijl de app-vergrendeling aan staat)
+* Kalender met wat binnenkort komt, Kijklijst en Profiel
+* Problemen melden, erop reageren en oplossen
+* Volledig beheer: gebruikers, rechten, quota, blokkeerlijst, Radarr/Sonarr, taken en instellingen
+* App-vergrendeling met pincode en vingerafdruk; indeling voor tablets en vouwtelefoons
+* Standaard privé: titels verborgen in meldingen op het vergrendelscherm, geen afbeeldingen van Gravatar of Plex tenzij je ze aanzet, en optioneel verbergen in screenshots
+
+Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan de projecten Seerr, Jellyseerr of Overseerr.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
+
+Open source en openlijk gebouwd: SeerrCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

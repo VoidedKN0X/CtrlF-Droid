@@ -1,0 +1,1 @@
+Eén app voor je eigen Radarr, Sonarr, qBittorrent en de rest

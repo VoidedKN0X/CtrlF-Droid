@@ -1,0 +1,21 @@
+Eén app voor je hele zelfgehoste downloadstack: Radarr, Sonarr, Lidarr, Prowlarr, Bazarr, qBittorrent, autobrr en Cleanuparr.
+
+* Films in Radarr, series in Sonarr en muziek in Lidarr, met zoeken, monitoren, hernoemen en bulkbewerkingen
+* Gezocht: lijsten van ontbrekende items en items onder de cutoff, met zoeken
+* Kalender met komende films, afleveringen en albums
+* Activiteit: wachtrijen met handmatig importeren, qBittorrent-torrents met alle bediening, en geschiedenis
+* Torrents toevoegen via magnetlinks en .torrent-bestanden
+* Bazarr-ondertitels in elke taal voor elke film en aflevering
+* Hulpmiddelen voor Prowlarr, autobrr en Cleanuparr, en systeemstatus met waarschuwingen over schijfruimte
+* Meldingen via ntfy, met de eigen achtergrondcontroles van de app als terugval
+* Widgets voor Binnenkort en Downloads, en een tegel voor de alternatieve snelheidslimieten van qBittorrent
+* Meerdere servers van elk type, elke dienst optioneel, toe te voegen door te plakken of met een QR-code
+* App-vergrendeling met eigen pincode en vingerafdruk, versleutelde API-sleutels, en zelfondertekende certificaten die je vertrouwt op vingerafdruk
+
+Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan een van deze projecten.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
+
+Open source en openlijk gebouwd: ArrCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

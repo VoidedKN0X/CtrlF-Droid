@@ -1,0 +1,16 @@
+Bedient Cardo-motorintercoms (Packtalk, Freecom, Spirit) via Bluetooth, zonder Cardo-account.
+
+* Batterij, firmwareversie, hernoemen
+* Volumes, automatisch volume, EQ, muziek delen, gesproken meldingen en microfooninstellingen
+* FM-radio: afstemmen, zoeken, scannen, voorkeurzenders
+* Intercom koppelen, conferentie, snelkiezen en mesh-groepen
+* Profielen voor alleen, met z'n tweeën en in groep rijden
+* Firmware-updates via Bluetooth (GAIA); de intercom controleert de handtekening van Cardo
+
+Rechten: Bluetooth zoeken (niet gebruikt voor locatie) en verbinden, internet (alleen om firmware te controleren en te downloaden van de updateserver van Cardo, waarbij alleen het model wordt verstuurd), een voorgronddienst en meldingen (tijdens een update), biometrie (app-vergrendeling). Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
+
+Open source en openlijk gebouwd: TalkCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

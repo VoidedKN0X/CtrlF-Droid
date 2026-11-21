@@ -1,0 +1,22 @@
+Je Bambu Lab-printers en filamentspoelen, vanaf je zelfgehoste Bambuddy- en Spoolman-servers.
+
+* Live printerstatus, voortgang en resterende tijd, met temperatuurgrafieken
+* Live camera met volledig scherm, zoom en foto's bewaren
+* Printbediening: pauzeren, hervatten, stoppen, snelheid, licht, ventilatoren, temperaturen, verplaatsen, filament, onderdelen overslaan
+* AMS-sleuven met filament en gekoppelde spoel, en AMS-drogen op units die kunnen drogen
+* Printermeldingen (HMS) met de uitleg van Bambu, en foutdetectie met Obico
+* Wachtrij, bestandsbibliotheek, projecten, slicen op de server en delen om te printen
+* Printarchief met timelapses, statistieken en kosten per maand
+* Spoelvoorraad (Spoolman of die van Bambuddy zelf) met wegen, scannen via QR en NFC en waarschuwingen bij lage voorraad
+* Voortgangsmelding (Live Update op Android 16), controle van de eerste laag en waarschuwingen via polling of ntfy
+* Startschermwidget en snelle-instellingentegel
+* Twee adressen per server (jij kiest welk gebruikt wordt), zelfondertekende certificaten die je vertrouwt op vingerafdruk, back-up van instellingen
+* App-vergrendeling met eigen pincode en vingerafdruk, en privé op het vergrendelscherm
+
+Werkt met Bambuddy, Spoolman of beide. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan Bambu Lab, Bambuddy of Spoolman.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
+
+Open source en openlijk gebouwd: PrintCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

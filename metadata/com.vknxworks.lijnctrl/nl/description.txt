@@ -1,0 +1,26 @@
+Live vertrektijden van bussen en trams van De Lijn in Vlaanderen, gebouwd op de open data van De Lijn met je eigen gratis API-sleutel.
+
+* Je bewaarde haltes en lijnen, elk met de volgende vertrekken, live ververst om de 30 seconden
+* Widget met de volgende vertrekken voor je startscherm, met live tijden, vertragingen en afgeschafte ritten
+* Live tijden op basis van de positie van de bus of tram, aangevuld met de dienstregeling; afgeschafte ritten zijn doorstreept
+* Lijnnummers in de eigen kleuren van De Lijn
+* Haltepagina's met de volgende 30 vertrekken, de lijnen die er stoppen en de storingen en omleidingen van vandaag, en de volledige dienstregeling voor vandaag of de volgende zes dagen
+* Ritpagina's met elke halte van een rit, en lijnpagina's met beide richtingen halte per halte
+* Routeplanner vanaf je locatie, een halte of een adres, met elke Belgische vervoerder (treinen inbegrepen) en live vertragingen, getoond op een kaart; gepland door Transitous zodra je dat aanzet
+* Live bussen en trams op de kaarten, met hun lijnnummer en richting (vereist de gratis GTFS Realtime-sleutel van De Lijn)
+* Naar huis / Naar het werk met één tik, ook als snelkoppelingen in je launcher, een vertrekbord van elke bus die in je buurt vertrekt, en lijnfilters per halte
+* Reisbegeleiding met een melding die zegt wanneer je moet vertrekken, wanneer je bus eraan komt en wanneer je moet uitstappen
+* Waarschuwingen als je bus nog enkele minuten van je halte is, en optioneel als De Lijn een nieuwe storing meldt op je bewaarde haltes of lijnen
+* Haltes zoeken op naam of op het nummer op hun bord, lijnen op nummer, elke halte in een gemeente, en (als je het aanzet) adressen en plaatsen
+* Haltes in de buurt als lijst of op een OpenStreetMap-kaart
+* Storingsberichten in het Engels, Nederlands, Frans of Duits
+* Bewaarde haltes hernoemen en in je eigen volgorde zetten; minuten tot vertrek of kloktijden
+* App-vergrendeling met pincode en vingerafdruk (je API-sleutel blijft versleuteld met de pincode zolang de app vergrendeld is), en Verbergen in screenshots / Verbergen in recente apps
+
+Rechten: internet (de API van De Lijn, kaarttegels van OpenStreetMap en, als je het aanzet, Transitous), netwerkstatus, locatie (alleen terwijl de app open is, voor haltes in de buurt en routes vanaf je locatie), meldingen (waarschuwingen en reisbegeleiding), voorgronddienst (een waarschuwing of reisbegeleiding laten lopen), starten bij opstarten en wakker houden (de widget verversen en storingen controleren) en biometrie (alleen om te ontgrendelen met je vingerafdruk). Geen toestemming voor locatie op de achtergrond, camera, microfoon, contacten of opslag. Vereist een gratis API-sleutel van De Lijn, en Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet gemaakt of goedgekeurd door De Lijn.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps). Haltes in de buurt gebruikt de eigen locatiedienst van Android.
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook, en geen eigen servers. LijnCtrl maakt alleen verbinding met de API van De Lijn (api.delijn.be) met je eigen sleutel, met OpenStreetMap voor kaarttegels, en met Transitous (api.transitous.org) voor routeplanning en adressen zoeken, alleen als je dat aanzet.
+
+Open source en openlijk gebouwd: LijnCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

@@ -1,0 +1,18 @@
+Een klok-app die de klok van je telefoon vervangt: wekkers die betrouwbaar afgaan (ook in Niet storen en na een herstart voor de telefoon ontgrendeld is), een wereldklok, meerdere timers tegelijk en een stopwatch met rondetijden.
+
+* Wekkers die herhalen op de dagen die je kiest of één keer afgaan, met een label, een eigen geluid (of stil) en trillen; sla alleen de volgende keer van een herhalende wekker over, en zie hoe lang het nog duurt tot elke wekker afgaat
+* Betrouwbaar afgaan: de wekkerplanning van Android, wekkervolume door Niet storen heen, over het vergrendelscherm, na een herstart voor je ontgrendelt, en opnieuw ingesteld na een wijziging van tijdzone of klok
+* Wekscherm met Sluimeren en Uitzetten, en de volumeknoppen laten sluimeren. Sluimerduur, hoe lang een wekker afgaat en geleidelijk luider geluid staan in Instellingen; een wekker die stil valt, laat een melding van een gemiste wekker achter
+* Wereldklok met je plaatselijke tijd en datum, de volgende wekker, en de steden die je toevoegt met het verschil met jouw tijd
+* Timers: typ een tijd of tik op een voorinstelling, laat er meerdere tegelijk lopen, pauzeer, voeg een minuut toe, zet terug en geef ze een naam, met een live aftelling in de melding
+* Stopwatch met rondetijden (snelste en traagste gemarkeerd), die in een melding blijft lopen terwijl je andere apps gebruikt
+* "Wekker instellen" en "Timer instellen" vanuit andere apps en assistenten, en het wekkericoon in de statusbalk opent ClockCtrl
+* App-vergrendeling met pincode en vingerafdruk (afgaande wekkers en timers kun je altijd stoppen), en Verbergen in screenshots / Verbergen in recente apps
+
+Rechten: exacte wekkers, starten bij opstarten (om je wekkers na een herstart opnieuw in te stellen), meldingen en schermvullende meldingen (timers, de stopwatch en de afgaande wekker), voorgronddienst (het wekkergeluid afspelen), trillen, wakker houden (terwijl een wekker of timer afgaat) en biometrie (alleen om te ontgrendelen met je vingerafdruk). Geen toestemming voor internet, locatie, contacten, opslag, microfoon of telefoon. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-bibliotheken, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. ClockCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met iets.
+
+Open source en openlijk gebouwd: ClockCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

@@ -1,0 +1,19 @@
+Een agenda-app voor de afspraken in de agendaopslag van je telefoon: agenda's op de telefoon zelf en uit je accounts (DAVx⁵, Exchange en andere die via hun eigen apps synchroniseren). Hij houdt zelf geen kopie van je afspraken bij, dus je accounts blijven synchroniseren zoals voordien.
+
+* Maandweergave met een stip per afspraak onder elke dag, vegen tussen maanden, Vandaag, optioneel weeknummers, en de afspraken van de gekozen dag eronder
+* Agenda met komende afspraken dag per dag en zoeken op titel of plaats, drie maanden vooruit en meer op aanvraag
+* Afspraken met titel, hele dag of begin- en eindtijd, herhaling (dagelijks, wekelijks, maandelijks, jaarlijks; andere herhalingen uit andere apps blijven behouden), agenda, plaats, beschrijving en meerdere herinneringen
+* Eén keer van een herhalende afspraak of de hele reeks wijzigen of verwijderen
+* Details van een afspraak met tijd, agenda, herhaling, plaats (opent in je kaarten-app), beschrijving, herinneringen en de gastenlijst met antwoorden
+* Herinneringen als meldingen met Sluimeren (10 minuten) en Sluiten
+* Elke agenda tonen of verbergen, gegroepeerd per account; agenda's op deze telefoon toevoegen, hernoemen, een andere kleur geven en verwijderen
+* Knoppen "Aan agenda toevoegen", afspraaklinks en "deze dag openen" vanuit widgets en andere apps openen DateCtrl
+* App-vergrendeling met pincode en vingerafdruk, en Verbergen in screenshots / Verbergen in recente apps
+
+Rechten: agenda (lezen, en de wijzigingen die jij maakt opslaan), meldingen (herinneringen) en biometrie (alleen om te ontgrendelen met je vingerafdruk). Geen toestemming voor internet, locatie, contacten, opslag, microfoon of camera. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-bibliotheken, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. DateCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met iets.
+
+Open source en openlijk gebouwd: DateCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

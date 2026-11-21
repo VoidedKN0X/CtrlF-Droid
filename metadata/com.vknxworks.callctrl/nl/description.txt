@@ -1,0 +1,21 @@
+Een volledige telefoonapp die de kiezer en het belscherm van je telefoon vervangt: een toetsenblok met zoeken in je contacten, je belgeschiedenis, je contacten met een nummer, en het scherm voor inkomende en lopende gesprekken. Gesprekken lopen nog altijd via de telefonie van je telefoon zelf, dus je simkaart, de functies van je provider en noodoproepen werken precies zoals voordien.
+
+* Belscherm voor inkomende, uitgaande en wachtende gesprekken, ook op het vergrendelscherm: opnemen, weigeren, weigeren met een sms, dempen, toetstonen, luidspreker, headset en Bluetooth, in de wacht zetten, een gesprek toevoegen, wisselen en samenvoegen tot een groepsgesprek
+* Toetsenblok met letters, en tonen en trillen die je kunt uitzetten, dat je contacten doorzoekt op naam of nummer terwijl je typt. Houd 0 ingedrukt voor +, houd 1 ingedrukt voor je voicemail, en de belknop haalt het laatst gebelde nummer terug
+* Recent met opeenvolgende oproepen gegroepeerd, gemiste oproepen in het rood en een filter Gemist; tik op een oproep om terug te bellen, een bericht te sturen, aan je contacten toe te voegen of daar te openen, te kopiëren, te blokkeren of te verwijderen
+* Contacten met een telefoonnummer, favorieten bovenaan, zoeken, en een keuze van nummer bij contacten met meerdere nummers
+* Meldingen van gemiste oproepen met Terugbellen en Bericht
+* Geblokkeerde nummers: nummers blokkeren en deblokkeren vanuit Recent of Instellingen, met de eigen blokkeerlijst van je telefoon voor oproepen en sms'jes
+* Twee simkaarten: kies de simkaart per oproep als er geen standaard is, en zie op welke simkaart een gesprek loopt
+* Het scherm gaat uit aan je oor, en een lopend gesprek houdt een melding met ophangen terwijl je andere apps gebruikt
+* Telefoonnummerlinks en "Bellen"-knoppen in andere apps openen het toetsenblok van CallCtrl met het nummer al ingevuld
+* App-vergrendeling met pincode en vingerafdruk (inkomende oproepen kun je altijd opnemen), en Verbergen in screenshots / Verbergen in recente apps
+* Werkt op elke Android-ROM als gewone app, zonder root
+
+Rechten: telefoon (bellen en je simkaarten zien), oproeplijst (je geschiedenis tonen en de oproepen die jij kiest verwijderen), contacten (namen, foto's en zoeken), meldingen en schermvullende meldingen (het belscherm en gemiste oproepen), wakker houden (het scherm uitzetten aan je oor) en biometrie (alleen om te ontgrendelen met je vingerafdruk). Geen internettoestemming. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-bibliotheken, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. CallCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met iets.
+
+Open source en openlijk gebouwd: CallCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

@@ -1,0 +1,21 @@
+Leg gedachten, links en to-do's vast op je zelfgehoste Memos-server, alsof je naar jezelf tweet.
+
+* Tijdlijn met vastgezette memo's eerst, en omlaag trekken om te synchroniseren
+* Werkt offline: wijzigingen synchroniseren zodra je server bereikbaar is, zonder iets te verliezen
+* Synchroniseren op de achtergrond volgens een schema, optioneel alleen via wifi of tijdens het laden
+* Gebruik zonder server: een modus alleen op het toestel die je later naar een serveraccount kunt overzetten
+* Editor met opmaak, taken, tags, afbeeldingen, de camera, bijlagen en locatie
+* Markdown zoals Memos het toont, met aantikbare taken en #tags
+* Concepten of automatisch opslaan, vastzetten, delen, archiveren en verwijderen
+* Tags met een heatmap, een tag overal hernoemen of verwijderen, offline zoeken, Verkennen, archief en bijlagen
+* Delen met MemoCtrl, een snelkoppeling Nieuwe memo, en widgets voor Memo's en Herinnering
+* App-vergrendeling met eigen pincode en optioneel ontgrendelen met vingerafdruk
+* Clientcertificaten (mutual TLS), meerdere servers en accounts
+
+Werkt met Memos 0.21 of 0.27 tot 0.31, of zonder server. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
+
+Open source en openlijk gebouwd: MemoCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

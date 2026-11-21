@@ -1,0 +1,21 @@
+Bekijk en controleer je zelfgehoste Frigate NVR-camera's.
+
+* Cameraraster met live snapshots, cameragroepen en badges voor nieuwe waarschuwingen
+* Live beeld met ongeveer één seconde vertraging, met geluid, zoom en beeld-in-beeld
+* Tweerichtingsgesprek op camera's met een luidspreker
+* PTZ-bediening: joystick, zoom, scherpstelling en voorinstellingen
+* Geschiedenis met een nauwkeurige tijdlijn met knijpzoom voor opnames, beweging en waarschuwingen
+* Lijst met gebeurtenissen: veeg om als bekeken te markeren, filter op niet bekeken of waarschuwingen
+* Clips van elke gebeurtenis of elk tijdvak bewaren of delen, en exports op de server (in echte tijd of time-lapse)
+* Waarschuwingsmeldingen per camera en object, van controles op de achtergrond of directe push via je eigen ntfy-server
+* Cameraschakelaars: aan/uit, detectie, opnemen, snapshots, geluidsdetectie, meldingen
+* Systeemstatus: CPU, GPU, geheugen, detectors, FPS per camera en opslag
+* App-vergrendeling met pincode en vingerafdruk, optioneel verbergen in screenshots en recente apps, en zelfondertekende certificaten vastgepind op vingerafdruk
+
+Vereist Frigate 0.14 of nieuwer (go2rtc voor live beeld), en Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan het Frigate-project.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
+
+Open source en openlijk gebouwd: FrigateCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

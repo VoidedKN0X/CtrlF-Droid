@@ -1,0 +1,21 @@
+Beheer je Minecraft-servers op een zelfgehost Crafty Controller 4-paneel.
+
+* Serverlijst met live status, CPU, geheugen, spelers en uptime, en een omroepbericht naar elke draaiende server
+* Starten, herstarten, stoppen en geforceerd afsluiten met een vingerafdrukcontrole en optioneel een aftelling in het spel
+* Live console met zoeken, filters, snelle commando's en naamaanvulling
+* Grafieken met de geschiedenis van CPU, geheugen en spelers
+* server.properties, whitelist, operators, bans en spelersacties
+* Plugins en mods aan- of uitzetten, jars toevoegen of verwijderen
+* Bestandsbrowser met teksteditor, uploaden en uitpakken
+* Back-ups en geplande taken
+* Java- en Bedrock-servers aanmaken, klonen, bijwerken en verwijderen
+* Waarschuwingen bij crashen, stoppen en spelers die binnenkomen of vertrekken, met optioneel directe push vanuit Crafty via ntfy
+* App-vergrendeling met eigen pincode en vingerafdruk, en schakelaars om de app te verbergen in screenshots en recente apps
+
+Vereist Crafty Controller 4.x via HTTPS met een certificaat dat Android vertrouwt (gewone HTTP alleen voor je eigen paneel, na een waarschuwing), en Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan het Crafty Controller-team.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
+
+Open source en openlijk gebouwd: CraftyCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

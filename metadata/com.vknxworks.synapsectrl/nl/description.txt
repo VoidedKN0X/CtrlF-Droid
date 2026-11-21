@@ -1,0 +1,20 @@
+Een beheerapp voor je zelfgehoste Matrix Synapse-server, via de admin-API van Synapse. Het is een beheertool, geen chatclient: om te chatten gebruik je ChatCtrl of een andere Matrix-app.
+
+* Overzicht met gebruikers, ruimtes, media en meldingen, een lijst van wat aandacht vraagt en statuscontroles voor discovery, federatie en gesprekken (MatrixRTC), zonder externe tester
+* Gebruikers: zoeken, filteren en sorteren; gebruikers aanmaken; toestellen, ruimtes, media en snelheidslimieten; wachtwoord resetten, beheerder maken, shadow-ban, schorsen, vergrendelen en deactiveren (met wissen volgens de AVG)
+* Uitnodigingen: registratietokens, en een kant-en-klare uitnodiging om te delen
+* Ruimtes: leden en instellingen, jezelf beheerder van een ruimte maken, blokkeren, in quarantaine plaatsen en verwijderen met live voortgang
+* Media: opslag per gebruiker, gecachte externe media opruimen, oude of grote lokale media verwijderen, quarantaine
+* Meldingen van berichten en gebruikers, federatiebestemmingen met verbinding resetten, en servermededelingen
+* Meldingen van controles op de achtergrond (nieuwe meldingen, mislukte statuscontroles, nieuwe gebruikers, media boven een limiet, onbereikbare servers), met optionele push via ntfy
+* Startschermwidget en app-snelkoppelingen: Nieuwe uitnodiging, Gebruikers, Meldingen
+* Werkt met het LAN-adres van Synapse, zodat de admin-API van het internet kan blijven
+* Meerdere servers, alleen-lezenmodus, getypte bevestiging voor alles wat niet ongedaan kan worden, app-vergrendeling met eigen pincode en vingerafdruk, certificaat-pinning en bescherming tegen screenshots
+
+Vereist een Synapse-server met een serverbeheerdersaccount, en Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
+
+Open source en openlijk gebouwd: SynapseCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

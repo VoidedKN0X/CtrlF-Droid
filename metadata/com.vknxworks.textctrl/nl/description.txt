@@ -1,0 +1,29 @@
+Een sms- en mms-app die de berichtenapp van je telefoon wordt, zonder internettoegang, zonder tracking en zonder iets van Google.
+
+* Sms'jes en mms'jes, die binnenkomen op het moment dat je telefoon ze ontvangt
+* Groepsgesprekken als één groeps-mms, of aparte sms'jes als je dat liever hebt
+* Foto's, video's en bestanden: voeg er tot 5 toe, met foto's verkleind tot de limiet van je provider; ontvangen foto's bekijken, bewaren of delen
+* Contactkaarten: een contact versturen, en een ontvangen contact toevoegen met Aan contacten toevoegen
+* Geplande berichten (houd de verzendknop ingedrukt), ook over een herstart heen, en Verzenden ongedaan maken
+* Reacties die werken met iPhones en Google Berichten via gewone sms
+* Eenmalige codes meteen kopiëren uit het bericht of de melding
+* Meldingen met Beantwoorden en Als gelezen markeren, dempen en geluid per gesprek, en een keuze van wat ze tonen
+* Gesprekken vastzetten, archiveren, dempen, verbergen, blokkeren en verwijderen, als gelezen of ongelezen markeren, en meerdere tegelijk selecteren
+* Veegacties die je zelf kiest, met Ongedaan maken voor archiveren, verwijderen en blokkeren
+* Filters voor ongelezen gesprekken en onbekende afzenders, en je eigen spam- en trefwoordfilters met een map Spam
+* Verborgen gesprekken achter een eigen pincode
+* Zoeken in al je berichten, in die van één persoon, of binnen een gesprek
+* Oude berichten automatisch verwijderen, voor alles of per gesprek
+* Versleutelde back-up en herstel naar een bestand dat je zelf bewaart, en XML-bestanden van SMS Backup & Restore importeren en exporteren
+* Dubbele simkaart met een simkaart per gesprek, optionele ontvangstbevestigingen, opnieuw proberen voor berichten die niet vertrokken, en een teller voor lange berichten
+* Geblokkeerde nummers via de eigen blokkeerlijst van Android, concepten per gesprek, "Dit nummer een bericht sturen" en Delen met TextCtrl vanuit andere apps, en antwoorden met een bericht als je een oproep weigert
+* Je eigen ballonkleur en tekstgrootte, een widget met recente gesprekken, en gesprekslijst en gesprek naast elkaar op tablets en vouwtelefoons
+* App-vergrendeling met pincode en vingerafdruk (concepten blijven versleuteld zolang de app vergrendeld is), en Verbergen in screenshots / Verbergen in recente apps
+
+Rechten: sms'jes versturen, ontvangen en lezen en mms'jes ontvangen (toegekend als je TextCtrl je sms-app maakt), contacten (optioneel, namen en foto's), telefoon (optioneel, je simkaarten en je eigen nummers), meldingen, exacte wekkers en starten bij opstarten (geplande berichten en automatisch verwijderen) en biometrie (alleen om te ontgrendelen met je vingerafdruk). Geen toestemming voor internet of netwerk. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-bibliotheken, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. TextCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met een server. Sms'jes gaan via het mobiele netwerk van je telefoon, en mms'jes worden verstuurd en opgehaald door de eigen mms-dienst van Android bij je provider.
+
+Open source en openlijk gebouwd: TextCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

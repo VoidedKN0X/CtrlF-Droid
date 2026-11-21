@@ -1,0 +1,21 @@
+Een snelle app, gemaakt voor aanraking, voor je eigen AdGuard Home-server: zie wat er geblokkeerd wordt, deblokkeer een site die niet meer werkt, pauzeer de bescherming en houd de toestellen op je netwerk in het oog, vanuit de app, een snelle-instellingentegel, een widget op je startscherm of app-snelkoppelingen.
+
+* Overzicht met een beschermingsschakelaar, pauzeren met aftelling, statistieken, topdomeinen, clients en upstreams
+* Live querylog met zoeken en filters, en elk domein met één tik blokkeren of deblokkeren
+* Blokkeerlijsten, toelatingslijsten, eigen regels, geblokkeerde diensten, DNS-herschrijvingen, veilig browsen, ouderlijk toezicht en veilig zoeken
+* Upstream-DNS-servers met Upstreams testen, en instellingen voor querylog en statistieken
+* Clients met hun eigen instellingen, en een toestel volledig blokkeren
+* Snelle-instellingentegel om de bescherming te pauzeren of weer aan te zetten
+* Startschermwidget met bescherming aan, gepauzeerd (met aftelling) of uit, en de queries en het geblokkeerde aandeel van de laatste 24 uur
+* App-snelkoppelingen: Bescherming pauzeren, Querylog, Querylog doorzoeken, Geblokkeerde queries
+* Meldingen van controles op de achtergrond: bescherming te lang uit of gepauzeerd, onbereikbare servers, filterlijsten die niet meer bijwerken, updates van AdGuard Home, met optionele push via ntfy
+* Meerdere servers, met "op alle servers toepassen"
+* App-vergrendeling met eigen pincode en vingerafdruk, alleen-lezenmodus, bevestiging vóór wijzigingen, certificaat-pinning en bescherming tegen screenshots
+
+Vereist AdGuard Home v0.107.37 of nieuwer, en Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
+
+Open source en openlijk gebouwd: AdCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

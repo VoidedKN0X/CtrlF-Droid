@@ -1,0 +1,22 @@
+Een offline logboek voor alles over je voertuigen: brandstof en verbruik, mengsmering, onderhoud en wanneer het volgende nodig is, onderdelen, mods, temperatuurmetingen en documenten. Eerst gemaakt voor tweetaktscooters, maar het werkt voor elk voertuig.
+
+* Garage met een dashboard per voertuig: kilometerstand, volgend onderhoud, verbruik, kosten per km en knoppen om snel iets toe te voegen
+* Tanklogboek met verbruik tussen volle tanks, kosten per km, uitgaven per maand en per jaar, en grafieken
+* Mengsmeringcalculator voor aan de pomp, ook omgekeerd (voor hoeveel brandstof je olie nog volstaat)
+* Onderhoud met je eigen intervallen in km en tijd (een scooterlijst om mee te beginnen, intervallen leeg), onderhoudsbeurten en een lijst OK / binnenkort / te laat
+* Lokale herinneringen voor onderhoud (op datum, en op km volgens je gemiddeld aantal gereden km) en vervallende documenten
+* Onderdelenvoorraad die volgt wat je gebruikt, modlogboek met foto's van voor en na, en een specificatieblad met je eigen waarden
+* Temperatuurlogboek met grafieken en min/gem/max per opstelling, om veranderingen aan sproeiers of uitlaat te vergelijken
+* Geschiedenis van de kilometerstand en ritten (geen gps), documenten met foto's, notities en totale kosten
+* Back-up naar één bestand (optioneel versleuteld met een wachtwoord) en export naar CSV
+* Startschermwidget en app-snelkoppelingen: Tanken toevoegen, Mengsmeringcalculator, Temperatuurmeting toevoegen
+* km of mijlen, liter of gallon, °C of °F en je eigen munteenheid
+* App-vergrendeling met pincode en vingerafdruk; zolang de app vergrendeld is, tonen de widget en herinneringen geen details
+
+Rechten: meldingen (herinneringen), starten bij opstarten (om de dagelijkse controle opnieuw in te stellen) en biometrie (alleen om te ontgrendelen met je vingerafdruk). Geen toestemming voor internet, camera of opslag. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-bibliotheken, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. RideCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met iets.
+
+Open source en openlijk gebouwd: RideCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.
