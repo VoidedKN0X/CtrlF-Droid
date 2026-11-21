@@ -1,0 +1,26 @@
+Une application de télécommande pour les téléphones Android équipés d'un émetteur infrarouge (IR). Trouvez votre appareil dans la bibliothèque de codes intégrée, choisissez la marque de votre téléviseur ou importez un fichier Flipper Zero, et contrôlez-le depuis votre téléphone. Fonctionne entièrement hors ligne.
+
+* Bibliothèque de plus de 8 500 télécommandes pour téléviseurs, barres de son, projecteurs, climatiseurs, ventilateurs, lampes et plus encore, intégrée à l'application
+* Essayez chaque bouton avant d'enregistrer une télécommande
+* Éteindre n'importe quel téléviseur : envoie tous les codes marche/arrêt TV l'un après l'autre jusqu'à ce que le téléviseur s'éteigne
+* Télécommandes prêtes à l'emploi pour les téléviseurs Samsung, LG, Sony, Philips et Vizio, et Trouver ma TV pour savoir laquelle utilise le vôtre
+* Import de fichiers Flipper Zero .ir, de définitions LIRC et de fichiers irplus, ou création d'une télécommande bouton par bouton
+* Disposition TV complète avec marche/arrêt, source, pavé directionnel, volume, chaînes, touches de lecture et pavé numérique ; maintien pour répéter, et les touches de volume du téléphone actionnent le volume de la télécommande
+* Macros : plusieurs boutons d'une ou plusieurs télécommandes en un seul appui, avec une pause au choix après chaque étape
+* Les télécommandes de climatiseur retiennent le mode, la température et la ventilation
+* Pièces pour regrouper vos télécommandes, et disposition personnalisée de 2 à 4 boutons par ligne dans votre ordre
+* Minuterie de mise en veille : appuie une fois sur Marche/arrêt (ou un autre bouton) après 15 minutes à 2 heures, même écran éteint
+* Modification de n'importe quelle télécommande, ou export en fichier Flipper Zero
+* Codes IR courants : NEC, Samsung, Sony SIRC, Philips RC5/RC6, Panasonic, JVC, Denon, Sharp, Pronto hex et timings bruts
+* Sauvegarde de toutes les télécommandes et de tous les réglages dans un fichier, et restauration, aussi sur un autre téléphone
+* Les télécommandes enregistrées sont stockées chiffrées sur le téléphone
+* Verrouillage de l'application avec son propre code PIN et empreinte digitale
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+Autorisations : l'émetteur IR, la biométrie (uniquement pour le déverrouillage par empreinte), le masquage des fenêtres flottantes d'autres applications sur l'écran du code PIN, et les alarmes exactes pour la minuterie de mise en veille (seulement si vous l'autorisez). Aucune autorisation Internet. Nécessite un téléphone avec émetteur IR intégré, et Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte. BeamCtrl n'a aucune autorisation d'accès à Internet et ne se connecte donc jamais à rien.
+
+Open source et développé en public : BeamCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

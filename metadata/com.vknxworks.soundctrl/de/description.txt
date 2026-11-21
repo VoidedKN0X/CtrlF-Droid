@@ -1,0 +1,23 @@
+Eine private App für deine JBL-Kopfhörer, -Ohrhörer und -Lautsprecher, statt JBL Headphones und JBL Portable. Sie findet deine JBL-Geräte über Bluetooth, zeigt Akku und Firmware und ändert ihre Einstellungen. Kein Konto, keine JBL-Cloud und keine Analysen.
+
+* Deine Geräte in einer Liste, auf diesem Handy gespeichert mit Modell, Firmware und letztem Akkustand, und Nach Geräten suchen, um JBL-Geräte in der Nähe zu finden
+* Akku: der Stand des Lautsprechers, oder des linken und rechten Ohrhörers und des Etuis, wenn das Gerät sie meldet
+* Kopfhörer und Ohrhörer (Modelle 2024-2025): Geräuschsteuerung (aus, Geräuschunterdrückung, Ambient Aware, TalkThru), Touch-Gesten, automatisches Ausschalten und Sprachansagen
+* Ältere Kopfhörer: Akku, Firmware und Geräuschunterdrückung an/aus
+* Lautsprecher: umbenennen, Signaltöne, PartyBoost, Auracast an/aus, Stereokanal, Suchen und Innen-/Außenklang auf der BoomBox
+* Firmware-Update vom öffentlichen Dateiserver von Harman, per MD5 geprüft; nur neuere Firmware, auf einem geladenen und ruhenden Gerät, mit Fortschritt, Stopp und Fortsetzen
+* Ehrlich bei Lücken: alles, dessen genaue Befehle für dein Modell nicht feststehen, ist ausgeschaltet und als Muss auf deinem Gerät bestätigt werden markiert; SoundCtrl sendet nie geratene Befehle
+* Protokoll-Log (nur im Speicher) zum Teilen für einen Fehlerbericht
+* Export und Import der Einstellungen
+* App-Sperre mit eigener PIN und Fingerabdruck sowie In Screenshots ausblenden / In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+Status: früh. SoundCtrl wurde noch nicht mit einem echten JBL-Gerät getestet, vor allem das Schreiben von Firmware ist ungetestet. Bitte melde, was mit deinem Modell funktioniert.
+
+Berechtigungen: Geräte in der Nähe (Bluetooth-Suche, als nie für den Standort markiert, und Verbinden), Internet (nur Nach Update suchen und der Firmware-Download, wenn du darauf tippst), ein Vordergrunddienst und Benachrichtigungen (nur während eines Firmware-Updates), Biometrie (nur für den Fingerabdruck) und schwebende Fenster über dem PIN-Bildschirm ausblenden. Benötigt Bluetooth Low Energy und Android 15 oder neuer auf einem 64-Bit-ARM-Handy. Inoffizielle App, nicht von JBL oder Harman.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. SoundCtrl geht nur online, wenn du auf Nach Update suchen tippst oder Firmware herunterlädst, und dann nur zum öffentlichen Dateiserver von Harman.
+
+Open Source und öffentlich gebaut: SoundCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

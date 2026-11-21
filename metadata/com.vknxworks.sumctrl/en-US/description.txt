@@ -1,19 +1,24 @@
-A calculator that replaces your phone's own, with exact decimal maths, a scientific keypad, history, a unit converter and tools for everyday shop sums.
+A calculator that replaces your phone's own, with exact decimal maths, a scientific keypad, history, a unit converter and tools for everyday shop sums: VAT, discounts, margins, instalments and percentages. Works fully offline.
 
 * Exact decimal maths: 0.1 + 0.2 is 0.3, and money sums never pick up rounding noise
-* Live result while you type, proper order of operations, auto-closing brackets and multiplication without a sign (2π, 3(4+1))
+* Live result while you type, proper order of operations, and multiplication without a sign (2π, 3(4+1))
 * Shop-style percentages: 200 + 21% is 242, 200 − 10% is 180
-* Scientific keys: sin, cos, tan and inverses in degrees or radians, ln, log, eˣ, 10ˣ, √, powers, factorial, π, e and Ans
-* History of finished sums, kept only on your phone; tap one to reuse its result, or turn history off
-* Copy a result with a long press
-* Unit converter with 13 categories: length, weight, volume, temperature, area, speed, data, time, pressure, energy, power, fuel use and angles
-* Work tools: VAT (21 %, 12 %, 6 % or your own rate), discounts with an extra discount on top, margin and markup, instalments with interest, and percentages
-* Decimal comma or point, thousands grouping and your currency for the tools
-* App lock with PIN and fingerprint, and Hide in screenshots / Hide in recent apps
+* Scientific keys, folded away until you need them
+* History of finished sums, stored encrypted on the phone, with notes and CSV export
+* Cursor editing anywhere in the sum
+* Memory keys and named values you can use in later sums
+* "Calculate" in other apps: select a sum in any app and copy the answer or put it in place
+* Unit converter with 13 categories, including data, pressure, power and fuel use
+* Work tools: VAT, discounts, margin and markup, instalments with interest, percentages, tip and split, date difference, a loan table, and currency conversion with a rate you type
+* Programmer mode: 64-bit whole numbers in hex, decimal, octal and binary
+* Numbers your way: decimal comma or point, thousands grouping and your currency
+* Export and import of your settings (never the history, memory or app lock)
+* App lock with its own PIN and fingerprint, and Hide in screenshots / Hide in recent apps
+* English and Dutch, following your phone's language
 
-Permissions: biometrics (only for fingerprint unlock). No internet or any other permission. Needs Android 15 or newer on a 64-bit ARM phone.
+Permissions: biometrics (only for fingerprint unlock) and hiding other apps' floating windows over the PIN screen. No internet permission. Needs Android 15 or newer on a 64-bit ARM phone.
 
-Google-free and de-Googled: no Google Play services, Firebase or other Google libraries, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
+Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 
 Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind. SumCtrl has no internet permission at all, so it never connects to anything.
 

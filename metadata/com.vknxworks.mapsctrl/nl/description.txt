@@ -1,16 +1,25 @@
-Kaarten en navigatie die offline werken: download één keer de kaarten die je nodig hebt, en zoeken, routes en navigatie draaien op je telefoon. MapsCtrl heeft een eigen kaartstijl en gebruikt gegevens van OpenStreetMap, getekend met Mapsforge en routes berekend met BRouter.
+OpenStreetMap-kaarten die je één keer downloadt en daarna zonder verbinding gebruikt: zoek plaatsen, adressen en coördinaten op de telefoon, plan routes met de auto, bromfiets, fiets en te voet, en navigeer afslag per afslag met gesproken aanwijzingen die de straten noemen. Geen account, geen tracking en geen kaarttegels die van een server gestreamd worden.
 
-* Offline vectorkaarten van elk land of elke regio, in de eigen dag- en nachtstijl van MapsCtrl
-* Offline zoeken op naam, adres, categorie en coördinaten
-* Routes met de auto, de fiets en te voet, berekend op de telefoon
-* Navigatie met gesproken aanwijzingen, snelheidslimieten, waarschuwingen voor flitspalen en een nieuwe route als je afwijkt
-* Bewaarde plaatsen, ritten opnemen, GPX importeren en exporteren
-* Optioneel je aankomsttijd delen via je eigen ntfy-server (standaard uit; nooit je positie)
+* Offline vectorkaarten van elk land of elke regio, in de eigen stijl van MapsCtrl met dag- en nachtkleuren; downloaden, bijwerken, verwijderen, of een Mapsforge-.map-bestand importeren
+* Offline zoeken op naam, adres, categorie en coördinaten, met snelknoppen voor eten, tanken, laden, parkeren en meer, en een filter Nu open
+* Thuis en Werk voor routes met één tik, en recente zoekopdrachten versleuteld bewaard
+* Plaatskaart met adres, openingsuren, telefoon, website en andere OpenStreetMap-gegevens
+* Routes met de auto, bromfiets (Belgische klasse A, 25 km/u), fiets en te voet met BRouter, berekend op de telefoon, met opties om tol, autosnelwegen, onverharde wegen en veerboten te vermijden
+* Tot vijf tussenstops, en tot twee andere routes om te vergelijken
+* Navigatie per afslag met de snelheidslimiet, waarschuwingen voor flitspalen, gesproken aanwijzingen met de tekst-naar-spraak van je telefoon (offline stemmen werken) en herberekenen
+* Optionele waarschuwing bij te snel rijden
+* Openbaar vervoer met Transitous (online, alleen als je Openbaar vervoer kiest)
+* Reliëfschaduw, met hoogtegegevens per kaart gedownload
+* Bewaarde plaatsen en tracks (versleuteld opgeslagen), tracks opnemen, GPX importeren en exporteren, hoogteprofielen, en een GPX-track volgen
+* Optioneel je aankomsttijd delen via ntfy tijdens het navigeren (nooit je positie)
+* Back-up en herstel van de instellingen in een bestand
+* Opent geo:-links vanuit andere apps
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Rechten: locatie (alleen op de telefoon, nergens naartoe gestuurd), internet (alleen om de kaarten, zoekgegevens en routegegevens te downloaden die jij kiest, en voor ntfy als je dat aanzet), en een voorgronddienst voor locatie tijdens navigatie en het opnemen van ritten. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+Toestemmingen: locatie (alleen gebruikt op de telefoon), internet (alleen om de kaarten, routegegevens en hoogtegegevens te downloaden die je kiest, voor routes met het openbaar vervoer als je dat kiest, en voor ntfy als je dat aanzet), en een voorgronddienst voor locatie bij het navigeren en tracks opnemen. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
-Google-vrij en de-Googled: geen Google Play-services, Firebase of de locatiebibliotheek van Google, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+Google-vrij en de-Googled: geen Google Play-services, Firebase of Google-locatiebibliotheek, en de app neemt nooit contact op met Google. Je positie komt van de eigen locatiedienst van Android. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 
-Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. Je locatie, zoekopdrachten en routes verlaten nooit de telefoon.
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. Zoeken, routes met de auto, bromfiets, fiets en te voet, en navigatie gebeuren op de telefoon; alleen een zoekopdracht voor het openbaar vervoer stuurt het vertrekpunt, de bestemming en het tijdstip naar Transitous.
 
 Open source en openlijk gebouwd: MapsCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

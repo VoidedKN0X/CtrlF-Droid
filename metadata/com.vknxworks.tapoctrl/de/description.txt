@@ -1,0 +1,27 @@
+Steuert deine TP-Link Tapo-Steckdosen und -Lampen direkt über dein WLAN, mit demselben verschlüsselten lokalen Protokoll (KLAP), das die offizielle App in deinem Netzwerk nutzt. Dein Handy kontaktiert TP-Link nie: keine Online-Anmeldung, keine Cloud und kein Tracking.
+
+* Deine Geräte auf einen Blick in einem Raster oder einer Liste, mit Status und einem großen Ein/Aus-Button
+* Ein Gerät per IP-Adresse hinzufügen oder dein WLAN durchsuchen lassen; Geräte, die ihre Adresse ändern, werden über ihre MAC-Adresse wiedergefunden
+* Licht: Helligkeit, Farbtemperatur, Farbton und Sättigung, auf der Lampe gespeicherte Presets und die eingebauten Effekte von Lichtstreifen und Farblampen
+* Energie bei Steckdosen, die sie messen (etwa P110 und P115): Leistung jetzt, heute und diesen Monat, und geschätzte Kosten nach deinem Strompreis
+* Energiediagramme nach Stunde, Tag und Monat, aus dem eigenen Speicher der Steckdose gelesen, mit CSV-Export
+* Steckdosenleisten mit einem Schalter pro Steckdose, Wandschalter und Dimmer
+* Hub-Sensoren (nur lesen): Temperatur und Luftfeuchtigkeit, Kontakt- und Bewegungssensoren an einem Tapo-Hub
+* Einstellungen am Gerät: Statuslicht und automatisches Ausschalten, und wie lange es heute und in den letzten 7 und 30 Tagen an war
+* Räume und eigene Reihenfolge, ein Gerät umbenennen, und Geräteinfos
+* Firmware-Updates: das Gerät fragt bei TP-Link nach und installiert nach deinem OK, mit Fortschritt
+* Schaltet nie etwas von selbst: ein Gerät ändert sich nur, wenn du auf seine Steuerung tippst oder ein Update bestätigst
+* Dein Tapo-Passwort wird nie gespeichert: nur die zwei Hashes, die die Geräte prüfen, verschlüsselt auf dem Handy
+* Einstellungsdatei mit deiner Geräteliste (nie dein Tapo-Konto)
+* App-Sperre mit eigener PIN und Fingerabdruck sowie In Screenshots ausblenden / In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+Noch kein Tapo-Gerät wurde vollständig gesteuert: der Protokollcode ist mit Unit-Tests geprüft, und eine echte P110 hat auf den ersten Schritt des Handshakes geantwortet. Bitte melde, was bei dir funktioniert.
+
+Berechtigungen: Internet und Netzwerkstatus, nur für dein Heimnetz (TapoCtrl lehnt jede Adresse außerhalb ab), Biometrie (nur für den Fingerabdruck) und schwebende Fenster über dem PIN-Bildschirm ausblenden. Benötigt dein Handy im selben WLAN wie deine Tapo-Geräte, das Tapo-Konto, mit dem sie eingerichtet wurden, und Android 15 oder neuer auf einem 64-Bit-ARM-Handy. Inoffizielle App, nicht von TP-Link.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. TapoCtrl kontaktiert nie TP-Link oder einen anderen Server.
+
+Open Source und öffentlich gebaut: TapoCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

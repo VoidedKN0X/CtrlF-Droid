@@ -1,0 +1,25 @@
+Une seule application pour toute votre pile de téléchargement auto-hébergée : Radarr, Sonarr, Lidarr, Prowlarr, Bazarr, qBittorrent, autobrr et Cleanuparr.
+
+* Films Radarr, séries Sonarr et musique Lidarr avec recherche automatique et interactive, surveillance, profils de qualité, renommage et modifications groupées
+* Recherchés : listes des éléments manquants et sous le seuil de qualité, avec recherche d'un élément, d'une sélection ou de tout
+* Calendrier des prochains épisodes, films et sorties d'albums, en agenda ou en grille mensuelle, avec filtres
+* Activité : files d'attente en direct avec import manuel, torrents qBittorrent avec toutes les commandes (déplacer les fichiers, limites de partage, limites de vitesse) et historique
+* Ajout de torrents depuis des liens magnet et des fichiers .torrent, directement depuis le menu de partage
+* Sous-titres Bazarr dans n'importe quelle langue pour chaque film et épisode
+* Indexeurs et recherche Prowlarr, filtres et releases autobrr, statistiques et tâches Cleanuparr
+* État du système de chaque serveur avec alertes d'espace disque faible, statistiques, et sauvegardes, mises à jour et journaux de vos serveurs Radarr, Sonarr, Lidarr et Prowlarr
+* Modification des profils de qualité et des formats personnalisés
+* Notifications issues de vérifications en arrière-plan, plus push instantané via ntfy et votre propre serveur ntfy
+* Plusieurs serveurs de chaque type, chaque service facultatif, importés en une fois par copier-coller ou code QR
+* Sauvegarde chiffrée de la configuration de l'application (les clés API et mots de passe n'y figurent jamais)
+* Boutons Lire dans JellyCtrl et Ouvrir dans SeerrCtrl quand ces applications sont installées
+* Verrouillage de l'application avec son propre code PIN et empreinte digitale, clés API et mots de passe chiffrés avec l'Android Keystore, certificats auto-signés approuvés par empreinte, Masquer dans les captures d'écran et Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+ArrCtrl ne se connecte qu'aux serveurs que vous ajoutez ; les affiches et pochettes viennent de vos propres serveurs. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits. Application non officielle, sans lien avec ces projets.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte.
+
+Open source et développé en public : ArrCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

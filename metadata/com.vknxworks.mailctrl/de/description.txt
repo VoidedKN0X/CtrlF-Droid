@@ -1,0 +1,27 @@
+Eine E-Mail-App im Stil von Thunderbird: mehrere Konten, Ordner, Suche und Anhänge, direkt mit deinen eigenen Mailservern über IMAP und SMTP verbunden. Kein MailCtrl-Server dazwischen, kein Tracking, und nichts kommt von Google.
+
+* Mehrere Konten, jedes mit eigenem Namen, eigener Farbe, Signatur und Benachrichtigungen, dazu Identitäten und Aliase zum Senden
+* Alle Posteingänge zusammen, neueste zuerst, oder ein Konto nach dem anderen
+* OpenPGP-Verschlüsselung eingebaut: verschlüsselte und signierte Mails lesen und senden, Schlüssel erstellen oder importieren, Autocrypt, keine andere App nötig
+* S/MIME-signierte und -verschlüsselte Mails mit deinem Zertifikat aus einer .p12/.pfx-Datei
+* Alle deine Ordner mit Ungelesen-Zählern, und Unterhaltungen als eine Zeile
+* Sicher lesen: HTML ohne Skripte, und Bilder aus dem Internet blockiert, bis du sie lädst; HTML-Mails dunkel im dunklen Modus
+* Schreiben, antworten, allen antworten und weiterleiten, mit Cc, Bcc und Anhängen, und Empfängervorschläge ohne Kontaktberechtigung
+* Entwürfe verschlüsselt auf dem Handy, Später senden, Senden rückgängig machen und Zurückstellen
+* Archivieren, löschen, markieren und verschieben, mehrere auf einmal auswählen, und Wischaktionen mit Rückgängig
+* Suche auf dem Server, in einem Ordner oder allen Ordnern
+* Benachrichtigungen über neue Mails mit Als gelesen markieren und Löschen: Hintergrundprüfungen, sofort mit ntfy, oder sofort über eine offene Verbindung (IMAP IDLE)
+* Jeder IMAP-Anbieter, Gmail mit einem App-Passwort, und Proton Mail über hydroxide oder Proton Mail Bridge auf deinem eigenen Server
+* Selbst signierte Zertifikate, denen du selbst vertraust, an ihrem genauen Fingerabdruck erkannt
+* mailto:-Links und An MailCtrl teilen aus jeder App
+* Backup und Wiederherstellung von Einstellungen und Kontodaten (nie Passwörter) in einer Datei
+* App-Sperre mit eigener PIN und Fingerabdruck, In Screenshots ausblenden und In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+Berechtigungen: Internet (deine Mailserver), Netzwerkstatus, Benachrichtigungen (neue Mails), beim Start ausführen und wach halten (Prüfungen im Hintergrund), ein Vordergrunddienst (die offene Verbindung, wenn du sie einschaltest), Akku-Optimierung ignorieren (nur gefragt, wenn du auf die Zeile Akku tippst), Biometrie (nur für den Fingerabdruck) und schwebende Fenster über dem PIN-Bildschirm ausblenden. Keine Berechtigung für Kontakte, Standort, Kamera, Mikrofon, Speicher oder Telefon. Benötigt ein Mailkonto mit IMAP- und SMTP-Zugang und Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie (außer den Mailservern von Gmail, wenn du ein Gmail-Konto hinzufügst). Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. MailCtrl verbindet sich nur mit deinen eigenen Mailservern (IMAP und SMTP), mit deiner eigenen ntfy-Adresse, wenn du einen Test sendest, und mit der Maildomain eines Kontakts, wenn du für einen fehlenden OpenPGP-Schlüssel auf Nachschlagen tippst. Es gibt keinen MailCtrl-Server und keine Online-Suche nach Servereinstellungen.
+
+Open Source und öffentlich gebaut: MailCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

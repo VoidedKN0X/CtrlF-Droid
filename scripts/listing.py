@@ -8,6 +8,7 @@ Layout (the "fdroiddata" metadata layout documented by F-Droid in
     metadata/<package>/en-US/description.txt    at most 4000 characters
     metadata/<package>/nl/summary.txt           the same in Dutch (any other locale works too)
     metadata/<package>/nl/description.txt
+    metadata/<package>/fr/..., metadata/<package>/de/...   French and German, the same way
     metadata/<package>/<locale>/phoneScreenshots/01.png ...   real screenshots, PNG or JPEG
     metadata/<package>/en-US/icon.png           store icon (rendered by render-icons.yml)
     metadata/<package>/en-US/changelogs/        "What's new", written by the update run
@@ -25,7 +26,7 @@ from pathlib import Path
 
 DEFAULT_LOCALE = "en-US"
 # The locales a listing should have besides en-US. A missing one is only a warning.
-EXPECTED_LOCALES = ("nl",)
+EXPECTED_LOCALES = ("nl", "fr", "de")
 # en, en-US, nl, pt-BR, zh-Hans: the IETF tags F-Droid uses for folder names
 LOCALE_RE = re.compile(r"^[a-z]{2,3}(-[A-Z]{2}|-[A-Z][a-z]{3})?$")
 LIMITS = {"summary": 80, "description": 4000}  # F-Droid's limits (fdroidserver char_limits)

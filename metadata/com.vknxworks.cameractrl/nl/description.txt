@@ -1,16 +1,27 @@
-Een camera voor wie de eigen gegevens van de sensor wil. CameraCtrl vraagt je telefoon welke cameramodi hij aanbiedt, lens per lens, en laat je in RAW (DNG) fotograferen op elke lens die het heeft.
+Een camera-app voor wie de echte sensordata wil. Hij vraagt je telefoon welke cameramodi die per lens aanbiedt, en laat je RAW (DNG) schieten op elke lens die het heeft, naast of in plaats van JPEG. Geen internet en geen toegang tot je locatie, dus niets verlaat je telefoon en geen enkele foto bevat je positie.
 
-* RAW16, RAW12 en RAW10 opgeslagen als DNG; RAW + JPEG, alleen RAW of JPEG
-* Modus voor maximale resolutie waar Android die aanbiedt
-* Elke lens: de multicamera met knijpzoom en elke fysieke lens apart
-* Pagina met cameramodi die alles toont wat elke lens aanbiedt
-* Pro-bediening: ISO, sluitertijd, scherpstelling, witbalans, belichtingscorrectie
-* Tikken om scherp te stellen, raster, timer, zaklamp; video in 4K of 1080p in HEVC of H.264
+* RAW van de sensor: elk RAW-profiel dat je telefoon aanbiedt (RAW16, RAW12, RAW10) bewaard als DNG, niets vastgelegd per telefoonmodel
+* Maximale-resolutiemodus op lenzen die hem aanbieden, voor het volledige aantal pixels van de sensor
+* Elke lens: de AUTO-multicamera met knijpzoom, plus elke fysieke lens apart waar de telefoon dat toelaat, en automatisch van lens wisselen voor close-ups
+* Een pagina met cameramodi met alles wat je telefoon per lens doorgeeft
+* Pro-bediening: handmatige ISO, sluitertijd, scherpstelling, witbalansvoorinstellingen en belichtingscorrectie
+* Belichtingsbracketing, een live histogram, focus peaking en een waterpas
+* Tikken om scherp te stellen, raster, zelfontspanner, zaklamp, flits, en de volumeknoppen als ontspanner
+* Zero shutter lag en Ultra HDR-foto's op lenzen die ze aanbieden
+* Nachtmodus: een reeks foto's die uitgelijnd en samengevoegd worden tot één JPEG met veel minder ruis
+* Intervalopnames en timelapsevideo's, gemaakt op de telefoon
+* QR-code- en barcodescanner, gelezen op de telefoon; links gaan pas open als je op Openen tikt
+* Video in 4K of 1080p, HEVC of H.264, aan 24, 30 of 60 fps, met stabilisatie en 10-bit HDR waar de lens die aanbiedt
+* Neemt een foto voor andere apps die erom vragen, zonder die in je bibliotheek te bewaren
+* Opent vanaf het vergrendelscherm met alleen de zoeker en de foto's die je dan neemt
+* RAW + JPEG, alleen RAW of alleen JPEG, en je camera-instellingen exporteren en importeren
+* App-vergrendeling met eigen pincode en vingerafdruk, Verbergen in screenshots en Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Rechten: camera, microfoon (optioneel, voor geluid bij video), biometrie (app-vergrendeling). Geen internet en geen locatie: geen enkele foto draagt ooit je positie. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+Toestemmingen: camera, microfoon (optioneel, voor geluid bij video), biometrie (alleen voor ontgrendelen met vingerafdruk), zwevende vensters van andere apps verbergen boven het pincodescherm, en een voorgronddienst voor de camera (alleen tijdens een intervalreeks die je zelf start). Geen internet- en geen locatietoestemming. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 
-Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. CameraCtrl heeft helemaal geen internettoestemming.
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. CameraCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met iets.
 
 Open source en openlijk gebouwd: CameraCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

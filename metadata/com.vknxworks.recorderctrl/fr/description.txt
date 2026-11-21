@@ -1,0 +1,26 @@
+Un dictaphone privé et hors ligne pour les mémos vocaux, les conférences et la musique, avec un indicateur de niveau en direct. Il continue d'enregistrer écran éteint, et garde chaque enregistrement dans son propre stockage privé jusqu'à ce que vous le partagiez ou en enregistriez une copie. Fonctionne entièrement hors ligne.
+
+* Enregistrement avec minuteur et indicateur de niveau en direct, Pause et Reprendre, Arrêter et enregistrer, et Abandonner ; continue écran éteint ou dans une autre application, avec Pause, Signet et Arrêter dans la notification
+* Signets pendant l'enregistrement, listés dans le lecteur pour y aller directement
+* Pause pendant les appels, puis reprise (désactivable)
+* Qualité : Standard et Haute (AAC .m4a), Compacte (Opus .ogg) ou Sans perte (WAV 16 bits), mono ou stéréo, avec le micro réglé pour le son normal, la voix ou la musique
+* Choix du micro : celui du téléphone, un micro filaire ou USB, ou un casque Bluetooth
+* Liste des enregistrements avec recherche, et lecteur avec déplacement, vitesse de 0,75× à 2× et commandes dans la notification
+* Découpe sans réencodage, enregistrée comme nouvel enregistrement
+* Transcription sur le téléphone avec whisper.cpp, avec un fichier de modèle que vous importez vous-même : transcriptions horodatées, consultables, exportables en .txt ou .srt
+* Privé par défaut : les enregistrements restent dans le stockage de RecorderCtrl ; partagez-en un ou enregistrez une copie quand vous le souhaitez
+* Transcriptions et liste des enregistrements chiffrées sur le téléphone
+* Récupère les enregistrements interrompus quand le téléphone s'est éteint ou que l'application a été arrêtée
+* Les applications qui demandent un enregistrement vocal l'obtiennent de RecorderCtrl
+* Export et import des réglages de l'application
+* Verrouillage avec son propre code PIN et empreinte digitale, et Masquer dans les captures d'écran / Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+* Fonctionne sur toute ROM Android comme application normale, sans root
+
+Autorisations : micro, service de premier plan (enregistrement et transcription en arrière-plan), maintien éveillé, notifications, biométrie (uniquement pour le déverrouillage par empreinte) et masquage des fenêtres flottantes d'autres applications sur l'écran du code PIN. Aucune autorisation Internet. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte. RecorderCtrl n'a aucune autorisation d'accès à Internet et ne se connecte donc jamais à rien.
+
+Open source et développé en public : RecorderCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

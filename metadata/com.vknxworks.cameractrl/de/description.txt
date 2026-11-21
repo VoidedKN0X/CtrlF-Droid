@@ -1,0 +1,27 @@
+Eine Kamera-App für alle, die die echten Sensordaten wollen. Sie fragt dein Handy, welche Kameramodi es pro Objektiv anbietet, und lässt dich auf jedem Objektiv, das es kann, in RAW (DNG) fotografieren, zusätzlich zu oder statt JPEG. Kein Internet und kein Zugriff auf den Standort, also verlässt nichts dein Handy und kein Foto enthält je deine Position.
+
+* RAW vom Sensor: jedes RAW-Profil, das dein Handy anbietet (RAW16, RAW12, RAW10), als DNG gespeichert, nichts pro Handymodell fest eingebaut
+* Modus für maximale Auflösung auf Objektiven, die ihn anbieten, für die volle Pixelzahl des Sensors
+* Jedes Objektiv: die AUTO-Mehrfachkamera mit Pinch-Zoom, dazu jedes physische Objektiv einzeln, wo das Handy es erlaubt, und automatischer Objektivwechsel für Nahaufnahmen
+* Eine Seite mit Kameramodi mit allem, was dein Handy pro Objektiv meldet
+* Pro-Steuerung: manuelle ISO, Belichtungszeit, Fokus, Weißabgleich-Voreinstellungen und Belichtungskorrektur
+* Belichtungsreihen, Live-Histogramm, Fokus-Peaking und Wasserwaage
+* Tippen zum Fokussieren, Raster, Selbstauslöser, Taschenlampe, Blitz und die Lautstärketasten als Auslöser
+* Zero Shutter Lag und Ultra HDR-Fotos auf Objektiven, die sie anbieten
+* Nachtmodus: eine Fotoserie, ausgerichtet und zu einem JPEG mit viel weniger Rauschen zusammengefügt
+* Intervallaufnahmen und Zeitraffervideos, auf dem Handy erstellt
+* QR-Code- und Barcode-Scanner, auf dem Handy gelesen; Links öffnen sich erst, wenn du auf Öffnen tippst
+* Video in 4K oder 1080p, HEVC oder H.264, mit 24, 30 oder 60 fps, mit Stabilisierung und 10-Bit-HDR, wo das Objektiv sie anbietet
+* Macht ein Foto für andere Apps, die eins anfordern, ohne es in deiner Mediathek zu speichern
+* Öffnet sich vom Sperrbildschirm mit nur dem Sucher und den Fotos, die du dann machst
+* RAW + JPEG, nur RAW oder nur JPEG, und Export und Import deiner Kameraeinstellungen
+* App-Sperre mit eigener PIN und Fingerabdruck, In Screenshots ausblenden und In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+Berechtigungen: Kamera, Mikrofon (optional, für Ton bei Videos), Biometrie (nur zum Entsperren per Fingerabdruck), schwebende Fenster anderer Apps über dem PIN-Bildschirm ausblenden, und ein Vordergrunddienst für die Kamera (nur während einer Intervallaufnahme, die du startest). Keine Internet- und keine Standortberechtigung. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. CameraCtrl hat überhaupt keine Internetberechtigung und verbindet sich daher nie mit irgendetwas.
+
+Open Source und öffentlich gebaut: CameraCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

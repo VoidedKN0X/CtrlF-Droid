@@ -1,0 +1,29 @@
+Une application pour les serveurs Paperless-ngx auto-hébergés : un scanner de documents qui envoie vos papiers dans Paperless en quelques appuis, et un navigateur de documents rapide conçu pour le téléphone.
+
+* Scanner avec détection des bords, capture automatique, documents de plusieurs pages, coins déplaçables et quatre filtres, enregistré en un seul PDF à envoyer ou à garder sur le téléphone ; ou ajout de photos de votre galerie. Tout sur l'appareil, avec le code propre de PaperCtrl
+* Informations avant l'envoi : titre, correspondant, type de document, chemin de stockage, étiquettes et numéro de série d'archive (ASN), avec lecture des étiquettes ASN par l'appareil photo
+* File d'envoi qui fonctionne hors ligne et envoie quand votre serveur est joignable
+* Partager vers PaperCtrl depuis n'importe quelle application
+* Boîte de réception pour trier les nouveaux documents par balayage avec les suggestions de Paperless
+* Documents avec recherche plein texte, recherche globale, filtres, vues enregistrées et modification groupée
+* Documents gardés sur le téléphone pour les lire sans connexion, stockés chiffrés
+* Mises à jour en direct tant que la boîte de réception, les documents ou un document sont affichés
+* Visionneuse pour l'original et la version OCR, avec notes, historique et liens de partage
+* Versions du fichier d'un document, Retirer le mot de passe d'un PDF, et lots de liens de partage (Paperless-ngx 3)
+* Envoi d'un document par e-mail depuis le compte de messagerie de votre serveur, et imports échoués
+* Gestion des pages : supprimer, réordonner, faire pivoter et scinder des pages sur votre serveur
+* Organisation des étiquettes, correspondants, types de document, chemins de stockage, champs personnalisés et vues enregistrées, et restauration depuis la corbeille
+* Notifications quand les envois réussissent ou échouent, rappel quotidien de la boîte de réception, et push de Paperless via ntfy
+* Raccourcis pour lancer une numérisation en un appui
+* Plusieurs serveurs et comptes, connexion à deux facteurs, certificats auto-signés confirmés par empreinte, et une adresse facultative pour le réseau domestique
+* Votre mot de passe n'est jamais enregistré (seulement un jeton API, chiffré) ; verrouillage avec son propre code PIN et empreinte digitale, Masquer dans les captures d'écran et Masquer dans les applications récentes
+* Sauvegarde et restauration des réglages de l'application dans un fichier (jamais les serveurs, identifiants ou jetons)
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+PaperCtrl ne communique qu'avec votre propre serveur Paperless-ngx. Nécessite un serveur Paperless-ngx récent, et Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google). Pas de ML Kit : le scanner fonctionne entièrement sur l'appareil et est open source.
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte.
+
+Open source et développé en public : PaperCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

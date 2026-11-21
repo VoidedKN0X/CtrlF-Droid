@@ -1,1 +1,1 @@
-Music player for Navidrome servers
+Music player for Navidrome servers and music on your phone

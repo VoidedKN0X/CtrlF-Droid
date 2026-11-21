@@ -1,0 +1,24 @@
+Ein privater Offline-Kalender, der die Termine im Kalenderspeicher deines Handys anzeigt und bearbeitet: Kalender auf dem Handy selbst und aus deinen Konten (DAVx⁵, Exchange und andere, die über ihre eigenen Apps synchronisieren). Er behält keine eigene Kopie deiner Termine. Funktioniert komplett offline.
+
+* Monatsansicht mit einem Punkt pro Termin, Wischen zwischen Monaten, Heute, optionale Kalenderwochen und die Termine des gewählten Tages darunter
+* Agenda mit kommenden Terminen Tag für Tag, und Suche in allen Terminen, vergangenen und zukünftigen, nach Titel, Ort oder Beschreibung
+* Schnell hinzufügen: tippe „dentist friday 14:00“ (Englisch oder Niederländisch), prüfe, was erkannt wurde, und mach im Editor fertig; auf dem Handy gelesen, nie irgendwohin geschickt
+* Termine ganztägig oder mit Start- und Endzeit, Wiederholungen (auch eigene), eigene Zeitzone, Ort, Beschreibung und bis zu fünf Erinnerungen, mit einer Warnung bei Überschneidung mit einem anderen Termin
+* Ein Vorkommen eines wiederkehrenden Termins oder die ganze Serie ändern oder löschen
+* Termindetails mit dem Ort (öffnet sich in deiner Karten-App) und der Gästeliste mit Antworten
+* Erinnerungen als Benachrichtigungen mit Schlummern und Schließen
+* Kalender: jeden einzeln ein- oder ausblenden, nach Konto gruppiert; Kalender auf diesem Handy hinzufügen, umbenennen, umfärben und löschen
+* „Zum Kalender hinzufügen“-Buttons und Termin-Links aus anderen Apps öffnen DateCtrl
+* Import und Export von .ics-Dateien, oder einen Termin teilen
+* Export und Import der App-Einstellungen (nie Termine, Kalender oder die App-Sperre)
+* App-Sperre mit eigener PIN und Fingerabdruck sowie In Screenshots ausblenden / In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+* Läuft auf jedem Android-ROM als normale App, ohne Root
+
+Berechtigungen: Kalender (Termine lesen, hinzufügen und ändern), Benachrichtigungen (Erinnerungen), Biometrie (nur zum Entsperren per Fingerabdruck) und schwebende Fenster anderer Apps über dem PIN-Bildschirm ausblenden. Keine Internetberechtigung. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. DateCtrl hat überhaupt keine Internetberechtigung und verbindet sich daher nie mit irgendetwas.
+
+Open Source und öffentlich gebaut: DateCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

@@ -1,0 +1,30 @@
+Une galerie privée et hors ligne qui remplace la galerie du fabricant de votre téléphone. Elle affiche les photos et vidéos de votre téléphone là où elles se trouvent déjà. Pas de cloud, pas de compte ni de service d'IA, et rien n'est envoyé ni analysé ailleurs. Les photos privées vont dans un coffre chiffré, et ce que vous supprimez disparaît pour de bon. Fonctionne entièrement hors ligne.
+
+* Onglet Photos, les plus récentes d'abord et regroupées par jour, de 2 à 6 colonnes, avec défilement rapide à travers les années
+* Ce jour-là : les photos et vidéos de cette date les années précédentes
+* Onglet Albums avec chaque dossier, plus Favoris, Vidéos, le Coffre, les Doublons et le Stockage ; épinglez des dossiers en haut ou masquez-les
+* Page Stockage : la place prise par les photos, les vidéos, le coffre, chaque dossier et chaque type de fichier, et les plus gros fichiers
+* Visionneuse avec zoom (les photos jusqu'à 200 MP deviennent plus nettes en zoomant) et photos Ultra HDR en HDR sur les écrans HDR
+* Lecture vidéo avec vitesse de lecture et image par image, et GIF, WebP, AVIF et HEIF animés
+* Déplacer, copier et renommer photos et vidéos via la confirmation d'Android (sans accès à « tous les fichiers »)
+* Infos avec date, taille, appareil, objectif, exposition et lieu de prise de vue (affiché uniquement sur le téléphone)
+* Recherche par nom de fichier, dossier ou date (« june 2024 »)
+* Sélection multiple pour partager, mettre en favori, supprimer ou déplacer dans le coffre
+* Ouvre les photos et vidéos depuis d'autres applications, et sert de sélecteur de photos quand une application en demande
+* Retouche dans LumenCtrl s'il est installé, sinon dans l'éditeur de votre choix
+* Définir comme fond d'écran ou photo de contact, et diaporamas de n'importe quel album
+* Recherche des photos presque identiques, effectuée sur le téléphone
+* Coffre chiffré : photos et vidéos déplacées dans le stockage de GalleryCtrl, chiffrées en AES-256-GCM
+* Supprimer, c'est supprimer : pas de corbeille, et Android vous demande de confirmer chaque suppression
+* Accès limité : n'autorisez que les photos que vous choisissez
+* Sauvegarde et restauration des réglages dans un fichier (sans code PIN, clés, coffre ni photos)
+* Verrouillage avec son propre code PIN et empreinte digitale, et Masquer dans les captures d'écran / Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+Autorisations : photos et vidéos (toutes, ou seulement celles que vous choisissez), lieux des photos (affichés uniquement dans Infos), biométrie (uniquement pour le déverrouillage par empreinte) et masquage des fenêtres flottantes d'autres applications sur l'écran du code PIN. Aucune autorisation Internet. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte. GalleryCtrl n'a aucune autorisation d'accès à Internet et ne se connecte donc jamais à rien.
+
+Open source et développé en public : GalleryCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

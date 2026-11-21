@@ -1,0 +1,27 @@
+Contrôle vos prises et ampoules TP-Link Tapo directement via votre Wi-Fi, avec le même protocole local chiffré (KLAP) que l'application officielle utilise sur votre réseau. Votre téléphone ne contacte jamais TP-Link : pas de connexion en ligne, pas de cloud et pas de pistage.
+
+* Vos appareils d'un coup d'œil en grille ou en liste, avec leur état et un grand bouton marche/arrêt
+* Ajout d'un appareil par adresse IP, ou recherche sur votre Wi-Fi ; les appareils qui changent d'adresse sont retrouvés par leur adresse MAC
+* Éclairage : luminosité, température de couleur, teinte et saturation, préréglages enregistrés sur la lampe, et effets intégrés des rubans et ampoules couleur
+* Énergie sur les prises qui la mesurent (comme les P110 et P115) : puissance actuelle, aujourd'hui et ce mois-ci, et un coût estimé d'après votre prix de l'électricité
+* Graphiques d'énergie par heure, jour et mois, lus dans la mémoire de la prise, avec export CSV
+* Multiprises avec un interrupteur par prise, interrupteurs muraux et variateurs
+* Capteurs de hub (lecture seule) : température et humidité, capteurs d'ouverture et de mouvement associés à un hub Tapo
+* Réglages sur l'appareil : voyant d'état et arrêt automatique, et durée d'allumage aujourd'hui et sur 7 et 30 jours
+* Pièces et ordre personnalisé, renommage d'un appareil, et infos sur l'appareil
+* Mises à jour du firmware : l'appareil vérifie auprès de TP-Link et installe après votre accord, avec progression
+* N'allume ni n'éteint jamais rien de lui-même : un appareil ne change que si vous touchez sa commande ou confirmez une mise à jour
+* Votre mot de passe Tapo n'est jamais conservé : seulement les deux empreintes que vérifient les appareils, chiffrées sur le téléphone
+* Fichier de réglages avec votre liste d'appareils (jamais votre compte Tapo)
+* Verrouillage avec son propre code PIN et empreinte digitale, et Masquer dans les captures d'écran / Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+Aucun appareil Tapo n'a encore été piloté de bout en bout : le code du protocole est vérifié par des tests unitaires, et une vraie P110 a répondu à la première étape de la poignée de main. Signalez ce qui fonctionne chez vous.
+
+Autorisations : Internet et état du réseau, uniquement pour votre réseau domestique (TapoCtrl refuse toute adresse en dehors), biométrie (uniquement pour l'empreinte) et masquage des fenêtres flottantes sur l'écran du code PIN. Nécessite que votre téléphone soit sur le même Wi-Fi que vos appareils Tapo, le compte Tapo avec lequel ils ont été configurés, et Android 15 ou plus récent sur un téléphone ARM 64 bits. Application non officielle, non créée par TP-Link.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte. TapoCtrl ne contacte jamais TP-Link ni aucun autre serveur.
+
+Open source et développé en public : TapoCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

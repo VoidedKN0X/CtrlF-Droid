@@ -1,21 +1,28 @@
-Een offline logboek voor alles over je voertuigen: brandstof en verbruik, mengsmering, onderhoud en wanneer het volgende nodig is, onderdelen, mods, temperatuurmetingen en documenten. Eerst gemaakt voor tweetaktscooters, maar het werkt voor elk voertuig.
+Houdt alles bij over je voertuigen: brandstof en verbruik, mengsmering, onderhoudsbeurten en wanneer de volgende nodig is, onderdelen, mods, temperatuurmetingen en documenten. Eerst gemaakt voor 2-takt-scooters, maar werkt voor elk voertuig. Werkt volledig offline.
 
-* Garage met een dashboard per voertuig: kilometerstand, volgend onderhoud, verbruik, kosten per km en knoppen om snel iets toe te voegen
-* Tanklogboek met verbruik tussen volle tanks, kosten per km, uitgaven per maand en per jaar, en grafieken
-* Mengsmeringcalculator voor aan de pomp, ook omgekeerd (voor hoeveel brandstof je olie nog volstaat)
-* Onderhoud met je eigen intervallen in km en tijd (een scooterlijst om mee te beginnen, intervallen leeg), onderhoudsbeurten en een lijst OK / binnenkort / te laat
-* Lokale herinneringen voor onderhoud (op datum, en op km volgens je gemiddeld aantal gereden km) en vervallende documenten
-* Onderdelenvoorraad die volgt wat je gebruikt, modlogboek met foto's van voor en na, en een specificatieblad met je eigen waarden
-* Temperatuurlogboek met grafieken en min/gem/max per opstelling, om veranderingen aan sproeiers of uitlaat te vergelijken
-* Geschiedenis van de kilometerstand en ritten (geen gps), documenten met foto's, notities en totale kosten
-* Back-up naar één bestand (optioneel versleuteld met een wachtwoord) en export naar CSV
-* Startschermwidget en app-snelkoppelingen: Tanken toevoegen, Mengsmeringcalculator, Temperatuurmeting toevoegen
-* km of mijlen, liter of gallon, °C of °F en je eigen munteenheid
-* App-vergrendeling met pincode en vingerafdruk; zolang de app vergrendeld is, tonen de widget en herinneringen geen details
+* Garage met elk voertuig, elk met een eigen dashboard: kilometerstand, volgend onderhoud, verbruik, kost per km, laatste temperatuur en knoppen om snel iets toe te voegen
+* Brandstoflogboek met verbruik alleen gemeten tussen volle tanks, kost per km, uitgaven per maand en per jaar, en verbruiksgrafieken per voertuig en naast elkaar
+* Mengsmeringcalculator gemaakt voor aan de pomp, die de verhouding en olie van elk voertuig onthoudt
+* Onderhoud met je eigen intervallen in km en/of tijd, onderhoudsbeurten met onderdelen, kosten en foto's, en een lijst OK / binnenkort / te laat
+* Herinneringen als lokale meldingen voor onderhoud (op datum en op km) en vervallende documenten
+* Onderdelenvoorraad met een stock die de gebruikte onderdelen volgt en een waarschuwing bij lage voorraad
+* Modlogboek met foto's van voor en na, en een fiche met specificaties per voertuig waarin elke waarde van jou komt, met de bron
+* Temperatuurlogboek met omstandigheden en opstelling, een grafiek, en min/gem/max per opstelling
+* Sproeierlogboek voor carburateurmotoren, met weer en bougiekleur per afstelling
+* Bandenlogboek met controles van druk en profiel, en de km en ouderdom van de banden die erop liggen
+* Checklists voor je vertrekt, per voertuig, bewaard met de datum
+* Geschiedenis van de kilometerstand en ritten (geen gps), documenten met vervaldatum en foto's, en kosten per voertuig, categorie en jaar
+* Jaarrapport als pdf, gemaakt op je telefoon
+* Back-up naar één bestand met alle foto's, optioneel versleuteld met een wachtwoord, geplande lokale back-ups, en CSV-export
+* Je logboeken en foto's versleuteld bewaard op de telefoon
+* App-snelkoppelingen: Tanken toevoegen, Mengsmeringcalculator, Temperatuur toevoegen
+* Eenheden zoals jij wilt: km of mijl, liter of gallon, °C of °F, en je munteenheid
+* App-vergrendeling met eigen pincode en vingerafdruk, en Verbergen in screenshots / Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Rechten: meldingen (herinneringen), starten bij opstarten (om de dagelijkse controle opnieuw in te stellen) en biometrie (alleen om te ontgrendelen met je vingerafdruk). Geen toestemming voor internet, camera of opslag. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+Toestemmingen: meldingen (herinneringen), starten bij opstarten (de controle van herinneringen opnieuw instellen na een herstart), biometrie (alleen voor ontgrendelen met vingerafdruk) en zwevende vensters van andere apps verbergen boven het pincodescherm. Geen toestemming voor internet, camera of opslag: foto's komen via de fotokiezer van Android en je camera-app. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
-Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-bibliotheken, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 
 Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. RideCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met iets.
 

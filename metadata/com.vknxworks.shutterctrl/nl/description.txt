@@ -1,14 +1,27 @@
-Maakt verbinding met Canon-camera's via wifi (PTP/IP), op het eigen netwerk van de camera of je wifi thuis, zonder Canon-account.
+Vervangt Canon Camera Connect voor wat je via wifi doet, en doet hetzelfde via een USB-kabel, zonder Canon-account en zonder cloud. Hij praat rechtstreeks met de camera via PTP, het standaardprotocol voor foto-overdracht, op de eigen wifi van de camera of op je wifi thuis.
 
-* Door de kaart bladeren met miniaturen en JPEG en RAW downloaden
-* Ontspanner op afstand en live beeld met diafragma, sluitertijd, ISO en belichtingscorrectie
-* Intervalometer
-* Camerafirmware overzetten vanaf een .FIR-bestand dat je bij Canon downloadt
+* Verbinden via wifi (het netwerk doorzoeken, het toegangspunt van de camera, of het IP-adres) of via een USB-kabel
+* Kaartbrowser met miniaturen, nieuwste eerst, met filters voor JPEG, RAW en vandaag genomen
+* JPEG en RAW (CR2, CR3) downloaden, één bestand of een reeks, verder downloaden na een verbroken verbinding, en automatisch downloaden tijdens het fotograferen
+* Verwijderen van de kaart nadat je bevestigt
+* Openen in LumenCtrl om met één tik te downloaden en te bewerken
+* Ontspanner op afstand met Scherpstellen en Afdrukken en een zelfontspanner, en een Bluetooth-afstandsbediening voor Scherpstellen en Afdrukken (moet nog bevestigd worden op je camera)
+* Live beeld met Av, Tv, ISO en belichtingscorrectie, een raster, histogram en vergroten
+* Witbalans, transportmodus, AF-modus en beeldstijl, video starten en stoppen, en een bulb-timer
+* Intervalometer, ook met het scherm uit
+* Belichtingsbracketing en focus stacking, op camera's die dat ondersteunen
+* Gedownloade JPEG's voorzien van de positie van de telefoon (uit tot je het aanzet)
+* Firmware overzetten van een .FIR-bestand dat je zelf bij Canon gedownload hebt, met veiligheidscontroles
+* Instellingen exporteren en importeren
+* App-vergrendeling met eigen pincode en vingerafdruk, en Verbergen in screenshots / Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Rechten: internet en netwerkstatus (alleen naar de camera op je lokale netwerk), wifi-multicast (om de camera te vinden), een voorgronddienst en meldingen (intervalometer), biometrie (app-vergrendeling). Geen locatie en geen Bluetooth. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+Nog niet getest met een echte Canon-camera: de protocolcode volgt wat Canon Camera Connect verstuurt en is getest met een gesimuleerde camera. Laat weten wat werkt op de jouwe.
+
+Toestemmingen: internet en netwerkstatus (alleen naar de camera op je lokale netwerk), wifi-multicast (om de camera te vinden), een voorgronddienst en meldingen (intervalometer), Bluetooth (optioneel, alleen voor de Bluetooth-afstandsbediening), locatie (optioneel, alleen voor geotags), biometrie (alleen voor ontgrendelen met vingerafdruk) en zwevende vensters van andere apps verbergen boven het pincodescherm. Vereist een Canon-camera met bediening op afstand via wifi of via USB met EOS Utility, en Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet gemaakt door Canon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 
-Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. ShutterCtrl neemt nooit contact op met Canon.
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. ShutterCtrl maakt alleen verbinding met adressen op je lokale netwerk en neemt nooit contact op met Canon.
 
 Open source en openlijk gebouwd: ShutterCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

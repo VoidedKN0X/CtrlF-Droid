@@ -1,16 +1,25 @@
-Maps and navigation that work offline: download the maps you need once, and search, routing and navigation run on your phone. MapsCtrl has its own map style and uses OpenStreetMap data, drawn with Mapsforge and routed with BRouter.
+OpenStreetMap maps you download once, then use without a connection: search places, addresses and coordinates on the phone, plan routes by car, moped, bike and on foot, and navigate turn by turn with spoken directions that name the streets. No account, no tracking and no map tiles streamed from a server.
 
-* Offline vector maps of any country or region, in MapsCtrl's own day and night style
-* Offline search by name, address, category and coordinates
-* Routes by car, bike and on foot, worked out on the phone
-* Turn-by-turn navigation with spoken directions, speed limits, speed camera warnings and rerouting
-* Saved places, track recording, GPX import and export
-* Optional ETA sharing through your own ntfy server (off by default; never your position)
+* Offline vector maps of any country or region, in MapsCtrl's own style with day and night colours; download, update, delete, or import a Mapsforge .map file
+* Offline search by name, address, category and coordinates, with quick buttons for food, fuel, charging, parking and more, and an Open now filter
+* Home and Work for one-tap routes, and recent searches stored encrypted
+* Place sheet with address, opening hours, phone, website and other OpenStreetMap details
+* Routes by car, moped (Belgian class A, 25 km/h), bike and on foot with BRouter, worked out on the phone, with options to avoid tolls, motorways, unpaved roads and ferries
+* Up to five stops on the way, and up to two other routes to compare
+* Turn-by-turn navigation with the speed limit, speed camera warnings, spoken directions with your phone's text-to-speech (offline voices work) and rerouting
+* Optional over-speed alert
+* Public transport with Transitous (online, only when you pick Transit)
+* Hillshading, with elevation data downloaded per map
+* Saved places and tracks (stored encrypted), track recording, GPX import and export, elevation profiles, and following a GPX track
+* Optional ETA sharing through ntfy while navigating (never your position)
+* Back up and restore settings to a file
+* Opens geo: links from other apps
+* English and Dutch, following your phone's language
 
-Permissions: location (only on the phone, never sent anywhere), internet (only to download the maps, search data and routing data you choose, and for ntfy if you turn it on), and a location foreground service for navigation and track recording. Needs Android 15 or newer on a 64-bit ARM phone.
+Permissions: location (only used on the phone), internet (only to download the maps, routing and elevation data you choose, for public transport routes if you pick Transit, and for ntfy if you turn it on), and a location foreground service for navigation and track recording. Needs Android 15 or newer on a 64-bit ARM phone.
 
-Google-free and de-Googled: no Google Play services, Firebase or Google location library, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
+Google-free and de-Googled: no Google Play services, Firebase or Google location library, and the app never contacts Google. Your position comes from Android's own location service. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 
-Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind. Your location, searches and routes never leave the phone.
+Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind. Search, routes by car, moped, bike and on foot, and navigation run on the phone; only a public transport search sends its start, destination and time to Transitous.
 
 Open source and built in the open: MapsCtrl is a one-person project by VoidedKN0X, much of it written with the help of AI (Claude). Every release is built from the public code by GitHub Actions and signed with the same key.

@@ -1,0 +1,30 @@
+Eine private Offline-Galerie, die die Galerie-App deines Handyherstellers ersetzt. Sie zeigt die Fotos und Videos auf deinem Handy dort, wo sie schon liegen. Keine Cloud, kein Konto und kein KI-Dienst, und nichts wird irgendwo hochgeladen oder gescannt. Private Fotos kommen in einen verschlüsselten Tresor, und was du löschst, ist endgültig weg. Funktioniert komplett offline.
+
+* Tab Fotos, neueste zuerst und nach Tag gruppiert, mit 2 bis 6 Spalten und schnellem Scrollen durch die Jahre
+* An diesem Tag: Fotos und Videos von diesem Datum aus früheren Jahren
+* Tab Alben mit jedem Ordner, dazu Favoriten, Videos, Tresor, Duplikate und Speicher; Ordner oben anheften oder ausblenden
+* Speicherseite: wie viel Platz Fotos, Videos, der Tresor, jeder Ordner und jeder Dateityp belegen, und die größten Dateien
+* Betrachter mit Zoom (Fotos bis 200 MP werden beim Zoomen schärfer) und Ultra HDR-Fotos in HDR auf HDR-Bildschirmen
+* Videowiedergabe mit Wiedergabegeschwindigkeit und Einzelbildschritten, und animierte GIF, WebP, AVIF und HEIF
+* Fotos und Videos verschieben, kopieren und umbenennen über die eigene Bestätigung von Android (kein Zugriff auf „alle Dateien“)
+* Infos mit Datum, Größe, Kamera, Objektiv, Belichtung und dem Aufnahmeort (nur auf dem Handy angezeigt)
+* Suche nach Dateiname, Ordner oder Datum („june 2024“)
+* Mehrere auswählen zum Teilen, als Favorit markieren, Löschen oder in den Tresor verschieben
+* Öffnet Fotos und Videos aus anderen Apps und dient als Fotoauswahl, wenn eine App nach Fotos fragt
+* Bearbeiten in LumenCtrl, wenn installiert, sonst in einem Editor deiner Wahl
+* Als Hintergrund oder Kontaktfoto festlegen, und Diashows von jedem Album
+* Duplikatsuche für fast identische Fotos, auf dem Handy berechnet
+* Verschlüsselter Tresor: Fotos und Videos in den eigenen Speicher von GalleryCtrl verschoben, mit AES-256-GCM verschlüsselt
+* Löschen heißt löschen: kein Papierkorb, und Android fragt bei jedem Löschen nach Bestätigung
+* Eingeschränkter Zugriff: erlaube nur die Fotos, die du auswählst
+* Backup und Wiederherstellung der Einstellungen in einer Datei (keine PIN, Schlüssel, Tresor oder Fotos)
+* App-Sperre mit eigener PIN und Fingerabdruck sowie In Screenshots ausblenden / In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+Berechtigungen: Fotos und Videos (alle oder nur die ausgewählten), Fotostandorte (nur in Infos angezeigt), Biometrie (nur zum Entsperren per Fingerabdruck) und schwebende Fenster anderer Apps über dem PIN-Bildschirm ausblenden. Keine Internetberechtigung. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. GalleryCtrl hat überhaupt keine Internetberechtigung und verbindet sich daher nie mit irgendetwas.
+
+Open Source und öffentlich gebaut: GalleryCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

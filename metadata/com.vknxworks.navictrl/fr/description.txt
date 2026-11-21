@@ -1,0 +1,28 @@
+Un lecteur de musique complet pour les serveurs Navidrome auto-hébergés, ou pour la musique enregistrée sur le téléphone.
+
+* Onglet Titres avec toute votre bibliothèque, de A à Z ou par date d'ajout, qui s'ouvre instantanément, et Tout en aléatoire pour une file aléatoire sans fin
+* Onglet Favoris pour les titres, albums et artistes
+* Onglet Playlists avec vos playlists et celles partagées : lire, mélanger, télécharger, créer, renommer, supprimer et retirer des titres
+* Lecture en arrière-plan avec commandes sur l'écran de verrouillage et en Bluetooth
+* Paroles synchronisées qui suivent le morceau, depuis votre serveur ou, s'il n'en a pas, depuis LRCLIB
+* Minuterie de mise en veille, et un mix de titres similaires lancé depuis n'importe quel titre
+* File d'attente réorganisable, et synchronisation de la file entre appareils via votre serveur
+* Lecture sans blanc, fondu enchaîné et ReplayGain
+* Égaliseur avec les préréglages du téléphone ou vos propres niveaux, renforcement des basses, et égaliseur paramétrique jusqu'à 10 bandes
+* Téléchargement de titres, albums et playlists pour l'écoute hors ligne, d'origine ou convertis, avec Wi-Fi uniquement et limite d'espace
+* Scrobbling vers Last.fm et ListenBrainz via Navidrome
+* Pages d'album et d'artiste, recherche, et Ajouter à une playlist
+* Liens de partage vers un titre, un album ou une playlist (nécessite EnableSharing sur votre serveur)
+* Recherche de nouvelle musique sur votre serveur (comptes administrateur)
+* Plusieurs serveurs et comptes, qualité de streaming pour le Wi-Fi et les données mobiles, et en option préchargement du titre suivant en données mobiles
+* Export et import des réglages dans un fichier (sans comptes ni mots de passe)
+* Verrouillage avec son propre code PIN et empreinte digitale (la musique continue), Masquer dans les captures d'écran et Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+NaviCtrl ne communique qu'avec votre propre serveur Navidrome, et avec LRCLIB pour les paroles que votre serveur n'a pas (seulement le titre, l'artiste, l'album et la durée du morceau). La musique du téléphone ne va jamais en ligne. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte.
+
+Open source et développé en public : NaviCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

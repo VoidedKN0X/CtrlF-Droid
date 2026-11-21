@@ -1,0 +1,26 @@
+Steuert Cardo Packtalk-, Freecom X- und Spirit-Motorrad-Intercoms über Bluetooth, als privater Ersatz für die Cardo Connect-App. Kein Cardo-Konto, und nichts über dich wird irgendwohin gesendet.
+
+* Verbinden über Bluetooth LE, mit klassischem Bluetooth als Rückfall; TalkCtrl merkt sich dein Gerät und verbindet sich neu
+* Geräteinfo: Akku und Laden, Firmware-Version, Name (umbenennbar) und Seriennummer (nur auf dem Handy angezeigt)
+* Optionale Warnung bei niedrigem Akku, solange verbunden
+* Lautstärken für Lautsprecher, Intercom, Musik, Telefon und UKW, und Klangeinstellungen: automatische Lautstärke, Audioprofile, Musik teilen
+* Sprachansagen und ihre Sprache, Sprachbefehle, und VOX-Empfindlichkeit und Noise Gate des Mikrofons
+* UKW-Radio: einstellen, suchen, scannen, automatisch einstellen, sechs Senderspeicher mit eigenen Sendernamen, Region und RDS
+* Intercom: Mesh-Gruppen, Bluetooth-Intercom-Kanäle A/B/C und Kurzwahl
+* Fahrmodus mit großen Buttons, die du mit Handschuhen treffen kannst, und eingeschaltetem Bildschirm
+* Profile (Solo, Duo, Gruppe) zum Wechseln mit einem Tipp, Exportieren und Importieren
+* Einstellungsdatei und Diagnose-Export (ohne Name, Seriennummer oder Adresse deines Geräts)
+* Zurücksetzen auf Werkseinstellungen, mit Bestätigung
+* Firmware-Update vom Update-Server von Cardo oder aus einer Datei, die du lädst, mit Fortschritt, Abbrechen und Fortsetzen; nur neuere Firmware, mit mindestens 50 % Akku
+* App-Sperre mit eigener PIN und Fingerabdruck sowie In Screenshots ausblenden / In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+Noch nicht mit einem echten Cardo-Gerät getestet, vor allem die Firmware-Übertragung ist ungetestet. Einstellungen, die nicht bestätigt werden konnten, sind ausgegraut als Muss auf deinem Gerät bestätigt werden. Bitte melde, was mit deinem funktioniert.
+
+Berechtigungen: Geräte in der Nähe (Bluetooth-Suche, als nie für den Standort markiert, und Verbinden), Internet (nur Firmware-Prüfung und -Download, wenn du darauf tippst), ein Vordergrunddienst und Benachrichtigungen (Firmware-Updates und die Akkuwarnung), Biometrie (nur für den Fingerabdruck) und schwebende Fenster über dem PIN-Bildschirm ausblenden. Benötigt ein Cardo-Gerät mit dem neueren Protokoll und Android 15 oder neuer auf einem 64-Bit-ARM-Handy mit Bluetooth LE. Inoffizielle App, nicht von Cardo.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. TalkCtrl geht nur online, wenn du auf Nach Update suchen oder Herunterladen tippst, und dann nur zum öffentlichen Update-Server von Cardo, mit nur dem Modellnamen.
+
+Open Source und öffentlich gebaut: TalkCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

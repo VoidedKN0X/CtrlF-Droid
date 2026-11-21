@@ -1,0 +1,27 @@
+Une application Téléphone complète qui remplace le numéroteur et l'écran d'appel : clavier avec recherche de contacts, historique d'appels, contacts avec un numéro et écran des appels entrants et en cours. Les appels passent toujours par la téléphonie de votre téléphone : carte SIM, services de l'opérateur et appels d'urgence fonctionnent comme avant. Fonctionne entièrement hors ligne.
+
+* Écran d'appel pour les appels entrants, sortants et en attente, aussi sur l'écran de verrouillage : répondre, refuser, refuser avec un SMS (aussi avec vos propres messages), couper le micro, tonalités du clavier, haut-parleur, casque et Bluetooth, mise en attente, ajout d'un appel, permutation et fusion en conférence
+* Clavier avec lettres, tonalités et vibration désactivables, recherche dans vos contacts pendant la saisie, et numérotation rapide sur les touches 2 à 9
+* Récents avec les appels successifs regroupés, les appels manqués en rouge, un filtre Manqués, et une recherche par nom, numéro ou vos propres notes et étiquettes
+* Notes et étiquettes sur les appels (stockées chiffrées), rappels pour rappeler, et export de votre historique d'appels en fichier CSV
+* Filtrage des appels avec vos propres règles (motifs de numéros, appelants absents de vos contacts, numéros masqués, vos propres listes) qui rejettent, rendent silencieux ou autorisent ; les numéros d'urgence ne sont jamais filtrés
+* Enregistrement des appels via Shizuku (sans root) : désactivé, demander à chaque appel, toujours, numéros inconnus ou contacts choisis ; FLAC, WAV, Opus ou AAC, stocké chiffré dans un espace privé. Jamais par le micro
+* Mode silencieux programmé, avec les favoris ou tous les contacts qui passent quand même ; les numéros d'urgence sonnent toujours
+* Confirmation facultative avant d'appeler, et téléphone retourné face contre la table pour couper la sonnerie
+* Contacts avec un numéro de téléphone, favoris en haut, recherche, et choix du numéro pour les contacts qui en ont plusieurs
+* Notifications d'appels manqués avec Rappeler et Message
+* Numéros bloqués, avec la liste de blocage de votre téléphone pour les appels et les SMS
+* Deux cartes SIM : choisissez la SIM pour chaque appel et voyez sur quelle SIM passe un appel
+* Les liens de numéros de téléphone et les boutons « Appeler » d'autres applications ouvrent le clavier de CallCtrl avec le numéro déjà saisi
+* Export et import de vos réglages dans un fichier
+* Verrouillage avec code PIN et empreinte digitale (vous pouvez toujours répondre aux appels entrants), et Masquer dans les captures d'écran / Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+* Fonctionne sur toute ROM Android comme application normale, sans root
+
+Autorisations : téléphone, journal d'appels, contacts, notifications et alertes plein écran (écran d'appel, appels manqués), maintien éveillé (écran éteint contre l'oreille), lancement au démarrage (rappels après un redémarrage), Shizuku (uniquement pour l'enregistrement, après votre accord), biométrie (uniquement pour l'empreinte) et masquage des fenêtres flottantes sur l'écran du code PIN. Aucune autorisation Internet. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte. CallCtrl n'a aucune autorisation d'accès à Internet et ne se connecte donc jamais à rien.
+
+Open source et développé en public : CallCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

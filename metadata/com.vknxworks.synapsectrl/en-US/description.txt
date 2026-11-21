@@ -1,17 +1,21 @@
-An admin app for your self-hosted Matrix Synapse server, using Synapse's admin API. It's an admin tool, not a chat client: for chatting, use ChatCtrl or another Matrix app.
+An admin app for Synapse, the Matrix homeserver. It uses Synapse's admin API to manage users, invites, rooms, media, reports and server health. It's an admin tool, not a chat client: for chatting, use ChatCtrl or any other Matrix app.
 
-* Overview with users, rooms, media and reports, a needs-attention list and health checks for discovery, federation and calls (MatrixRTC), without any outside tester
-* Users: search, filter and sort; create users; devices, rooms, media and rate limits; reset password, admin, shadow-ban, suspend, lock and deactivate (with GDPR erase)
-* Invites: registration tokens, and a ready-made invite to share
-* Rooms: members and settings, make yourself room admin, block, quarantine and delete with live progress
-* Media: storage per user, purge cached remote media, delete old or large local media, quarantine
-* Event and user reports, federation destinations with reset connection, and server notices
-* Notifications from background checks (new reports, failing health checks, new users, media over a limit, unreachable servers), with optional push through ntfy
-* Home screen widget and app shortcuts: New invite, Users, Reports
-* Works with Synapse's LAN address, so the admin API can stay off the internet
-* Several servers, read-only mode, typed confirmation for anything that can't be undone, app lock with its own PIN and fingerprint, certificate pinning and screenshot protection
+* Overview: version, users, rooms, media size and open reports, an attention list and health checks for discovery, federation and more
+* Users: search, filter and sort, create users with a generated password, find an account by e-mail address, edit e-mail addresses and phone numbers, devices and sessions, and admin actions
+* Invites: registration tokens with uses and expiry, and share a ready-made invite through Android's share sheet
+* Rooms: search, filter and sort, settings, state and members, a message browser, purge old history, block, quarantine media and more
+* Media: storage per user, quarantine and delete, purge cached remote media, and delete old or large local media
+* Reports: event reports and user reports, straight to the sender's account
+* Federation: every server yours talks to, failing ones first, with reset connection
+* Server notices to one user or every active local user
+* Notifications from background checks: new reports, failing health checks, unreachable servers, new users and media over a limit, with optional push through ntfy
+* App shortcuts: New invite, Users, Reports
+* Safe by design: read-only mode per server, a confirmation for every change, typed-in IDs for risky actions, app lock with Confirm changes, certificate pinning, Hide in screenshots and Hide in recent apps, and access tokens encrypted with the Android Keystore
+* Several servers, signed in with an admin password (never stored) or an access token
+* Back up and restore settings to a file (never servers, tokens, the PIN or certificates)
+* English and Dutch, following your phone's language
 
-Needs a Synapse server with a server admin account, and Android 15 or newer on a 64-bit ARM phone.
+SynapseCtrl only talks to the Synapse servers you add, plus your server's public discovery endpoints for the health checks. Needs a Synapse server and a server admin account, and Android 15 or newer on a 64-bit ARM phone.
 
 Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 

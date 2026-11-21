@@ -1,19 +1,26 @@
-Volg en beheer je TrueNAS-server (25.04 of nieuwer) vanaf je telefoon: een snel alternatief voor de webinterface, gemaakt voor aanraking.
+Een app voor TrueNAS: een snel alternatief voor de webinterface, gemaakt voor aanraking, om de gezondheid van je opslag in het oog te houden, je data te beschermen en het dagelijkse beheer te doen.
 
-* Overzicht met een lijst van wat aandacht vraagt, een systeemkaart, live grafieken en je pools
-* Live waarschuwingen met wegklikken en terugzetten
-* Pools met status, ruimte en indeling, en scrubs met live voortgang
-* Datasets: aanmaken, quota, versleuteling vergrendelen en ontgrendelen, en verwijderen met een voorbeeld
+* Overzicht met een lijst met aandachtspunten voor alerts, ongezonde of volle pools, falende schijven, achterstallige scrubs, mislukte of verouderde back-ups, gestopte services, gecrashte apps en wachtende updates, plus live grafieken van CPU, geheugen en netwerk
+* Alerts die live bijwerken, met negeren en terugzetten
+* Opslag: pools met gezondheid, ruimte en indeling, scrubs met live voortgang, een schijf offline of online zetten, een schijf vervangen, en een pool upgraden
+* Datasets als boomstructuur: aanmaken, quota bewerken, versleutelde datasets vergrendelen en ontgrendelen, en verwijderen met een voorbeeld
 * Schijven met temperaturen, grafieken en SMART-status
-* Taken voor snapshots, replicatie, cloudsynchronisatie en rsync; snapshots maken, terugzetten en klonen
-* SMB- en NFS-shares, wie verbonden is, en de diensten erachter
-* Apps en de app-catalogus, jobs, updates, netwerk, de TrueNAS-shell, herstarten en afsluiten
-* Meldingen van controles op de achtergrond, en TrueNAS-waarschuwingen gepusht via ntfy
-* Widgets en een snelle-instellingentegel
-* Meerdere servers, API-sleutel of wachtwoord met tweestapsverificatie; de laatste toestand blijft op het scherm als je offline bent
-* Alleen-lezenmodus, getypte bevestigingen, app-vergrendeling met eigen pincode en vingerafdruk, certificaat-pinning en blokkeren van screenshots
+* Bescherming: snapshot-, replicatie-, cloudsync-, rsync- en scrubtaken met hun schema en de leeftijd van de laatste goede back-up; voer ze meteen uit
+* Snapshots: bekijken, nemen, verwijderen, terugzetten en klonen
+* Delen: SMB- en NFS-shares aanmaken, bewerken en verwijderen, zien wie verbonden is, en de services erachter
+* Apps: starten, stoppen, opnieuw uitrollen, upgraden, verwijderen, live logs, Alle apps bijwerken, en de appcatalogus met installatieformulieren
+* Taken, TrueNAS-updates, netwerkinterfaces, de shell, herstarten en uitzetten
+* Virtuele machines en containers, gebruikers en groepen, UPS-status, iSCSI-overzicht, auditlog, boot environments, cronjobs en de configuratieback-up
+* Meldingen van controles op de achtergrond, en TrueNAS-alerts binnen enkele seconden gepusht via ntfy
+* Optionele waarschuwingen over de gezondheid van schijven via een aparte controle op de achtergrond
+* Link met ProxCtrl: open de TrueNAS-VM in ProxCtrl als TrueNAS op Proxmox draait
+* Meerdere servers, aangemeld met een API-sleutel of een wachtwoord (codes voor tweestapsverificatie werken), met wat elke aanmelding mag doen
+* Werkt offline: de laatst gekende toestand blijft op het scherm, gemarkeerd als verouderd
+* Veilig ontworpen: alleen-lezenmodus, bevestigingen voor alles wat iets kan verstoren, certificaat-pinning, app-vergrendeling met eigen pincode en vingerafdruk, Verbergen in screenshots en Verbergen in recente apps
+* Instellingenbestand (nooit sleutels, wachtwoorden of vertrouwde certificaten)
+* Engels en Nederlands, volgens de taal van je telefoon
 
-HTTPS op je TrueNAS is aangeraden (een zelfondertekend certificaat is prima); gewone HTTP alleen voor je eigen server, na een waarschuwing, met aanmelden via wachtwoord. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan iXsystems.
+TrueCtrl praat alleen met je eigen TrueNAS-servers, je ntfy-server als je schijfwaarschuwingen daarheen laat posten, en de afbeeldingen van een catalogusapp als je erom vraagt. Vereist TrueNAS 25.04 of nieuwer (Community Edition), en Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 

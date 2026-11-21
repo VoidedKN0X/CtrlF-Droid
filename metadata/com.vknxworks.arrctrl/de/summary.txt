@@ -1,0 +1,1 @@
+Eine App für dein selbst gehostetes Radarr, Sonarr, qBittorrent und mehr

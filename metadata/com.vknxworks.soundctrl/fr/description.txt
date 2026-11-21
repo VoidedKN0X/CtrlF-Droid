@@ -1,0 +1,23 @@
+Une seule application privée pour vos casques, écouteurs et enceintes JBL, à la place de JBL Headphones et JBL Portable. Elle trouve vos appareils JBL en Bluetooth, affiche leur batterie et leur firmware, et modifie leurs réglages. Pas de compte, pas de cloud JBL et pas de statistiques.
+
+* Vos appareils dans une seule liste, mémorisés sur ce téléphone avec leur modèle, firmware et dernier niveau de batterie, et Chercher des appareils pour trouver les appareils JBL à proximité
+* Batterie : le niveau de l'enceinte, ou de l'écouteur gauche et droit et du boîtier quand l'appareil les indique
+* Casques et écouteurs (modèles 2024-2025) : contrôle du bruit (désactivé, réduction de bruit, Ambient Aware, TalkThru), gestes tactiles, extinction automatique et messages vocaux
+* Casques plus anciens : batterie, firmware et réduction de bruit activée/désactivée
+* Enceintes : renommer, sons de retour, PartyBoost, Auracast activé/désactivé, canal stéréo, Localiser, et son intérieur/extérieur sur la BoomBox
+* Mise à jour du firmware depuis le serveur de fichiers public de Harman, vérifiée par MD5 ; uniquement un firmware plus récent, sur un appareil chargé et inactif, avec progression, Arrêter et reprise
+* Honnête sur les lacunes : tout ce dont les commandes exactes n'ont pas pu être établies pour votre modèle est désactivé et marqué À confirmer sur votre appareil ; SoundCtrl n'envoie jamais de commandes devinées
+* Journal du protocole (en mémoire uniquement) à partager pour un rapport de bug
+* Export et import des réglages
+* Verrouillage avec son propre code PIN et empreinte digitale, et Masquer dans les captures d'écran / Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+État : précoce. SoundCtrl n'a pas encore été testé sur un vrai appareil JBL, et l'écriture du firmware en particulier n'est pas testée. Signalez ce qui fonctionne sur votre modèle.
+
+Autorisations : appareils à proximité (recherche Bluetooth, marquée jamais pour la localisation, et connexion), Internet (seulement Rechercher une mise à jour et le téléchargement du firmware, quand vous les touchez), service de premier plan et notifications (seulement pendant une mise à jour du firmware), biométrie (uniquement pour l'empreinte) et masquage des fenêtres flottantes sur l'écran du code PIN. Nécessite le Bluetooth Low Energy, et Android 15 ou plus récent sur un téléphone ARM 64 bits. Application non officielle, non créée par JBL ni Harman.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte. SoundCtrl ne va en ligne que quand vous touchez Rechercher une mise à jour ou téléchargez un firmware, et uniquement vers le serveur de fichiers public de Harman.
+
+Open source et développé en public : SoundCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

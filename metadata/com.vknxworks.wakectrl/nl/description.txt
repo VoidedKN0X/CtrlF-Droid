@@ -1,18 +1,29 @@
-Houdt het scherm van je telefoon aan wanneer jij dat wilt: met de hand, voor een bepaalde tijd, of automatisch terwijl gekozen apps open zijn, tijdens het laden of terwijl een Bluetooth-toestel verbonden is.
+Voorkomt dat je scherm uitgaat terwijl je leest, kookt, een kaart volgt of presenteert. Zet het zelf aan, met een optionele timer, of laat het vanzelf aangaan in de situaties die je kiest. Geen advertenties, geen account en geen aankopen in de app. Werkt volledig offline.
 
-* Met de hand wakker houden, met een optionele timer, vanuit de app, een snelle-instellingentegel, een startschermwidget of een snelkoppeling
-* AppWake: blijft aan terwijl de apps die je kiest op de voorgrond staan
-* ChargeWake: blijft aan tijdens het laden, optioneel alleen bij een bepaald type lader
-* BTWake: blijft aan terwijl een gekozen Bluetooth-toestel verbonden is
-* Optionele helderheid zolang het scherm aan gehouden wordt, en "Dimmen toestaan"
-* Stopt vanzelf bij een lage batterij (met een uitzondering), en herinnert je na 3 uur
-* Andere apps (Tasker, Home Assistant) kunnen het aan- of uitzetten, alleen als jij dat toestaat
-* App-vergrendeling met eigen pincode en vingerafdruk, Verbergen in screenshots en Verbergen in recente apps
+* Houd het scherm aan met één tik, tot je het uitzet of voor een vaste tijd (5 minuten tot 2 uur, of een duur die je zelf ingeeft, tot 24 uur), met een live aftelling
+* AppWake: terwijl apps die je kiest op het scherm staan, elk optioneel alleen tijdens het laden en met een eigen tijdslimiet
+* ChargeWake: terwijl de telefoon laadt
+* BTWake: terwijl een gekoppeld Bluetooth-toestel dat je kiest verbonden is (je auto, een speaker)
+* ScheduleWake: tijdens vaste uren, ook over middernacht heen
+* DevWake: terwijl een debugbuild van een app op het scherm staat
+* MediaWake: terwijl er muziek, een podcast of een video speelt
+* DockWake: terwijl de telefoon in een dock staat
+* HeadsetWake: terwijl een koptelefoon of headset verbonden is
+* Schermhelderheid terwijl het aan blijft (daarna teruggezet), of dimmen als je niets doet
+* Zakbeveiliging: laat het scherm slapen terwijl de nabijheidssensor bedekt is
+* Batterijzorg: stoppen bij een laag batterijniveau of als de batterij heet wordt, en een herinnering na 3 uur op batterij
+* Gaat verder na een herstart als het aanstond
+* Een snelle-instellingentegel (met Timers doorlopen), een snelkoppeling en een aan/uit-knop in de melding
+* Werkt met Tasker, Home Assistant, MacroDroid en andere, alleen als je dat toestaat
+* Je instellingen en automatiseringen exporteren en importeren, en een activiteitenlog dat versleuteld op de telefoon blijft
+* Werkt op strenge telefoons zoals ColorOS, zonder overlay en zonder toestemming "Weergeven over andere apps"
+* App-vergrendeling met eigen pincode en vingerafdruk, en Verbergen in screenshots / Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Rechten: wakelock en een voorgronddienst (om het scherm aan te houden), meldingen, systeeminstellingen wijzigen (optioneel, voor de helderheid), gebruikstoegang (optioneel, voor AppWake: alleen welke app op de voorgrond staat), Bluetooth verbinden (optioneel, voor BTWake), starten bij opstarten, uitzondering op batterijoptimalisatie (optioneel), biometrie (app-vergrendeling). Geen internet en geen "Weergeven over andere apps". Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+Toestemmingen: wakker houden en een voorgronddienst (om het scherm aan te houden), meldingen, systeeminstellingen wijzigen (optioneel, voor de helderheid), gebruikstoegang (optioneel, voor AppWake en DevWake: alleen welke app vooraan staat), Bluetooth (optioneel, voor BTWake), starten bij opstarten, wekkers en herinneringen (optioneel), uitzondering op batterijoptimalisatie (optioneel), biometrie (alleen voor ontgrendelen met vingerafdruk) en zwevende vensters van andere apps verbergen boven het pincodescherm. Geen internet en geen "Weergeven over andere apps". Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 
-Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. WakeCtrl heeft helemaal geen internettoestemming.
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. WakeCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met iets.
 
 Open source en openlijk gebouwd: WakeCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

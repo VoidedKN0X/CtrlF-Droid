@@ -1,0 +1,28 @@
+Ein vollständiger Musikplayer für selbst gehostete Navidrome-Server oder für Musik auf dem Handy.
+
+* Tab Songs mit deiner ganzen Mediathek, von A bis Z oder nach Hinzufügedatum, der sofort öffnet, und Alles zufällig für eine endlose Zufallswarteschlange
+* Tab Favoriten für Songs, Alben und Künstler
+* Tab Playlists mit deinen und geteilten Playlists: abspielen, zufällig abspielen, herunterladen, erstellen, umbenennen, löschen und Songs entfernen
+* Wiedergabe im Hintergrund mit Steuerung auf dem Sperrbildschirm und über Bluetooth
+* Synchronisierte Songtexte, die dem Song folgen, von deinem Server oder, wenn er keine hat, von LRCLIB
+* Sleep-Timer, und ein Mix ähnlicher Songs, gestartet von jedem Song
+* Warteschlange zum Umsortieren, und Synchronisation der Warteschlange zwischen Geräten über deinen Server
+* Lückenlose Wiedergabe, Crossfade und ReplayGain
+* Equalizer mit den Voreinstellungen deines Handys oder eigenen Pegeln, Bassverstärkung und ein parametrischer Equalizer mit bis zu 10 Bändern
+* Downloads von Songs, Alben und Playlists zum Offline-Hören, original oder umgewandelt, mit nur WLAN und Speicherlimit
+* Scrobbeln zu Last.fm und ListenBrainz über Navidrome
+* Album- und Künstlerseiten, Suche und Zur Playlist hinzufügen
+* Freigabelinks zu einem Song, Album oder einer Playlist (benötigt EnableSharing auf deinem Server)
+* Nach neuer Musik auf deinem Server suchen (Admin-Konten)
+* Mehrere Server und Konten, Streaming-Qualität für WLAN und mobile Daten, und optional den nächsten Song im Voraus über mobile Daten laden
+* Export und Import der Einstellungen als Datei (keine Konten oder Passwörter)
+* App-Sperre mit eigener PIN und Fingerabdruck (die Musik spielt weiter), In Screenshots ausblenden und In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+NaviCtrl spricht nur mit deinem eigenen Navidrome-Server und mit LRCLIB für Songtexte, die dein Server nicht hat (nur Titel, Künstler, Album und Länge des Songs). Musik auf dem Handy geht nie online. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art.
+
+Open Source und öffentlich gebaut: NaviCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

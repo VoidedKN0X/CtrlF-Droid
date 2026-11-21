@@ -1,17 +1,23 @@
-Maak van de infrarood-blaster (IR) van je telefoon een tv-afstandsbediening.
+Een afstandsbedieningsapp voor Android-telefoons met een infraroodzender (IR-blaster). Zoek je toestel in de ingebouwde codebibliotheek, kies je tv-merk of importeer een Flipper Zero-bestand, en bedien het vanaf je telefoon. Werkt volledig offline.
 
-* Codebibliotheek met meer dan 8.500 afstandsbedieningen, ingebouwd en offline
+* Codebibliotheek met meer dan 8.500 afstandsbedieningen voor tv's, soundbars, projectors, airco's, ventilatoren, lampen en meer, ingebouwd in de app
 * Probeer elke knop uit voor je een afstandsbediening bewaart
-* Zet elke tv uit door alle aan/uit-codes voor tv's af te gaan
-* Kant-en-klare afstandsbedieningen voor Samsung, LG, Sony, Philips en Vizio, plus Zoek mijn tv
-* Flipper Zero .ir-bestanden importeren en exporteren, elke afstandsbediening bewerken of er knop per knop een maken
-* Volledige tv-indeling met volume-, kanaal- en pijltjestoetsen die herhalen als je ze ingedrukt houdt
-* NEC, Samsung, Sony SIRC, RC5/RC6, Pronto en ruwe codes
-* Back-up en herstel van alle afstandsbedieningen in één bestand
-* App-vergrendeling met eigen pincode en optioneel ontgrendelen met vingerafdruk
-* Donkere en lichte thema's die je telefoon volgen, en een indeling voor tablets en vouwtelefoons
+* Elke tv uitzetten: stuurt alle aan/uit-codes voor tv's na elkaar tot de tv uitgaat
+* Kant-en-klare afstandsbedieningen voor tv's van Samsung, LG, Sony, Philips en Vizio, en Zoek mijn tv om uit te zoeken welke de jouwe gebruikt
+* Importeer Flipper Zero-.ir-bestanden, LIRC-definities en irplus-bestanden, of bouw een afstandsbediening knop per knop
+* Volledige tv-indeling met aan/uit, ingang, pijltjestoetsen, volume, kanalen, afspeeltoetsen en cijfertoetsen; ingedrukt houden om te herhalen, en de volumeknoppen van je telefoon bedienen het volume van de afstandsbediening
+* Macro's: meerdere knoppen op een of meer afstandsbedieningen met één tik, met een pauze naar keuze na elke stap
+* Airco-afstandsbedieningen onthouden hun modus, temperatuur en ventilator
+* Kamers om je afstandsbedieningen te groeperen, en een eigen indeling met 2 tot 4 knoppen per rij in je eigen volgorde
+* Slaaptimer: druk één keer op Aan/uit (of een andere knop) na 15 minuten tot 2 uur, ook met het scherm uit
+* Bewerk elke afstandsbediening, of exporteer ze als Flipper Zero-bestand
+* Gangbare IR-codes: NEC, Samsung, Sony SIRC, Philips RC5/RC6, Panasonic, JVC, Denon, Sharp, Pronto hex en ruwe timings
+* Maak een back-up van alle afstandsbedieningen en instellingen in een bestand en zet die terug, ook op een andere telefoon
+* Bewaarde afstandsbedieningen worden versleuteld op de telefoon opgeslagen
+* App-vergrendeling met eigen pincode en vingerafdruk
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Vereist een telefoon met een ingebouwde IR-blaster, met Android 15 of nieuwer op een 64-bit ARM-telefoon.
+Toestemmingen: de IR-blaster, biometrie (alleen voor ontgrendelen met vingerafdruk), zwevende vensters van andere apps verbergen boven het pincodescherm, en exacte alarmen voor de slaaptimer (alleen als je dat toestaat). Geen internettoestemming. Vereist een telefoon met ingebouwde IR-blaster, en Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 

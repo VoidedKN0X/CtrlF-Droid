@@ -1,0 +1,27 @@
+Une application de messagerie dans l'esprit de Thunderbird : plusieurs comptes, dossiers, recherche et pièces jointes, en lien direct avec vos propres serveurs de messagerie via IMAP et SMTP. Aucun serveur MailCtrl entre les deux, aucun pistage, et rien ne vient de Google.
+
+* Plusieurs comptes, chacun avec son nom, sa couleur, sa signature et ses notifications, plus des identités et alias d'envoi
+* Toutes les boîtes de réception ensemble, les plus récents d'abord, ou un compte à la fois
+* Chiffrement OpenPGP intégré : lire et envoyer des messages chiffrés et signés, créer ou importer des clés, Autocrypt, sans autre application
+* Messages S/MIME signés et chiffrés avec votre certificat depuis un fichier .p12/.pfx
+* Tous vos dossiers avec le nombre de non-lus, et les conversations sur une seule ligne
+* Lecture sûre : HTML sans scripts, et images d'Internet bloquées jusqu'à ce que vous les chargiez ; e-mails HTML en sombre en mode sombre
+* Écrire, répondre, répondre à tous et transférer, avec Cc, Cci et pièces jointes, et suggestions de destinataires sans l'autorisation des contacts
+* Brouillons gardés chiffrés sur le téléphone, Envoyer plus tard, Annuler l'envoi et Mettre en attente
+* Archiver, supprimer, marquer et déplacer, sélection multiple, et actions de balayage avec Annuler
+* Recherche sur le serveur, dans un dossier ou tous les dossiers
+* Notifications de nouveaux messages avec Marquer comme lu et Supprimer : vérifications en arrière-plan, instantanées avec ntfy, ou instantanées via une connexion ouverte (IMAP IDLE)
+* Tout fournisseur IMAP, Gmail avec un mot de passe d'application, et Proton Mail via hydroxide ou Proton Mail Bridge sur votre propre serveur
+* Certificats auto-signés que vous choisissez d'approuver, reconnus à leur empreinte exacte
+* Liens mailto: et Partager vers MailCtrl depuis n'importe quelle application
+* Sauvegarde et restauration des réglages et des données de compte (jamais les mots de passe) dans un fichier
+* Verrouillage avec son propre code PIN et empreinte digitale, Masquer dans les captures d'écran et Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+Autorisations : Internet (vos serveurs de messagerie), état du réseau, notifications (nouveaux messages), lancement au démarrage et maintien éveillé (vérifications en arrière-plan), service de premier plan (la connexion ouverte, si vous l'activez), ignorer l'optimisation de la batterie (demandé seulement quand vous touchez la ligne Batterie), biométrie (uniquement pour l'empreinte) et masquage des fenêtres flottantes sur l'écran du code PIN. Pas de contacts, position, appareil photo, micro, stockage ni téléphone. Nécessite un compte de messagerie avec accès IMAP et SMTP, et Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google (sauf les serveurs de messagerie de Gmail, si vous ajoutez un compte Gmail). Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte. MailCtrl ne se connecte qu'à vos propres serveurs de messagerie (IMAP et SMTP), à votre propre adresse ntfy quand vous envoyez un test, et au domaine de messagerie d'un contact quand vous touchez Rechercher pour une clé OpenPGP manquante. Il n'y a pas de serveur MailCtrl ni de recherche en ligne des réglages de serveur.
+
+Open source et développé en public : MailCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

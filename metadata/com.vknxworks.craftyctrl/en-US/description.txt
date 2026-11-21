@@ -1,18 +1,26 @@
-Manage your Minecraft servers on a self-hosted Crafty Controller 4 panel.
+An app for Crafty Controller 4, the self-hosted Minecraft server panel. Start, stop and watch your servers, use the console and manage backups without opening a browser.
 
-* Server list with live status, CPU, memory, players and uptime, and a broadcast to every running server
-* Start, restart, stop and kill with a fingerprint check and optional in-game countdown
-* Live console with search, filters, quick commands and name completion
-* CPU, memory and player history charts
-* server.properties, whitelist, operators, bans and player actions
-* Turn plugins and mods on or off, add or remove jars
-* File browser with text editor, upload and unzip
-* Backups and scheduled tasks
+* Server list with live status, CPU, memory, players and uptime, pushed live by Crafty, and a broadcast to every running server
+* Start, restart, stop and kill, with a fingerprint or screen lock check first and an optional in-game countdown
+* Live console with search, filters, quick commands and player-name completion
+* Logs, and history charts for CPU, memory and players
+* Server settings: every server.properties option, whitelist, operators and bans
+* Players: message, kick, ban, make operator, change game mode or clear inventory
+* Plugins and mods: turn them on or off, add or remove jars
+* File browser with a text editor, upload, unzip and download to the phone
+* Backups and scheduled tasks: run, edit, restore, schedule and download
+* Progress notifications while a server starts or stops or a backup runs
 * Create, clone, update and delete Java and Bedrock servers
-* Crash, stop and player join/leave alerts, with optional instant push from Crafty through ntfy
-* App lock with its own PIN and fingerprint, and switches to hide the app from screenshots and recent apps
+* Users, roles and the panel's audit log
+* Several panels, switched from the You page
+* Alerts when a server stops or crashes, even with the app closed, and player join and leave alerts
+* Push from Crafty through ntfy (UnifiedPush), set up with one tap
+* HTTPS by default; plain HTTP only for your own panel after a warning
+* Back up and restore the app's settings to a file (never a login, address or PIN)
+* App lock with its own PIN and fingerprint, your login encrypted while locked, Hide in screenshots and Hide in recent apps
+* English and Dutch, following your phone's language
 
-Needs Crafty Controller 4.x over HTTPS with a certificate Android trusts (plain HTTP only for your own panel, after a warning), and Android 15 or newer on a 64-bit ARM phone. Unofficial app, not affiliated with the Crafty Controller team.
+CraftyCtrl only talks to your Crafty panel, plus Mojang to look up a player name for a whitelist, operator or ban, and Crafty's download catalog on the Create server screen. Needs Crafty Controller 4.x (4.4 or newer for push), and Android 15 or newer on a 64-bit ARM phone.
 
 Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 

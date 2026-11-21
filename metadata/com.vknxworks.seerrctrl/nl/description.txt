@@ -1,18 +1,24 @@
-Ontdek, vraag aan en beheer films en series op je zelfgehoste Seerr-, Jellyseerr- of Overseerr-server.
+Een app voor Seerr (en het oudere Jellyseerr en Overseerr): ontdek, vraag aan en beheer films en series op je zelfgehoste server, met alles wat de webinterface kan.
 
-* Aanmelden met Jellyfin/Emby (Quick Connect), Plex of een Seerr-account
-* Ontdekken met de schuifbalken en filters van de webinterface, plus zoeken
-* Titelpagina's met beoordelingen, cast, collecties, aanbevelingen en een knop Afspelen voor je mediaserver
-* Films en series aanvragen, ook in 4K, met seizoenen kiezen en geavanceerde opties
-* Aanvragen goedkeuren of weigeren met een veegbeweging
-* Meldingen voor je aanvragen en problemen, meteen via ntfy, met Goedkeuren/Weigeren voor beheerders (niet terwijl de app-vergrendeling aan staat)
-* Kalender met wat binnenkort komt, Kijklijst en Profiel
-* Problemen melden, erop reageren en oplossen
-* Volledig beheer: gebruikers, rechten, quota, blokkeerlijst, Radarr/Sonarr, taken en instellingen
-* App-vergrendeling met pincode en vingerafdruk; indeling voor tablets en vouwtelefoons
-* Standaard privé: titels verborgen in meldingen op het vergrendelscherm, geen afbeeldingen van Gravatar of Plex tenzij je ze aanzet, en optioneel verbergen in screenshots
+* Aanmelden met Jellyfin/Emby (ook Quick Connect), Plex, of een Seerr-account
+* Ontdekken met dezelfde rijen en filters als de webinterface, meteen zichtbaar als je de app opent, en zoeken naar titels, personen, trefwoorden en studio's
+* Deel een TMDB- of IMDb-link naar SeerrCtrl en de titel opent, klaar om aan te vragen
+* Titelpagina's met beoordelingen, cast en crew, collecties, aanbevelingen, gelijkaardige titels en een knop Afspelen voor je mediaserver
+* Films en series aanvragen, ook in 4K, met seizoenen kiezen en geavanceerde opties, of alle ontbrekende films van een collectie in één keer
+* Lijst met aanvragen: swipe om goed te keuren of af te wijzen, of selecteer er meerdere tegelijk
+* Meldingen als je aanvragen goedgekeurd, afgewezen, mislukt of beschikbaar zijn en als er op problemen gereageerd wordt; beheerders krijgen ook nieuwe aanvragen met knoppen Goedkeuren/Afwijzen
+* Directe meldingen met ntfy (UnifiedPush), met controles op de achtergrond als reserve
+* Kalender met wat eraan komt, Kijklijst en Profiel met je aanvragen, quota en statistieken
+* Problemen: melden, reageren en oplossen
+* Meldingsvoorkeuren per gebruiker, en volledig beheer: gebruikers, rechten, quota, de blokkeerlijst, Radarr/Sonarr, meldingskanalen, taken, logs en elke serverinstelling
+* Openen in ArrCtrl vanaf pagina's van films en series
+* Back-up en herstel van de instellingen in een bestand (nooit je server, aanmelding, pincode of certificaat)
+* Standaard privé: geen titels of namen op het vergrendelscherm, en profielfoto's van Gravatar en Plex uit tenzij je ze aanzet
+* App-vergrendeling met eigen pincode en vingerafdruk, Verbergen in screenshots en Verbergen in recente apps
+* Indeling voor tablets en vouwtelefoons
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan de projecten Seerr, Jellyseerr of Overseerr.
+SeerrCtrl praat alleen met je Seerr-server, plus de afbeeldingsserver van TMDB voor posters (tenzij je server afbeeldingen zelf bewaart), plex.tv terwijl je je met Plex aanmeldt, en Gravatar en Plex voor profielfoto's als je die aanzet. Vereist Seerr, Jellyseerr of Overseerr, en Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 

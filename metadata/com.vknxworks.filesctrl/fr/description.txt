@@ -1,0 +1,28 @@
+Un gestionnaire de fichiers à fort contraste dans l'esprit de Material Files, avec le stockage réseau intégré : NFS, SMB, SFTP, FTP et WebDAV. Pas besoin de root.
+
+* Stockage local : mémoire interne, cartes SD et clés USB, et en option Android/data et Android/obb via Shizuku
+* Stockage réseau depuis un seul bouton Ajouter un réseau : NFS (v3 et v4), SMB (2/3), SFTP (avec hôtes de rebond), FTP/FTPS et WebDAV (Nextcloud, ownCloud et autres)
+* Ouverture des fichiers réseau dans n'importe quelle application (les vidéos sont lues en streaming sans téléchargement préalable), et vos serveurs dans le sélecteur de fichiers du système
+* Copier, déplacer, renommer et supprimer entre votre téléphone et n'importe quel serveur en arrière-plan, avec une liste des transferts pour mettre en pause, reprendre, annuler et réessayer
+* Synchronisation de dossiers à sens unique entre deux dossiers quelconques, avec d'abord un essai à blanc et un mode miroir facultatif
+* Analyseur de stockage : ce qui occupe la place dans un dossier, sur le téléphone ou un serveur
+* Renommage de plusieurs fichiers à la fois par recherche et remplacement ou modèle de nom, avec aperçu
+* Archives : ouvrez ZIP, 7z, RAR, TAR et plus comme des dossiers, extrayez-les, et compressez en ZIP, 7z ou TAR avec mot de passe AES-256 facultatif
+* Coffres Cryptomator (format 8) sur votre téléphone ou un serveur, chiffrés et déchiffrés à la volée
+* Onglets, et double volet sur tablettes, téléphones pliables et en paysage
+* Visionneuse d'images, visionneuse PDF, visionneuse hexadécimale, lecteur audio et éditeur de texte intégrés, aussi pour les fichiers sur serveurs, dans les archives et dans les coffres
+* Enregistrer dans FilesCtrl depuis le menu de partage de n'importe quelle application, dans n'importe quel dossier du téléphone ou d'un serveur
+* Sommes de contrôle (MD5, SHA-1, SHA-256, SHA-512, CRC32) avec Comparer avec
+* Raccourcis sur l'écran d'accueil vers des dossiers et favoris, sélection multiple, recherche, miniatures, vues en liste et en grille
+* Serveurs en lecture seule, clés d'hôte SFTP et certificats auto-signés approuvés seulement après confirmation de leur empreinte, signature SMB activée par défaut, et WebDAV en HTTPS par défaut
+* Sauvegarde et restauration des réglages dans un fichier (jamais de mots de passe ni de clés)
+* Serveurs, favoris et onglets enregistrés chiffrés ; verrouillage avec son propre code PIN et empreinte digitale
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+FilesCtrl ne communique qu'avec les serveurs que vous ajoutez. L'accès à tous les fichiers est nécessaire pour parcourir le stockage du téléphone ; les partages réseau fonctionnent sans. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte.
+
+Open source et développé en public : FilesCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

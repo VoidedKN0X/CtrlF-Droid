@@ -1,19 +1,25 @@
-Een bestandsbeheerder met netwerkopslag ingebouwd.
+Een bestandsbeheerder met veel contrast, in de geest van Material Files, met netwerkopslag ingebouwd: NFS, SMB, SFTP, FTP en WebDAV. Geen root nodig.
 
-* Interne opslag, SD-kaarten en USB-sticks
-* NFS v3/v4, SMB 2/3, SFTP, FTP/FTPS en WebDAV vanuit één knop Netwerk toevoegen
-* Netwerkbestanden streamen en openen in elke app, en je servers in de bestandskiezer van Android
-* Kopiëren, verplaatsen, hernoemen en verwijderen op de achtergrond, tussen telefoon en servers
-* ZIP, 7z, RAR, TAR en meer openen als mappen, en comprimeren naar ZIP, 7z of TAR met optioneel AES-256-wachtwoorden
-* Tabbladen, en twee mappen naast elkaar op tablets, vouwtelefoons en in liggende stand
-* Fotoweergave, ook voor foto's op servers en in archieven
-* Opslaan in FilesCtrl vanuit het deelmenu van elke app
-* Controlesommen, meerdere items selecteren, zoeken, bladwijzers en snelkoppelingen op je startscherm
-* Ingebouwde teksteditor
-* Alleen-lezen-servers en verbindingen die op vingerafdruk gecontroleerd worden
-* Versleutelde wachtwoorden en app-vergrendeling met pincode en vingerafdruk; donkere en lichte thema's die je telefoon volgen
+* Lokale opslag: interne opslag, SD-kaarten en USB-sticks, en optioneel Android/data en Android/obb via Shizuku
+* Netwerkopslag via één knop Netwerk toevoegen: NFS (v3 en v4), SMB (2/3), SFTP (met jump hosts), FTP/FTPS en WebDAV (Nextcloud, ownCloud en andere)
+* Netwerkbestanden openen in elke app (video's streamen zonder eerst te downloaden), en je servers in de bestandskiezer van het systeem
+* Kopiëren, verplaatsen, hernoemen en verwijderen tussen je telefoon en elke server op de achtergrond, met een lijst van overdrachten om te pauzeren, hervatten, annuleren en opnieuw te proberen
+* Mappen in één richting synchroniseren tussen twee willekeurige mappen, met eerst een proefrun en een optionele spiegelmodus
+* Opslaganalyse: wat de ruimte inneemt in een map, op de telefoon of op een server
+* Meerdere bestanden tegelijk hernoemen met zoeken en vervangen of een naamsjabloon, met een voorbeeld
+* Archieven: ZIP, 7z, RAR, TAR en meer openen als mappen, uitpakken, en inpakken naar ZIP, 7z of TAR met optionele AES-256-wachtwoorden
+* Cryptomator-kluizen (formaat 8) op je telefoon of op een server, versleuteld en ontsleuteld terwijl je werkt
+* Tabbladen, en twee panelen op tablets, vouwtelefoons en in liggende stand
+* Ingebouwde fotoviewer, pdf-viewer, hexviewer, audiospeler en teksteditor, ook voor bestanden op servers, in archieven en in kluizen
+* Opslaan in FilesCtrl vanuit het deelmenu van elke app, in elke map op je telefoon of een server
+* Controlesommen (MD5, SHA-1, SHA-256, SHA-512, CRC32) met Vergelijken met
+* Snelkoppelingen op je startscherm naar mappen en bladwijzers, meerdere selecteren, zoeken, miniaturen, lijst- en rasterweergave
+* Alleen-lezen-servers, SFTP-hostsleutels en zelfondertekende certificaten pas vertrouwd nadat je hun vingerafdruk bevestigt, SMB-ondertekening standaard aan, en WebDAV standaard via HTTPS
+* Back-up en herstel van de instellingen in een bestand (nooit wachtwoorden of sleutels)
+* Bewaarde servers, bladwijzers en tabbladen versleuteld opgeslagen; app-vergrendeling met eigen pincode en vingerafdruk
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon. Geen root nodig; toegang tot alle bestanden is alleen voor de eigen opslag van je telefoon.
+FilesCtrl praat alleen met de servers die je toevoegt. Toegang tot alle bestanden is nodig om de opslag van je telefoon te bekijken; netwerkshares werken zonder. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 

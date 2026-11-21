@@ -1,20 +1,26 @@
-A contacts app that shows, searches, adds and edits the contacts on your phone and in your accounts (the phone itself, DAVx⁵, Exchange and others), imports and exports .vcf files, and gives other apps the contact pickers they expect. It keeps no copy of your contacts of its own.
+A private, offline contacts app that shows, searches, adds and edits the contacts on your phone and in your accounts (the phone itself, DAVx⁵, Exchange and others), imports and exports .vcf files, and gives other apps the contact pickers they expect. It keeps no copy of your contacts of its own. Works fully offline.
 
-* Fast search over names, nicknames, phone numbers (any part, with or without the country code) and email addresses; accents don't matter
-* Alphabetical list with letter headers and favourites on top; first or last name first, sorted by first or last name
-* Contact page with one-tap call, message and email, every number, email, address, website, date and note; long-press anything to copy it
-* Add and edit names, phone numbers, emails and addresses with their labels, company and job title, birthdays and other dates, websites, notes and a photo
-* Safe with every account: only what changed is written, and only to accounts that sync changes back. Contacts from messengers like WhatsApp or Signal are shown but never changed
+* Private contacts: a Private tab for contacts that stay inside ContactCtrl, encrypted on the phone, where no other app can read them
+* Fast search over names, nicknames, phone numbers (any part, with or without the country code) and email addresses, with accents ignored
+* Alphabetical list with your favourites on top, and a choice of name order and sorting
+* Contact page with one-tap call, message and email; long-press anything to copy it
+* Add and edit names, numbers, emails, addresses, company, dates, websites, messaging handles, relations, notes and a photo
+* Safe with every account: only what changed is written, and contacts from messengers like WhatsApp or Signal are shown but never changed
 * Choose where new contacts go: this phone only, or a sync account like DAVx⁵
-* Favourites tab, a ringtone per contact, and sharing a contact as a .vcf file
-* Select several contacts to share, favourite or delete them at once
-* Import and export .vcf files (vCard 2.1, 3.0 and 4.0, photos included), with duplicates skipped on import
-* "Add to contacts", "edit contact" and the contact, phone number, email and address pickers for other apps; the app that asked gets only what you tap
-* App lock with PIN and fingerprint, and Hide in screenshots / Hide in recent apps
+* Labels and an account filter; labels are Android's own contact groups, so they sync with accounts that support them
+* Birthday reminders at the hour you choose (no name on the lock screen)
+* Scheduled backup of every contact to a .vcf file in a folder you pick, daily or weekly
+* Import and export .vcf files (vCard 2.1, 3.0 and 4.0, photos included), and import from the SIM card
+* Find and merge duplicates, the way Android links contacts, without deleting anything and with Undo
+* Favourites, a ringtone per contact, sharing as a .vcf file, a contact as a QR code, and selecting several contacts at once
+* Works with other apps: "add to contacts", "edit contact" and the contact, number, email and address pickers
+* Export and import of the app's settings (never contacts or the PIN)
+* App lock with its own PIN and fingerprint, and Hide in screenshots / Hide in recent apps
+* English and Dutch, following your phone's language
 
-Permissions: contacts (reading, and changing them when you ask), call phone numbers directly (optional, so tapping a number calls it) and biometrics (only for fingerprint unlock). No internet, location, storage, microphone or camera permission. Needs Android 15 or newer on a 64-bit ARM phone.
+Permissions: contacts (read and change), phone (calling from a contact), notifications and run at startup (birthday reminders), biometrics (only for fingerprint unlock) and hiding other apps' floating windows over the PIN screen. No internet permission. Needs Android 15 or newer on a 64-bit ARM phone.
 
-Google-free and de-Googled: no Google Play services, Firebase or other Google libraries, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
+Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 
 Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind. ContactCtrl has no internet permission at all, so it never connects to anything.
 

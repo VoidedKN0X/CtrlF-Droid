@@ -1,0 +1,25 @@
+Eine App für selbst gehostete Immich-Fotoserver: durchstöbere deine Zeitleiste, sichere dein Handy, bearbeite und ordne deine Fotos und behalte Alben zum Offline-Ansehen. Funktioniert mit Immich 2.x und 3.x, oder ohne Server als Galerie für die Fotos auf deinem Handy.
+
+* Zeitleiste, die sofort öffnet, auch bei riesigen Mediatheken, synchron gehalten, indem nur Änderungen geladen werden, mit den Fotos auf diesem Handy in derselben Zeitleiste
+* Erinnerungen („An diesem Tag“), Diashows und Live-Updates von anderen Geräten
+* Betrachter mit Zoom, Videos und Live-Fotos; Zuschneiden, Drehen und Spiegeln auf dem Server gespeichert, und Videos ohne Qualitätsverlust kürzen
+* Text aus Fotos kopieren (OCR), sehen und ändern, wer auf einem Foto ist, Stapel, und Datum, Uhrzeit und Ort von einem oder vielen Fotos ändern
+* Alben, geteilte Alben mit Kommentaren und Likes, und Offline-Alben, die du ohne Verbindung ansehen kannst
+* Duplikate prüfen, Favoriten, Archiv, Papierkorb, Tags, Ordner und ein gesperrter Ordner
+* Personen, Orte und eine Karte; Partner-Freigabe; geteilte Links mit Ablaufdatum, Passwort und Download-Optionen
+* Intelligente Suche („Hund am Strand“) sowie Suche nach Dateiname, Beschreibung und Text im Foto, mit Filtern
+* Automatisches Backup der gewählten Alben, mit Optionen nur WLAN und nur beim Laden, Backup-Regeln, Album-Synchronisation und Speicher freigeben
+* Fotos aus jeder App teilen, um sie hochzuladen
+* Nur-Lesen-Modus, Standort beim Teilen entfernen, ein Schalter Karten anzeigen, eine Heimnetzadresse neben der öffentlichen, eigene Header und Client-Zertifikate
+* Admin-Benachrichtigungen, Speichernutzung, Benutzer und Jobs für Admins; mehrere Server und Konten, angemeldete Geräte und API-Schlüssel
+* Backup und Wiederherstellung der Einstellungen in einer Datei (nie Anmeldedaten oder die App-Sperre)
+* App-Sperre mit eigener PIN und Fingerabdruck
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+ImmichCtrl spricht nur mit deinen Immich-Servern, dazu mit dem Kartenanbieter deines Servers, wenn Karten an sind. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art.
+
+Open Source und öffentlich gebaut: ImmichCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

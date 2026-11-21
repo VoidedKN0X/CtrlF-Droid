@@ -1,18 +1,24 @@
-Discover, request and manage movies and series on your self-hosted Seerr, Jellyseerr or Overseerr server.
+An app for Seerr (and the older Jellyseerr and Overseerr): discover, request and manage movies and series on your self-hosted server, with everything the web UI can do.
 
-* Sign in with Jellyfin/Emby (Quick Connect), Plex or a Seerr account
-* Discover with the web UI's sliders and filters, plus search
-* Title pages with ratings, cast, collections, recommendations and a Play button for your media server
-* Request movies and series, in 4K too, with season picking and advanced options
-* Approve or decline requests with a swipe
-* Notifications for your requests and issues, instant through ntfy, with Approve/Decline for managers (not while the app lock is on)
-* Upcoming calendar, Watchlist and Profile
-* Report, comment on and resolve issues
-* Full admin: users, permissions, quotas, blocklist, Radarr/Sonarr, jobs and settings
-* App lock with PIN and fingerprint; tablet and foldable layout
-* Private by default: titles hidden in lock-screen notifications, no Gravatar or Plex pictures unless you turn them on, and optional hiding from screenshots
+* Sign in with Jellyfin/Emby (including Quick Connect), Plex, or a Seerr account
+* Discover with the same sliders and filters as the web UI, shown the moment you open the app, and search for titles, people, keywords and studios
+* Share a TMDB or IMDb link to SeerrCtrl and the title opens, ready to request
+* Title pages with ratings, cast and crew, collections, recommendations, similar titles and a Play button for your media server
+* Request movies and series, in 4K too, with season picking and advanced options, or every missing movie of a collection in one go
+* Requests list: swipe to approve or decline, or select several at once
+* Notifications when your requests are approved, declined, failed or available and when issues get replies; managers also get new requests with Approve/Decline buttons
+* Instant notifications with ntfy (UnifiedPush), with background checks as the fallback
+* Upcoming calendar, Watchlist and Profile with your requests, quota and stats
+* Issues: report, comment and resolve
+* Notification preferences per user, and full admin: users, permissions, quotas, the blocklist, Radarr/Sonarr, notification agents, jobs, logs and every server setting
+* Open in ArrCtrl from movie and series pages
+* Back up and restore settings to a file (never your server, sign-in, PIN or certificate)
+* Private by default: no titles or names on the lock screen, and profile pictures from Gravatar and Plex off unless you turn them on
+* App lock with its own PIN and fingerprint, Hide in screenshots and Hide in recent apps
+* Tablet and foldable layout
+* English and Dutch, following your phone's language
 
-Needs Android 15 or newer on a 64-bit ARM phone. Unofficial app, not affiliated with the Seerr, Jellyseerr or Overseerr projects.
+SeerrCtrl only talks to your Seerr server, plus TMDB's image server for posters (unless your server caches images), plex.tv while you sign in with Plex, and Gravatar and Plex for profile pictures if you turn them on. Needs Seerr, Jellyseerr or Overseerr, and Android 15 or newer on a 64-bit ARM phone.
 
 Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 

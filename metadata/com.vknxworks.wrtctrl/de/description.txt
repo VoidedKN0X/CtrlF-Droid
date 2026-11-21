@@ -1,0 +1,23 @@
+Eine schnelle, für Touch gemachte Alternative zu LuCI für das, was du am Handy machst. Sieh, wer verbunden ist, prüfe die Bandbreite, schalte WLAN und das Gastnetz an oder aus, verwalte DHCP-Leases und Portweiterleitungen, und starte neu. Die App spricht mit derselben ubus-API, die LuCI nutzt.
+
+* Übersicht: Modell, OpenWrt-Version, Laufzeit, Last, CPU, Speicher, Temperatur und Datenspeicher, WAN-Status und öffentliche IP (vom Router selbst gelesen), ein Live-Graph des WAN-Durchsatzes, WLAN-Funkmodule und eine Hinweisliste
+* Clients: jedes Gerät in deinem Netzwerk mit Hersteller (aus einer eingebauten Liste), Verbindungsart, Signal und Lease-Ablauf, und pro Gerät der Signalverlauf und ein Bandbreitendiagramm
+* Netzwerk: WLAN-Netze und ein Schalter für das Gastnetz, DHCP-Leases, statische Leases und DHCP-Optionen, Portweiterleitungen, Schnittstellen, die Firewall und lokale Hostnamen
+* Wenn dein Router sie hat: Tailscale (mit dem Schalter für den Exit-Node), WireGuard-Peers, dynamisches DNS und Multi-WAN-Status
+* System: Dienste, Paket-Updates (apk oder opkg), eine Firmware-Prüfung (WrtCtrl installiert nie Firmware), das Systemprotokoll, Neustart und Konfigurations-Backups
+* Änderungen, mit denen du dich aussperren könntest (WLAN, DHCP, Firewall), werden mit dem Rollback von OpenWrt angewendet, sodass der Router die alten Einstellungen zurückholt, wenn WrtCtrl ihn danach nicht erreicht
+* Benachrichtigungen: Router nicht erreichbar, WAN weg oder wieder da, ein neues Gerät und eine tägliche Übersicht der Paket-Updates, aus Hintergrundprüfungen, sofort geweckt von deinem selbst gehosteten ntfy
+* App-Verknüpfungen: Clients, Gast-WLAN, Neustart
+* Mehrere Router, etwa ein Hauptrouter und ein Access Point
+* Export und Import der App-Einstellungen und deiner Routerliste (nie Passwörter)
+* Spitznamen und Notizen zu Geräten verschlüsselt auf dem Handy gespeichert
+* App-Sperre mit eigener PIN und Fingerabdruck, ein Nur-Lesen-Modus pro Router, Zertifikat-Pinning, In Screenshots ausblenden und In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+WrtCtrl verbindet sich nur mit deinen eigenen OpenWrt-Routern. Benötigt OpenWrt mit der ubus-API von LuCI und Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art.
+
+Open Source und öffentlich gebaut: WrtCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

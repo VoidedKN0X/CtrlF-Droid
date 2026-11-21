@@ -1,16 +1,25 @@
-A voice recorder for voice notes, talks and music, with a live level meter. It keeps going with the screen off, and keeps every recording in its own private storage until you share it or save a copy.
+A private, offline voice recorder for voice notes, talks and music, with a live level meter. It keeps going with the screen off, and keeps every recording in its own private storage until you share it or save a copy. Works fully offline.
 
-* Recording with a timer and live level meter, Pause and Resume, Stop and save, and Discard, also with the screen off or in another app, with Pause and Stop in the notification
-* Quality: Standard and High (AAC .m4a) or Small (Opus .ogg), mono or stereo, and the microphone tuned for normal sound, voice (less noise and echo) or unprocessed for music
-* Recordings list with name, date, length and size, search, and a player with seeking and 0.75× to 2× speed
-* Private by default: recordings are stored in RecorderCtrl's own storage, which other apps can't read. Share one, or save a copy to the phone's Recordings folder, when you want to
-* Recovers cut-off recordings when the phone was switched off or the app was stopped while recording, where the file can still be read
-* Apps that ask for a voice recording get it from RecorderCtrl, with access to that one file only
-* App lock with PIN and fingerprint, and Hide in screenshots / Hide in recent apps
+* Recording with a timer and live level meter, Pause and Resume, Stop and save, and Discard; keeps going with the screen off or in another app, with Pause, Bookmark and Stop in the notification
+* Bookmarks while recording, listed in the player to jump straight there
+* Pauses during calls and carries on after (can be switched off)
+* Quality: Standard and High (AAC .m4a), Small (Opus .ogg) or Lossless (16-bit WAV), mono or stereo, with the microphone tuned for normal sound, voice or music
+* Microphone choice: the phone's own, a wired or USB microphone, or a Bluetooth headset
+* Recordings list with search, and a player with seeking, 0.75× to 2× speed and controls in the notification
+* Trim and cut without re-encoding, saved as a new recording
+* Speech to text on the phone with whisper.cpp, with a model file you import yourself: timed transcripts, searchable, exported as .txt or .srt
+* Private by default: recordings stay in RecorderCtrl's own storage; share one or save a copy when you want to
+* Transcripts and the list of recordings encrypted on the phone
+* Recovers cut-off recordings after the phone was switched off or the app was stopped
+* Apps that ask for a voice recording get it from RecorderCtrl
+* Export and import of the app's settings
+* App lock with its own PIN and fingerprint, and Hide in screenshots / Hide in recent apps
+* English and Dutch, following your phone's language
+* Works on any Android ROM as a normal app, without root
 
-Permissions: microphone (only while you record), foreground service for the microphone (recording with the screen off or in another app), notifications (the Recording notification) and biometrics (only for fingerprint unlock). No internet or any other permission. Needs Android 15 or newer on a 64-bit ARM phone.
+Permissions: microphone, a foreground service (recording and transcribing in the background), keep awake, notifications, biometrics (only for fingerprint unlock) and hiding other apps' floating windows over the PIN screen. No internet permission. Needs Android 15 or newer on a 64-bit ARM phone.
 
-Google-free and de-Googled: no Google Play services, Firebase or other Google libraries, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
+Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 
 Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind. RecorderCtrl has no internet permission at all, so it never connects to anything.
 

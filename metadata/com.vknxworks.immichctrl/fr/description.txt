@@ -1,0 +1,25 @@
+Une application pour les serveurs photo Immich auto-hébergés : parcourez votre chronologie, sauvegardez votre téléphone, retouchez et organisez vos photos, et gardez des albums consultables hors ligne. Fonctionne avec Immich 2.x et 3.x, ou sans serveur comme galerie des photos de votre téléphone.
+
+* Chronologie qui s'ouvre instantanément même avec d'énormes bibliothèques, synchronisée en ne téléchargeant que les changements, avec les photos de ce téléphone dans la même chronologie
+* Souvenirs (« Ce jour-là »), diaporamas, et mises à jour en direct depuis vos autres appareils
+* Visionneuse avec zoom, vidéos et photos animées ; recadrage, rotation et miroir enregistrés sur le serveur, et découpe de vidéos sans perte de qualité
+* Copie du texte des photos (OCR), voir et changer qui figure sur une photo, piles, et modification de la date, de l'heure et du lieu d'une ou plusieurs photos
+* Albums, albums partagés avec commentaires et j'aime, et albums hors ligne consultables sans connexion
+* Examen des doublons, favoris, archives, corbeille, étiquettes, dossiers et dossier verrouillé
+* Personnes, lieux et carte ; partage avec un partenaire ; liens partagés avec date d'expiration, mot de passe et options de téléchargement
+* Recherche intelligente (« chien sur une plage ») plus recherche par nom de fichier, description et texte dans les photos, avec filtres
+* Sauvegarde automatique des albums choisis, avec options Wi-Fi uniquement et en charge uniquement, règles de sauvegarde, synchronisation d'albums et Libérer de l'espace
+* Partage de photos depuis n'importe quelle application pour les envoyer
+* Mode lecture seule, Supprimer la position lors du partage, un interrupteur Afficher les cartes, une adresse du réseau domestique à côté de l'adresse publique, en-têtes personnalisés et certificats client
+* Alertes d'administration, utilisation du stockage, utilisateurs et tâches pour les administrateurs ; plusieurs serveurs et comptes, appareils connectés et clés API
+* Sauvegarde et restauration des réglages dans un fichier (jamais les identifiants ni le verrouillage)
+* Verrouillage avec son propre code PIN et empreinte digitale
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+ImmichCtrl ne communique qu'avec vos serveurs Immich, plus le fournisseur de cartes de votre serveur quand les cartes sont activées. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte.
+
+Open source et développé en public : ImmichCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

@@ -1,0 +1,27 @@
+Ein Matrix-Chat-Client im Stil von Element X, gebaut auf demselben Matrix Rust SDK, damit Verschlüsselung und Verifizierung genauso funktionieren.
+
+* Funktioniert mit matrix.org, anderen öffentlichen Servern oder deinem eigenen Homeserver
+* Anmeldung per OAuth, Passwort, Single Sign-on oder QR-Code, und ein neues Gerät per QR-Code verknüpfen
+* Standardmäßig Ende-zu-Ende-Verschlüsselung, mit Geräteverifizierung, Schlüssel-Backup und einem optionalen Modus nur für verifizierte Geräte
+* Antworten, Threads, Reaktionen, Bearbeitungen, Umfragen, Sprachnachrichten, Bilder, Videos und Dateien
+* Sticker aus deinem eigenen Paket und aus Raum-Paketen, und GIFs von deinem Handy (kein GIF-Suchdienst)
+* Wischen zum Antworten, Doppeltippen zum Reagieren, Lesemarkierungen und der Grund, warum eine Nachricht fehlschlug, mit erneutem Senden
+* Private Lesebestätigungen und ein Schalter für Tipp-Hinweise
+* Standorte auf einer OpenStreetMap-Karte, auch Live-Standorte, die andere teilen; du kannst einen Ort senden, den du auf der Karte wählst, und ChatCtrl liest nie, wo dein Handy ist (keine Standortberechtigung)
+* Suche in Chats, auch in verschlüsselten, und eine Seite mit Medien und Dateien pro Chat
+* Push-Benachrichtigungen über ntfy, pro Chat gruppiert mit Antworten und Als gelesen markieren, mit einer Hintergrundprüfung als Rückfall
+* Sprach- und Videoanrufe in Direktchats und Räumen mit dem in die App eingebauten Element Call, kompatibel mit Element X und Element Web
+* Spaces, Räume erstellen, Direktchats, öffentliche Räume entdecken, Mitglieder und Moderation
+* An ChatCtrl teilen aus anderen Apps und Nachrichten weiterleiten
+* Link-Vorschauen (von deinem Homeserver geladen), Entwürfe und sechs Stile für Chatblasen
+* Geräteliste mit Umbenennen und Abmelden, und Backup der App-Einstellungen in eine Datei
+* App-Sperre mit eigener PIN und Fingerabdruck, In Screenshots ausblenden und In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys, und zweispaltiges Layout auf Tablets und Faltbaren
+
+ChatCtrl spricht nur mit deinem Homeserver, deinem ntfy-Server, wenn du Push einschaltest, dem Anrufdienst deines Servers während Anrufen und dem Kachelserver von OpenStreetMap, solange eine Karte offen ist. Benötigt einen Server mit Simplified Sliding Sync (Synapse 1.114 oder neuer, Conduit, Conduwuit oder Tuwunel) und Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art.
+
+Open Source und öffentlich gebaut: ChatCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

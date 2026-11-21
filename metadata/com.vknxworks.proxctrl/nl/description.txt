@@ -1,19 +1,25 @@
-Beheer je Proxmox VE 8- of 9-server vanaf je telefoon: een snel alternatief voor de webinterface, gemaakt voor aanraking.
+Een app voor Proxmox VE 8 en 9: een snel alternatief voor de webinterface, gemaakt voor aanraking, om je node te volgen en je containers en VM's dagelijks te beheren.
 
-* Overzicht met live grafieken van de node en een lijst van wat aandacht vraagt
-* Alle containers en VM's met gebruik, tags, zoeken, sorteren en aan/uit-acties in bulk, en nieuwe aanmaken
-* Gastpagina's met grafieken, aan/uit-bediening, IP-adressen, notities, resources, opties en firewall
-* Cores, geheugen en tags aanpassen, schijven vergroten en verplaatsen, gasten klonen en sjablonen maken
-* Consoles voor containers en VM's, en een shell op de node
-* Snapshots, back-ups en herstellen
-* Opslag: inhoud, ISO uploaden, containersjablonen, schijven met SMART-status, ZFS, LVM en back-uptaken
-* Taken met live logs, filters op geschiedenis en Stoppen
-* Node: diensten, updates met changelogs, netwerk en SDN, herstarten en afsluiten, Wake-on-LAN
-* Meldingen via ntfy met controles op de achtergrond als terugval, startschermwidgets en een snelle-instellingentegel
-* Meerdere servers, API-token of wachtwoord met tweestapsverificatie; de laatste toestand blijft op het scherm als je offline bent
-* Alleen-lezenmodus, getypte bevestigingen voor gevaarlijke acties, app-vergrendeling met eigen pincode en optioneel vingerafdruk, certificaat-pinning en bescherming tegen screenshots
+* Overzicht met live grafieken van CPU, geheugen en netwerk en een lijst met aandachtspunten voor volle schijven, veel geheugengebruik, mislukte back-ups en meer
+* Gasten: alle containers en VM's met CPU-, geheugen- en schijfgebruik, tags, zoeken, sorteren en in bulk starten/stoppen
+* Containers en VM's aanmaken, of een volledige of gekoppelde kloon van een template
+* Gastpagina's met live status, grafieken, aan/uit-bediening, IP-adressen, notities, console, snapshots, back-ups en terugzetten
+* Firewallregels van gasten, acties via de guest agent, cloud-init-instellingen, schijven naar een andere opslag verplaatsen, en een gast verwijderen
+* Consoletekst die je kunt selecteren, kopiëren of delen, en een node-shell
+* Opslag: inhoud, back-ups, ISO's uploaden, containertemplates, OCI-images (Proxmox VE 9.1+), schijven met SMART-status, ZFS-pools, LVM en back-uptaken
+* Taken met live logs, filters en Stoppen
+* Node: status, services, updates met changelogs, netwerk en SDN, GPU- en PCI-passthrough, herstarten en uitzetten, Wake-on-LAN
+* Clusters (als er meer dan één node is): leden en quorum, high availability, replicatie, Ceph-status en Migreren
+* Meldingen van controles op de achtergrond, plus directe push van Proxmox via ntfy
+* Meerdere servers, aangemeld met een API-token of een wachtwoord (codes voor tweestapsverificatie werken), met wat elke aanmelding mag doen
+* Werkt offline: de laatste toestand blijft op het scherm, gemarkeerd als verouderd
+* Een gast openen vanuit andere apps met een proxctrl://-link (TrueCtrl gebruikt die); een link verandert nooit iets
+* Veilig ontworpen: alleen-lezenmodus, bevestigingen en ingetypte ID's voor riskante acties, certificaat-pinning, en standaard HTTPS
+* De instellingen van de app exporteren en importeren (nooit logins, certificaten of de app-vergrendeling)
+* App-vergrendeling met eigen pincode en vingerafdruk, bij het openen en voor wijzigingen
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan Proxmox Server Solutions.
+ProxCtrl praat alleen met je eigen Proxmox-servers. Vereist Proxmox VE 8 of 9, en Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 

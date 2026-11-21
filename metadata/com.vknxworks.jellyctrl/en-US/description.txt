@@ -1,19 +1,25 @@
-A native Android app for Jellyfin.
+A native app for Jellyfin: watch movies and shows, listen to music, watch Live TV and manage your server, on phones, tablets and foldables.
 
-* Media3 player with automatic mpv fallback for difficult formats and subtitles
-* Home with Continue watching, Next up and latest per library
-* Skip intro, recap and credits, next-episode autoplay and scrubbing previews
-* Search and download subtitles through your server's subtitle plugins
+* Plays almost anything directly: Media3 player with an automatic mpv fallback for difficult formats and subtitles
+* Home screen with Continue watching, Next up, upcoming episodes and the latest from each library, in the rows and order you choose
+* Skip intro, recap and credits, next-episode autoplay, scrubbing previews, chapter skipping and a sleep timer
+* Subtitle size and colour, subtitle timing in mpv, and search and download subtitles through your server's subtitle plugins
+* Optional audio passthrough of Dolby and DTS sound to a TV, receiver or soundbar
 * Music with background playback, queue, shuffle and synced lyrics
-* Live TV with channels, guide, recordings and scheduled recordings
-* Downloads for offline watching
-* Remote control for your other Jellyfin devices
-* Full admin dashboard, protected from screenshots
-* Server discovery, Quick Connect and several accounts
-* App lock with its own PIN and optional fingerprint unlock
-* Picture-in-picture, gestures and a mobile-data quality limit
+* Live TV with channels, a guide, recordings and scheduled recordings
+* Downloads for watching offline (original or converted by your server), with subtitles, a space limit, Wi-Fi only and resume; what you watch offline is marked on your server later
+* Favourites and photo libraries
+* Remote control for your other Jellyfin devices, and be controlled from another device (can be switched off)
+* Watch together with Jellyfin's SyncPlay
+* Full admin dashboard: users, libraries, plugins, scheduled tasks, logs, devices, API keys and server settings
+* Finds servers on your network, Quick Connect sign-in and approval, and several accounts
+* Open in ArrCtrl and Request in SeerrCtrl from movie and series pages
+* Picture-in-picture, swipe gestures, language preferences and a separate quality limit for mobile data
+* Back up and restore the app's settings to a file (never sign-ins or the PIN)
+* App lock with its own PIN and fingerprint, Hide in screenshots and Hide in recent apps
+* English and Dutch, following your phone's language
 
-Needs Jellyfin 10.9 or newer (10.10 for skip intro), and Android 15 or newer on a 64-bit ARM phone.
+JellyCtrl only talks to your own Jellyfin server. Needs Jellyfin 10.9 or newer (10.10 or newer for skip intro), and Android 15 or newer on a 64-bit ARM phone.
 
 Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 

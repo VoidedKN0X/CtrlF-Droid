@@ -1,0 +1,23 @@
+Une application Horloge privée et hors ligne qui remplace celle de votre téléphone : des alarmes qui sonnent de façon fiable (aussi en mode Ne pas déranger et avant le déverrouillage après un redémarrage), une horloge mondiale, plusieurs minuteurs à la fois et un chronomètre avec tours. Fonctionne entièrement hors ligne.
+
+* Alarmes répétées les jours choisis ou uniques, avec un libellé, leur propre son (ou silencieuses) et vibration ; ignorez seulement la prochaine sonnerie, et voyez dans combien de temps chaque alarme sonne
+* Sonnerie fiable au volume d'alarme malgré Ne pas déranger, par-dessus l'écran de verrouillage et après un redémarrage, reprogrammée après un changement de fuseau horaire ou d'heure
+* Écran de sonnerie avec Répéter et Arrêter (les touches de volume répètent), avec durée de répétition, durée de sonnerie et son progressif dans les Réglages, et une notification d'alarme manquée
+* Alarme lever de soleil (par alarme) : l'écran s'éclaire lentement avant l'alarme, puis le son monte progressivement
+* Résoudre un calcul pour arrêter (par alarme) : facile, moyen ou difficile, compatible TalkBack ; Répéter reste à un seul appui
+* Horloge mondiale avec votre heure et date locales, la prochaine alarme et les villes que vous ajoutez
+* Minuteurs : plusieurs à la fois, avec préréglages, pause, +1 minute et noms, et un compte à rebours en direct dans la notification (une puce dans la barre d'état avec Live Updates sous Android 16)
+* Chronomètre avec tours (le plus rapide et le plus lent marqués), qui continue dans une notification ; copiez les tours ou enregistrez-les en fichier CSV
+* Export et import de vos alarmes, réglages et villes de l'horloge mondiale sous forme de fichiers
+* « Régler une alarme » et « Régler un minuteur » depuis d'autres applications et assistants
+* Verrouillage avec son propre code PIN et empreinte digitale (les alarmes et minuteurs qui sonnent peuvent toujours être arrêtés), et Masquer dans les captures d'écran / Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+* Fonctionne sur toute ROM Android comme application normale, sans root
+
+Autorisations : alarmes, lancement au démarrage, notifications et alertes plein écran (l'écran de sonnerie), service de premier plan pour le son de l'alarme, vibration, maintien éveillé, Live Updates, biométrie (uniquement pour le déverrouillage par empreinte) et masquage des fenêtres flottantes d'autres applications sur l'écran du code PIN. Aucune autorisation Internet. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte. ClockCtrl n'a aucune autorisation d'accès à Internet et ne se connecte donc jamais à rien.
+
+Open source et développé en public : ClockCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

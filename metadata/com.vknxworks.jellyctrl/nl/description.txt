@@ -1,19 +1,25 @@
-Een native Android-app voor Jellyfin.
+Een echte Android-app voor Jellyfin: kijk films en series, luister naar muziek, kijk live-tv en beheer je server, op telefoons, tablets en vouwtelefoons.
 
-* Media3-speler die automatisch terugvalt op mpv voor lastige formaten en ondertitels
-* Startpagina met Verder kijken, Volgende en het nieuwste per bibliotheek
-* Intro, samenvatting en aftiteling overslaan, automatisch de volgende aflevering afspelen en voorbeelden tijdens het spoelen
-* Ondertitels zoeken en downloaden via de ondertitelplugins van je server
+* Speelt bijna alles rechtstreeks af: Media3-speler met automatisch mpv als reserve voor moeilijke formaten en ondertitels
+* Startscherm met Verder kijken, Volgende, komende afleveringen en het nieuwste uit elke bibliotheek, in de rijen en volgorde die je kiest
+* Intro, samenvatting en aftiteling overslaan, automatisch de volgende aflevering, voorbeeldbeelden tijdens het spoelen, hoofdstukken overslaan en een slaaptimer
+* Grootte en kleur van ondertitels, timing van ondertitels in mpv, en ondertitels zoeken en downloaden via de ondertitelplugins van je server
+* Optionele audio-passthrough van Dolby- en DTS-geluid naar een tv, receiver of soundbar
 * Muziek met afspelen op de achtergrond, wachtrij, shuffle en gesynchroniseerde songteksten
-* Live-tv met zenders, gids, opnames en geplande opnames
-* Downloads om offline te kijken
-* Afstandsbediening voor je andere Jellyfin-toestellen
-* Volledig beheerdashboard, beschermd tegen screenshots
-* Servers vinden, Quick Connect en meerdere accounts
-* App-vergrendeling met eigen pincode en optioneel ontgrendelen met vingerafdruk
-* Beeld-in-beeld, gebaren en een kwaliteitslimiet voor mobiele data
+* Live-tv met zenders, een gids, opnames en geplande opnames
+* Downloads om offline te kijken (origineel of omgezet door je server), met ondertitels, een ruimtelimiet, alleen wifi en hervatten; wat je offline bekijkt, wordt later op je server gemarkeerd
+* Favorieten en fotobibliotheken
+* Afstandsbediening voor je andere Jellyfin-toestellen, en bediend worden vanaf een ander toestel (kan uit)
+* Samen kijken met SyncPlay van Jellyfin
+* Volledig beheerdersdashboard: gebruikers, bibliotheken, plugins, geplande taken, logs, toestellen, API-sleutels en serverinstellingen
+* Vindt servers op je netwerk, aanmelden en goedkeuren met Quick Connect, en meerdere accounts
+* Openen in ArrCtrl en Aanvragen in SeerrCtrl vanaf pagina's van films en series
+* Beeld-in-beeld, veeggebaren, taalvoorkeuren en een aparte kwaliteitslimiet voor mobiele data
+* Back-up en herstel van de instellingen van de app in een bestand (nooit aanmeldingen of de pincode)
+* App-vergrendeling met eigen pincode en vingerafdruk, Verbergen in screenshots en Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Vereist Jellyfin 10.9 of nieuwer (10.10 voor intro overslaan), en Android 15 of nieuwer op een 64-bit ARM-telefoon.
+JellyCtrl praat alleen met je eigen Jellyfin-server. Vereist Jellyfin 10.9 of nieuwer (10.10 of nieuwer om de intro over te slaan), en Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 

@@ -1,21 +1,27 @@
-Your Bambu Lab printers and filament spools, from your self-hosted Bambuddy and Spoolman servers.
+A companion app for self-hosted Bambuddy (Bambu Lab print management) and Spoolman (filament inventory) servers. It talks only to your servers, never to the printers directly. Bambuddy and Spoolman are each optional.
 
-* Live printer status, progress and time left, with temperature graphs
-* Live camera with full screen, zoom and saving pictures
-* Print controls: pause, resume, stop, speed, light, fans, temperatures, jog, filament, skip parts
-* AMS slots with filament and linked spool, and AMS drying on units that can dry
-* Printer messages (HMS) with Bambu's explanation, and Obico failure detection
-* Queue, file library, projects, server slicing and share-to-print
-* Print archive with timelapses, statistics and costs per month
-* Spool inventory (Spoolman or Bambuddy's own) with weigh-ins, QR and NFC scanning and low-stock alerts
-* Progress notification (Live Update on Android 16), first-layer check and alerts via polling or ntfy
-* Home-screen widget and Quick Settings tile
-* Two addresses per server (you pick which one is used), self-signed certificates trusted by fingerprint, settings backup
-* App lock with its own PIN and fingerprint, and private on the lock screen
+* Printers: state, progress, layers, time left and finish time, live, with nozzle and bed temperature graphs
+* Live camera through Bambuddy's shared stream, with full screen, zoom and saving a picture
+* Controls: pause, resume, stop, speed, light, fans, heaters, home and jog, load and unload filament, skip parts and "plate cleared", with a confirmation for the risky ones
+* AMS and AMS lite slots with colour, material, what's left and the linked spool
+* AMS drying for an AMS 2 Pro or AMS HT, now or scheduled, with a notification when it's done
+* Printer messages (HMS) with Bambu's explanation, Obico AI failure detection, maintenance, smart plug and SD card files
+* Printer history: temperature charts up to a week, AMS humidity, pressure advance profiles and firmware updates
+* Queue: reorder, schedule, start and remove jobs, print library files with plate and AMS slot mapping, several copies at once, slice on the server, and a large plate preview
+* Library, projects, and a review queue to approve or discard waiting files
+* Archive: searchable print history with timelapses, print again, notes, tags, statistics and costs per month; mark a print good or failed with photos of the result
+* Model source links (MakerWorld, Printables and others) on prints and library files
+* Spools from Spoolman or Bambuddy's own inventory, with search, live weights, low-stock warnings, weigh-in, usage history, SpoolmanDB lookup, QR label and NFC tag scanning
+* Notifications: a progress notification while printing (a Live Update on Android 16), a picture after the first layer, and alerts by background checks or instantly through ntfy
+* Two addresses per server that you switch yourself, and self-signed certificates trusted per server by fingerprint
+* Back up and restore settings and servers to a file (never API keys or passwords)
+* Private on the lock screen, app lock with its own PIN and fingerprint, Hide in screenshots and Hide in recent apps
+* Layouts for phones, tablets and foldables
+* English and Dutch, following your phone's language
 
-Works with Bambuddy, Spoolman, or both. Needs Android 15 or newer on a 64-bit ARM phone. Unofficial app, not affiliated with Bambu Lab, Bambuddy or Spoolman.
+PrintCtrl only talks to your Bambuddy and Spoolman servers. Needs a Bambuddy server, a Spoolman server or both, and Android 15 or newer on a 64-bit ARM phone. Unofficial app, not affiliated with Bambu Lab.
 
-Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
+Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps). No ML Kit: QR codes and labels are read on the phone with open-source code.
 
 Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind.
 

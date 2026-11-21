@@ -1,25 +1,27 @@
-Een e-mailapp in de geest van Thunderbird: meerdere accounts, mappen, zoeken en bijlagen, die rechtstreeks met je eigen mailservers praat via IMAP en SMTP. Er zit geen MailCtrl-server tussen.
+Een e-mailapp in de geest van Thunderbird: meerdere accounts, mappen, zoeken en bijlagen, rechtstreeks verbonden met je eigen mailservers via IMAP en SMTP. Er zit geen MailCtrl-server tussen, niets wordt gevolgd, en niets komt van Google.
 
-* Meerdere accounts, elk met een eigen naam, handtekening en meldingen, en een gecombineerde inbox
-* Al je mappen met het aantal ongelezen berichten; Verzonden, Concepten, Archief, Ongewenst en Prullenbak worden vanzelf gevonden
-* Veilig mail lezen: HTML-berichten zonder scripts, en afbeeldingen van het internet geblokkeerd tot je op Laden tikt
-* Schrijven, antwoorden, allen antwoorden en doorsturen, met Cc en Bcc, bijlagen uit elke app, en de oorspronkelijke bijlagen bij het doorsturen
-* Concepten bewaard op de telefoon, versleuteld
-* Bijlagen openen, delen of opslaan
-* Berichten archiveren, verwijderen, markeren, als gelezen of ongelezen markeren en verplaatsen, meerdere tegelijk door lang te drukken
-* Veegacties die je zelf kiest, met Ongedaan maken voor archiveren en verwijderen
-* Zoeken op de server, in de inbox, Verzonden, Archief of elke map
-* Meldingen van nieuwe mail met Als gelezen markeren en Verwijderen, gecontroleerd op de achtergrond, en meteen via ntfy (UnifiedPush) als je dat instelt
-* Elke IMAP-provider: Gmail en andere bekende adressen hebben alleen een app-wachtwoord nodig; voor de rest vul je een serveradres in
-* Proton Mail via hydroxide of Proton Mail Bridge op je eigen server
-* Zelfondertekende certificaten die je bewust vertrouwt, herkend aan hun exacte vingerafdruk
-* mailto:-links en Delen met MailCtrl vanuit elke app
-* App-vergrendeling met pincode en vingerafdruk, en Verbergen in screenshots / Verbergen in recente apps
+* Meerdere accounts, elk met een eigen naam, kleur, handtekening en meldingen, plus identiteiten en aliassen om vanaf te versturen
+* Alle inboxen samen, nieuwste eerst, of één account tegelijk
+* OpenPGP-versleuteling ingebouwd: versleutelde en ondertekende mail lezen en versturen, sleutels maken of importeren, Autocrypt, geen andere app nodig
+* S/MIME-ondertekende en -versleutelde mail met je certificaat uit een .p12/.pfx-bestand
+* Al je mappen met het aantal ongelezen berichten, en gesprekken als één rij
+* Veilig mail lezen: HTML zonder scripts, en afbeeldingen van het internet geblokkeerd tot je ze laadt; HTML-mail donker in de donkere modus
+* Schrijven, antwoorden, allen antwoorden en doorsturen, met Cc, Bcc en bijlagen, en suggesties voor ontvangers zonder contactentoestemming
+* Concepten versleuteld bewaard op de telefoon, Later versturen, Verzenden ongedaan maken en Snooze
+* Archiveren, verwijderen, markeren en verplaatsen, meerdere tegelijk selecteren, en veegacties met Ongedaan maken
+* Zoeken op de server, in één map of in alle mappen
+* Meldingen van nieuwe mail met Markeren als gelezen en Verwijderen: controles op de achtergrond, meteen met ntfy, of meteen via een open verbinding (IMAP IDLE)
+* Elke IMAP-provider, Gmail met een app-wachtwoord, en Proton Mail via hydroxide of Proton Mail Bridge op je eigen server
+* Zelfondertekende certificaten die je zelf vertrouwt, herkend aan hun exacte vingerafdruk
+* mailto:-links en Delen naar MailCtrl vanuit elke app
+* Back-up en herstel van instellingen en accountgegevens (nooit wachtwoorden) in een bestand
+* App-vergrendeling met eigen pincode en vingerafdruk, Verbergen in screenshots en Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Rechten: internet (je mailservers), netwerkstatus, meldingen (nieuwe mail), starten bij opstarten en wakker houden (mail controleren op de achtergrond), batterijoptimalisatie negeren (alleen gevraagd als je op de rij Batterij tikt) en biometrie (alleen om te ontgrendelen met je vingerafdruk). Geen toestemming voor contacten, locatie, camera, microfoon, opslag of telefoon. Vereist een mailaccount met IMAP- en SMTP-toegang, en Android 15 of nieuwer op een 64-bit ARM-telefoon.
+Toestemmingen: internet (je mailservers), netwerkstatus, meldingen (nieuwe mail), starten bij opstarten en wakker houden (mail controleren op de achtergrond), een voorgronddienst (de open verbinding, als je die aanzet), batterijoptimalisatie negeren (alleen gevraagd als je op de rij Batterij tikt), biometrie (alleen voor ontgrendelen met vingerafdruk) en zwevende vensters van andere apps verbergen boven het pincodescherm. Geen toestemming voor contacten, locatie, camera, microfoon, opslag of telefoon. Vereist een mailaccount met IMAP- en SMTP-toegang, en Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
-Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google (behalve met de eigen mailservers van Gmail, als je een Gmail-account toevoegt). Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google (behalve met de mailservers van Gmail zelf, als je een Gmail-account toevoegt). Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 
-Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. MailCtrl maakt alleen verbinding met je eigen mailservers (IMAP en SMTP), en met je eigen ntfy-adres als je een testmelding stuurt. Er is geen MailCtrl-server en serverinstellingen worden niet online opgezocht.
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. MailCtrl maakt alleen verbinding met je eigen mailservers (IMAP en SMTP), met je eigen ntfy-adres als je een test verstuurt, en met het maildomein van een contact als je op Opzoeken tikt voor een ontbrekende OpenPGP-sleutel. Er is geen MailCtrl-server en serverinstellingen worden niet online opgezocht.
 
 Open source en openlijk gebouwd: MailCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

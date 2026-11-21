@@ -1,0 +1,25 @@
+Des cartes OpenStreetMap que vous téléchargez une fois, puis utilisez sans connexion : recherchez lieux, adresses et coordonnées sur le téléphone, calculez des itinéraires en voiture, cyclomoteur, vélo et à pied, et naviguez virage par virage avec des instructions vocales qui nomment les rues. Pas de compte, pas de pistage et pas de tuiles de carte diffusées depuis un serveur.
+
+* Cartes vectorielles hors ligne de n'importe quel pays ou région, dans le style propre de MapsCtrl avec couleurs de jour et de nuit ; téléchargement, mise à jour, suppression, ou import d'un fichier Mapsforge .map
+* Recherche hors ligne par nom, adresse, catégorie et coordonnées, avec boutons rapides pour restaurants, carburant, recharge, parking et plus, et un filtre Ouvert maintenant
+* Domicile et Travail pour des itinéraires en un appui, et recherches récentes enregistrées chiffrées
+* Fiche de lieu avec adresse, horaires, téléphone, site web et autres informations OpenStreetMap
+* Itinéraires en voiture, cyclomoteur (classe A belge, 25 km/h), vélo et à pied avec BRouter, calculés sur le téléphone, avec options pour éviter péages, autoroutes, routes non revêtues et ferries
+* Jusqu'à cinq étapes, et jusqu'à deux autres itinéraires à comparer
+* Navigation virage par virage avec la limitation de vitesse, les alertes radars, des instructions vocales avec la synthèse vocale de votre téléphone (les voix hors ligne fonctionnent) et le recalcul d'itinéraire
+* Alerte de survitesse facultative
+* Transports en commun avec Transitous (en ligne, seulement quand vous choisissez Transports en commun)
+* Ombrage du relief, avec données d'altitude téléchargées par carte
+* Lieux et traces enregistrés (stockés chiffrés), enregistrement de traces, import et export GPX, profils d'altitude, et suivi d'une trace GPX
+* Partage facultatif de l'heure d'arrivée via ntfy pendant la navigation (jamais votre position)
+* Sauvegarde et restauration des réglages dans un fichier
+* Ouvre les liens geo: d'autres applications
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+Autorisations : position (utilisée uniquement sur le téléphone), Internet (uniquement pour télécharger les cartes, données d'itinéraire et d'altitude que vous choisissez, pour les itinéraires en transports en commun si vous les choisissez, et pour ntfy si vous l'activez), et un service de premier plan de localisation pour la navigation et l'enregistrement de traces. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni de bibliothèque de localisation Google, et l'application ne contacte jamais Google. Votre position vient du service de localisation d'Android. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte. La recherche, les itinéraires en voiture, cyclomoteur, vélo et à pied, et la navigation se font sur le téléphone ; seule une recherche en transports en commun envoie le départ, la destination et l'heure à Transitous.
+
+Open source et développé en public : MapsCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

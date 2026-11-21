@@ -1,20 +1,28 @@
-Scan papier naar je zelfgehoste Paperless-ngx-server en blader door je documenten.
+Een app voor zelfgehoste Paperless-ngx-servers: een documentscanner die papier in een paar tikken in Paperless krijgt, en een snelle documentbrowser gemaakt voor je telefoon.
 
-* Documentscanner met randdetectie, automatisch vastleggen, meerdere pagina's en filters, of toevoegen uit je galerij
-* Titel, tags, correspondent en ASN vóór het uploaden, met het scannen van ASN-labels
-* Uploadwachtrij die offline werkt, en Delen met PaperCtrl vanuit elke app
-* Inbox met vegen en suggesties van Paperless
-* Documenten met zoeken in de volledige tekst, filters, bewaarde weergaven en bulkbewerkingen
-* Documentweergave met notities, geschiedenis en deellinks
-* Paginabeheer: pagina's op je server verwijderen, herschikken, draaien en splitsen
-* Tags, correspondenten, types, opslagpaden, aangepaste velden en prullenbak beheren
-* Meldingen, een dagelijkse herinnering voor je inbox en push vanuit Paperless via ntfy
-* Widget, snelle-instellingentegel en snelkoppelingen om te scannen
-* Meerdere servers, aanmelden in twee stappen, app-vergrendeling en blokkeren van screenshots
+* Scanner met randdetectie, automatisch vastleggen, documenten van meerdere pagina's, versleepbare hoeken en vier filters, bewaard als één pdf om te uploaden of op de telefoon te houden; of voeg foto's uit je galerij toe. Alles op het toestel, met eigen code van PaperCtrl
+* Gegevens voor het uploaden: titel, correspondent, documenttype, opslagpad, tags en archiefserienummer (ASN), met ASN-labels gelezen door de camera
+* Uploadwachtrij die offline werkt en uploadt zodra je server bereikbaar is
+* Delen naar PaperCtrl vanuit elke app
+* Inbox om nieuwe documenten te sorteren met vegen en de eigen suggesties van Paperless
+* Documenten met zoeken in de volledige tekst, globaal zoeken, filters, bewaarde weergaven en bulkbewerking
+* Documenten op de telefoon houden om ze zonder verbinding te lezen, versleuteld bewaard
+* Live updates zolang de Inbox, Documenten of een document op het scherm staat
+* Documentviewer voor het origineel en de doorzoekbare (OCR-)versie, met notities, geschiedenis en deellinks
+* Versies van het bestand van een document, Wachtwoord verwijderen uit een pdf, en bundels van deellinks (Paperless-ngx 3)
+* Een document mailen vanaf het mailaccount van je server, en mislukte imports bekijken
+* Paginabeheer: pagina's verwijderen, herschikken, draaien en splitsen op je server
+* Tags, correspondenten, documenttypes, opslagpaden, eigen velden en bewaarde weergaven ordenen, en documenten terugzetten uit de prullenbak
+* Meldingen als uploads klaar zijn of mislukken, een dagelijkse herinnering voor de inbox, en push van Paperless via ntfy
+* App-snelkoppelingen om met één tik een scan te starten
+* Meerdere servers en accounts, aanmelden in twee stappen, zelfondertekende certificaten bevestigd met vingerafdruk, en een optioneel adres voor je thuisnetwerk
+* Je wachtwoord wordt nooit bewaard (alleen een API-token, versleuteld); app-vergrendeling met eigen pincode en vingerafdruk, Verbergen in screenshots en Verbergen in recente apps
+* Back-up en herstel van de instellingen van de app in een bestand (nooit servers, logins of tokens)
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Vereist een recente Paperless-ngx-server, en Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan Paperless-ngx.
+PaperCtrl praat alleen met je eigen Paperless-ngx-server. Vereist een recente Paperless-ngx-server, en Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
-Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps). Geen ML Kit: de scanner werkt volledig op het toestel en is open source.
 
 Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
 

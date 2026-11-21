@@ -1,16 +1,27 @@
-Controls TP-Link Tapo plugs and bulbs directly on your home network (KLAP), without TP-Link's cloud or app.
+Controls your TP-Link Tapo plugs and bulbs directly over your Wi-Fi, with the same encrypted local protocol (KLAP) the official app uses on your network. Your phone never contacts TP-Link: no online account login, no cloud and no tracking.
 
-* Find devices on your Wi-Fi or add them by IP
-* On/off, brightness, colour temperature and colour
-* Energy use and cost for energy-monitoring plugs
-* Rename, device info, and firmware updates that the device downloads itself
-* Only changes a device when you tap its control: refreshing and discovery only read
-* Your Tapo login is kept only as the two hashes the devices check, encrypted on the phone
+* Your devices at a glance in a grid or list, with their state and a big on/off button
+* Add a device by IP address, or scan your Wi-Fi; devices that change address are found again by their MAC address
+* Lights: brightness, colour temperature, hue and saturation, presets saved on the light, and the built-in effects of strips and colour bulbs
+* Energy on plugs that measure it (such as the P110 and P115): power now, today and this month, and an estimated cost from your electricity price
+* Energy graphs by hour, day and month, read from the plug's own memory, with CSV export
+* Power strips with a switch per socket, wall switches and dimmers
+* Hub sensors (read-only): temperature and humidity, contact and motion sensors paired with a Tapo hub
+* Settings on the device: status light and auto-off, and time on today and over 7 and 30 days
+* Rooms and your own order, rename a device, and device info
+* Firmware updates: the device checks TP-Link and installs on your OK, with progress
+* Never switches anything on its own: a device only changes when you tap its control or confirm an update
+* Your Tapo password is never stored: only the two hashes the devices check, encrypted on the phone
+* Settings file with your device list (never your Tapo account)
+* App lock with its own PIN and fingerprint, and Hide in screenshots / Hide in recent apps
+* English and Dutch, following your phone's language
 
-Permissions: internet and network state, only for your home network (TapoCtrl refuses any address outside it), biometrics (app lock). Needs Android 15 or newer on a 64-bit ARM phone.
+No Tapo device has been controlled end to end yet: the protocol code is checked with unit tests, and a real P110 answered the first step of the handshake. Please report what works on yours.
+
+Permissions: internet and network state, only for your home network (TapoCtrl refuses any address outside it), biometrics (only for fingerprint unlock) and hiding other apps' floating windows over the PIN screen. Needs your phone on the same Wi-Fi as your Tapo devices, the Tapo account they were set up with, and Android 15 or newer on a 64-bit ARM phone. Unofficial app, not made by TP-Link.
 
 Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 
-Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind. TapoCtrl never contacts TP-Link.
+Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind. TapoCtrl never contacts TP-Link or any other server.
 
 Open source and built in the open: TapoCtrl is a one-person project by VoidedKN0X, much of it written with the help of AI (Claude). Every release is built from the public code by GitHub Actions and signed with the same key.

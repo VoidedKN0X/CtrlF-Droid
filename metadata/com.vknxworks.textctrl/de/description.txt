@@ -1,0 +1,29 @@
+Eine SMS- und MMS-App, die wie jede andere Nachrichten-App funktioniert (sie wird die SMS-App deines Handys), aber ohne Internetzugang, ohne Tracking und ohne etwas von Google.
+
+* SMS und Bildnachrichten (MMS), da, sobald dein Handy sie empfängt
+* Gruppenchats als eine Gruppen-MMS, oder als einzelne SMS, wenn dir das lieber ist
+* Fotos, Videos und Dateien (bis zu 5), auf das Limit deines Anbieters verkleinert, und Kontaktkarten
+* Geplante Nachrichten, Senden rückgängig machen und Reaktionen, die mit iPhones und Google Messages über normale SMS funktionieren
+* Einmalcodes aus der Nachricht oder ihrer Benachrichtigung kopieren
+* Benachrichtigungen mit Antworten und Als gelesen markieren, Stummschalten und Ton pro Chat, und Auswahl, was sie zeigen
+* Chats anheften, archivieren, stummschalten, ausblenden, blockieren und löschen, als gelesen oder ungelesen markieren, und Wischaktionen mit Rückgängig
+* Filter für ungelesene Chats und unbekannte Absender
+* Spamfilter mit eigenen Regeln (Wörter, Muster, Nummernpräfixe, Absendernamen und mehr), die SMS in Spam verschieben, den Absender blockieren oder sie still halten
+* Versteckte Chats hinter einer eigenen PIN
+* Suche in allen Nachrichten, denen einer Person oder in einem Chat
+* Alte Nachrichten automatisch löschen, und optional Einmalcodes nach einem Tag; markierte Nachrichten werden nie gelöscht
+* Eine Warnung vor dem Öffnen von Links von Nummern, die nicht in deinen Kontakten sind
+* Ohne Akzente senden (optional), eine Signatur und Vorlagen
+* Einen Chat als Textdatei exportieren, verschlüsseltes Backup und Wiederherstellung, Import und Export von SMS Backup & Restore-XML, und Export der Einstellungen
+* Dual-SIM, Zustellberichte, erneut senden, Entwürfe pro Chat und blockierte Nummern, geteilt mit deiner Telefon-App
+* „SMS an diese Nummer“ aus Wähltastatur, Kontakten und Links, An TextCtrl teilen, und mit einer Nachricht antworten, wenn du einen Anruf ablehnst
+* App-Sperre mit eigener PIN und Fingerabdruck, In Screenshots ausblenden und In letzten Apps ausblenden
+* Eigene Blasenfarbe und Textgröße, ein Layout für Tablets und Faltbare, und Englisch und Niederländisch
+
+Berechtigungen: SMS und MMS (senden, empfangen und lesen), Kontakte (Namen und Bilder), Telefon (deine SIMs und Nummer), Benachrichtigungen, exakte Wecker und beim Start ausführen (geplante Nachrichten), Biometrie (nur für den Fingerabdruck) und schwebende Fenster über dem PIN-Bildschirm ausblenden. Keine Internetberechtigung. Benötigt eine SIM, die SMS senden kann (MMS brauchen mobile Daten), und Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. TextCtrl hat überhaupt keine Internetberechtigung und verbindet sich daher nie mit einem Server. SMS gehen über dein Handy ins Mobilfunknetz, und MMS werden vom eigenen MMS-Dienst von Android bei deinem Anbieter gesendet und abgeholt.
+
+Open Source und öffentlich gebaut: TextCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

@@ -1,0 +1,27 @@
+Ein Foto- und Videoeditor, der wie RAW-Editoren am Computer arbeitet: jede Änderung ist nicht-destruktiv, das Original wird nie verändert, und der ganze Look wird live auf der GPU des Handys gerendert. KI-Masken, AI Denoise und HDR laufen alle auf dem Handy selbst. Kein Konto und keine Cloud. Funktioniert komplett offline.
+
+* Nicht-destruktive Bearbeitung mit Rückgängig und Wiederholen, einem benannten Verlauf, gespeicherten Versionen und Gedrückthalten zum Vergleichen
+* Licht, Kurven, Farbe, ein 8-Band-Mischer, Color Grading, Effekte, Details, Optik und Objektivunschärfe
+* Masken: linear, radial, Luminanzbereich und Farbbereich, jede mit 10 lokalen Reglern
+* Offline-KI-Masken: Motiv, Hintergrund, Personen, Gesichtshaut, Körperhaut, Haare, Kleidung oder Himmel mit einem Tipp
+* Offline AI Denoise (Qualität oder Schnell), live mit einem Stärke-Regler eingeblendet
+* Reparieren und Klonen, und Objektentfernung, die füllt, was du übermalst, auf dem Handy ohne KI-Modell oder Download
+* Textebenen und Freihandzeichnen, Teil der Bearbeitung, damit du sie verschieben, ändern oder rückgängig machen kannst
+* Zuschneiden mit festen Seitenverhältnissen, Drehen, Spiegeln, automatischem Begradigen und Perspektive
+* 12 Presets, eigene gespeicherte Presets, Bearbeitung kopieren und einfügen, und importierte 3D-LUTs (.cube)
+* HDR: in HDR bearbeiten, auf HDR-Bildschirmen ansehen, Ultra HDR-JPEGs exportieren und 2 bis 7 Belichtungsreihen zusammenfügen
+* Video: dieselben Looks plus Kürzen, Stummschalten, Geschwindigkeit, Zuschneiden, Drehen, Musik von deinem Handy und Reels aus mehreren Clips
+* Mediathek mit Suche, Filtern, Sternen, Markierungen, Alben, Diashow und Collage
+* Import über die Fotoauswahl, die Kamera, Teilen und „Öffnen mit“, oder direkt von einer Kamera über USB (PTP/MTP), und „Bearbeiten“ in jeder Galerie-App öffnet LumenCtrl
+* Export als JPEG, PNG, WebP, HEIC oder AVIF, standardmäßig ohne Standort, mit optionalem Wasserzeichen, ein Foto oder ein Stapel
+* Export und Import der Mediathek in einer ZIP-Datei, und Export und Import der Einstellungen
+* App-Sperre mit PIN und Fingerabdruck sowie In Screenshots ausblenden / In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+Berechtigungen: Biometrie (nur für die App-Sperre) und schwebende Fenster anderer Apps über dem PIN-Bildschirm ausblenden. Keine Berechtigung für Internet, Speicher, Kamera, Standort oder Fotomediathek: Importe laufen über die Fotoauswahl von Android oder die App, aus der du teilst, und Exporte werden über den Medienspeicher von Android gespeichert. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy mit OpenGL ES 3.0.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine Google-SDKs, und die App kontaktiert Google nie. Die KI-Modelle laufen auf LiteRT, der Open-Source-Engine (Apache 2.0) auf dem Gerät, die keine Google-Software auf dem Handy braucht. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. LumenCtrl hat überhaupt keine Internetberechtigung und verbindet sich daher nie mit irgendetwas. Die KI-Modelle sind in der App enthalten, und kein Foto verlässt je das Handy.
+
+Open Source und öffentlich gebaut: LumenCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

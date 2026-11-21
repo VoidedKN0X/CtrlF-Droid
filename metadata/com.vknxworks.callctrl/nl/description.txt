@@ -1,20 +1,26 @@
-Een volledige telefoonapp die de kiezer en het belscherm van je telefoon vervangt: een toetsenblok met zoeken in je contacten, je belgeschiedenis, je contacten met een nummer, en het scherm voor inkomende en lopende gesprekken. Gesprekken lopen nog altijd via de telefonie van je telefoon zelf, dus je simkaart, de functies van je provider en noodoproepen werken precies zoals voordien.
+Een volledige telefoonapp die de kiezer en het belscherm van je telefoon vervangt: een toetsenblok met zoeken in contacten, je belgeschiedenis, je contacten met een nummer, en het scherm voor inkomende en lopende gesprekken. Gesprekken lopen nog altijd via de eigen telefonie van je telefoon, dus je simkaart, de functies van je provider en noodoproepen werken precies zoals voordien. Werkt volledig offline.
 
-* Belscherm voor inkomende, uitgaande en wachtende gesprekken, ook op het vergrendelscherm: opnemen, weigeren, weigeren met een sms, dempen, toetstonen, luidspreker, headset en Bluetooth, in de wacht zetten, een gesprek toevoegen, wisselen en samenvoegen tot een groepsgesprek
-* Toetsenblok met letters, en tonen en trillen die je kunt uitzetten, dat je contacten doorzoekt op naam of nummer terwijl je typt. Houd 0 ingedrukt voor +, houd 1 ingedrukt voor je voicemail, en de belknop haalt het laatst gebelde nummer terug
-* Recent met opeenvolgende oproepen gegroepeerd, gemiste oproepen in het rood en een filter Gemist; tik op een oproep om terug te bellen, een bericht te sturen, aan je contacten toe te voegen of daar te openen, te kopiëren, te blokkeren of te verwijderen
+* Belscherm voor inkomende, uitgaande en wachtende gesprekken, ook op het vergrendelscherm: opnemen, weigeren, weigeren met een sms (ook met je eigen berichten), dempen, toetstonen, luidspreker, headset en Bluetooth, in de wacht zetten, gesprek toevoegen, wisselen en samenvoegen tot een conferentie
+* Toetsenblok met letters, tonen en trillen die je kunt uitzetten, zoeken in je contacten terwijl je typt, en snelkeuze op de toetsen 2 tot 9
+* Recent met opeenvolgende gesprekken gegroepeerd, gemiste oproepen in het rood, een filter Gemist, en zoeken op naam, nummer of je eigen notities en tags
+* Notities en tags bij gesprekken (versleuteld bewaard), herinneringen om terug te bellen, en je belgeschiedenis exporteren als CSV-bestand
+* Oproepen filteren met je eigen regels (nummerpatronen, bellers die niet in je contacten staan, verborgen nummers, je eigen lijsten) die weigeren, stil maken of toelaten; noodnummers worden nooit gefilterd
+* Gesprekken opnemen via Shizuku (zonder root): uit, elke keer vragen, altijd, onbekende nummers of contacten die je kiest; FLAC, WAV, Opus of AAC, versleuteld bewaard in privéopslag. Nooit via de microfoon
+* Stille modus volgens een schema, waarbij favorieten of alle contacten toch doorkomen; noodnummers gaan altijd over
+* Optioneel bevestigen voor je belt, en de telefoon omdraaien om het overgaan stil te maken
 * Contacten met een telefoonnummer, favorieten bovenaan, zoeken, en een keuze van nummer bij contacten met meerdere nummers
 * Meldingen van gemiste oproepen met Terugbellen en Bericht
-* Geblokkeerde nummers: nummers blokkeren en deblokkeren vanuit Recent of Instellingen, met de eigen blokkeerlijst van je telefoon voor oproepen en sms'jes
-* Twee simkaarten: kies de simkaart per oproep als er geen standaard is, en zie op welke simkaart een gesprek loopt
-* Het scherm gaat uit aan je oor, en een lopend gesprek houdt een melding met ophangen terwijl je andere apps gebruikt
-* Telefoonnummerlinks en "Bellen"-knoppen in andere apps openen het toetsenblok van CallCtrl met het nummer al ingevuld
+* Geblokkeerde nummers, via de eigen blokkeerlijst van je telefoon voor oproepen en sms'en
+* Twee simkaarten: kies de simkaart per gesprek, en zie via welke simkaart een gesprek loopt
+* Telefoonnummerlinks en Bellen-knoppen in andere apps openen het toetsenblok van CallCtrl met het nummer al ingevuld
+* Je instellingen exporteren en importeren als bestand
 * App-vergrendeling met pincode en vingerafdruk (inkomende oproepen kun je altijd opnemen), en Verbergen in screenshots / Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
 * Werkt op elke Android-ROM als gewone app, zonder root
 
-Rechten: telefoon (bellen en je simkaarten zien), oproeplijst (je geschiedenis tonen en de oproepen die jij kiest verwijderen), contacten (namen, foto's en zoeken), meldingen en schermvullende meldingen (het belscherm en gemiste oproepen), wakker houden (het scherm uitzetten aan je oor) en biometrie (alleen om te ontgrendelen met je vingerafdruk). Geen internettoestemming. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+Toestemmingen: telefoon (bellen en je simkaarten zien), oproeplijst (je geschiedenis tonen en gesprekken wissen die je kiest), contacten (namen, foto's en zoeken), meldingen en meldingen op volledig scherm (het belscherm en gemiste oproepen), wakker houden (het scherm uitzetten aan je oor), starten bij opstarten (herinneringen om terug te bellen opnieuw instellen na een herstart), Shizuku (alleen om gesprekken op te nemen, nadat je het in Shizuku toestaat), biometrie (alleen voor ontgrendelen met vingerafdruk) en zwevende vensters van andere apps verbergen boven het pincodescherm. Geen internettoestemming. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
-Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-bibliotheken, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 
 Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. CallCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met iets.
 

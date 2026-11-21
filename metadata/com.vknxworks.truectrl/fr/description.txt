@@ -1,0 +1,29 @@
+Une application pour TrueNAS : une alternative rapide et tactile à l'interface web pour surveiller la santé du stockage, protéger vos données et gérer le quotidien.
+
+* Vue d'ensemble avec une liste de points d'attention : alertes, pools en mauvais état ou pleins, disques défaillants, scrubs en retard, sauvegardes échouées ou trop anciennes, services arrêtés, applications plantées et mises à jour en attente, plus graphiques en direct du CPU, de la mémoire et du réseau
+* Alertes mises à jour en direct, avec ignorer et restaurer
+* Stockage : pools avec santé, espace et disposition, scrubs avec progression en direct, mise hors ligne ou en ligne d'un disque, remplacement d'un disque, et mise à niveau d'un pool
+* Datasets en arborescence : création, modification des quotas, verrouillage et déverrouillage des datasets chiffrés, et suppression avec aperçu
+* Disques avec températures, graphiques et état SMART
+* Protection : tâches de snapshot, réplication, synchronisation cloud, rsync et scrub avec leur planification et l'âge de la dernière bonne sauvegarde ; lancez-les tout de suite
+* Snapshots : parcourir, créer, supprimer, restaurer et cloner
+* Partage : création, modification et suppression de partages SMB et NFS, qui est connecté, et les services derrière
+* Applications : démarrer, arrêter, redéployer, mettre à niveau, désinstaller, journaux en direct, Mettre à jour toutes les applications, et le catalogue avec formulaires d'installation
+* Tâches, mises à jour de TrueNAS, interfaces réseau, shell, redémarrage et arrêt
+* Machines virtuelles et conteneurs, utilisateurs et groupes, état de l'onduleur, aperçu iSCSI, journal d'audit, environnements de démarrage, tâches cron et sauvegarde de la configuration
+* Notifications issues de vérifications en arrière-plan, et alertes TrueNAS poussées en quelques secondes via ntfy
+* Alertes facultatives sur la santé des disques via une vérification séparée en arrière-plan
+* Lien ProxCtrl : ouvrir la VM TrueNAS dans ProxCtrl quand TrueNAS tourne sur Proxmox
+* Plusieurs serveurs, connexion par clé API ou mot de passe (codes à deux facteurs pris en charge), avec ce que chaque connexion peut faire
+* Fonctionne hors ligne : le dernier état connu reste affiché, marqué comme périmé
+* Sûr par conception : mode lecture seule, confirmations pour tout ce qui perturbe, épinglage de certificat, verrouillage avec son propre code PIN et empreinte digitale, Masquer dans les captures d'écran et Masquer dans les applications récentes
+* Fichier de réglages (jamais les clés, mots de passe ni certificats approuvés)
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+TrueCtrl ne communique qu'avec vos propres serveurs TrueNAS, votre serveur ntfy si vous y faites publier les alertes de disque, et les images d'une application du catalogue quand vous les demandez. Nécessite TrueNAS 25.04 ou plus récent (Community Edition), et Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte.
+
+Open source et développé en public : TrueCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

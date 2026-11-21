@@ -350,7 +350,7 @@ for app in apps:
             f'<img src="{up}repo/{e(app["pkg"])}/{DEFAULT_LOCALE}/phoneScreenshots/{e(f)}" alt="Screenshot {n}" loading="lazy">'
             for n, f in enumerate(app["shots"], 1)
         ) + "</div></section>"
-    languages = ", ".join({"en-US": "English", "nl": "Dutch"}.get(lang, lang) for lang in app["languages"])
+    languages = ", ".join({"en-US": "English", "nl": "Dutch", "fr": "French", "de": "German"}.get(lang, lang) for lang in app["languages"])
     links = [f'<a href="{e(app["source"])}">Source code</a>']
     if app["changelog"].startswith("https://"):
         links.append(f'<a href="{e(app["changelog"])}">Releases and changelog</a>')
@@ -432,7 +432,7 @@ landing = f"""
   </section>
 
   <h2 class="apps">Apps <span class="count">{len(cards)}</span></h2>
-  <p class="help">Listings are in English and Dutch; your store app shows your phone's language. Each app keeps its two previous versions for rollback. New versions: <a href="feed.xml">feed</a>.</p>
+  <p class="help">Listings are in English, Dutch, French and German; your store app shows your phone's language. Each app keeps its two previous versions for rollback. New versions: <a href="feed.xml">feed</a>.</p>
   <div class="grid">{''.join(cards)}
   </div>
 """

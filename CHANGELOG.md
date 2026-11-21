@@ -4,6 +4,17 @@ Changes to the CtrlF-Droid repo itself: how it checks, signs and publishes the C
 
 ## 2026-11-21
 
+### Listings
+
+- **Every store listing rewritten from the apps' current READMEs.** The English summary and description of all 37 apps were out of date. They now follow each app's README as it is after the 21 November releases (Features, permissions, what the app connects to, "works fully offline"), in the same layout as before: a short intro, one bullet per feature, a permissions or "only talks to" paragraph, and the Google-free, telemetry-free and open-source paragraphs. Nothing is claimed that the README doesn't say.
+  - **Widgets and Quick Settings tiles are gone from the listings.** 15 listings still described home-screen widgets and Quick Settings tiles that were removed from the apps. Only WakeCtrl's listing still mentions a tile, because WakeCtrl kept its Quick Settings tile. App shortcuts (long-press on the app icon) are still listed where the app has them. LijnCtrl's permission line no longer says "run at startup and keep awake" are for a widget; they are for the disruption checks.
+  - **ChatCtrl no longer says it sends locations.** It now says that ChatCtrl shows locations (also live ones) that others send on an OpenStreetMap map, that you can send a spot you pick on the map yourself, and that it never reads where your phone is and has no location permission.
+  - **The features added on 21 November are in,** for example AdCtrl's DHCP, encryption status, pause at a set time and copy settings to another server, CallCtrl's call screening, call recording through Shizuku, notes, reminders and quiet mode, and the new export/import, encrypted storage and other additions in the other apps.
+  - **Permission lines updated** where an app's permissions changed: for example CallCtrl (Shizuku, run at startup), ShutterCtrl (optional Bluetooth for the remote and optional location for geotagging; the old listing said it had neither), MailCtrl (a foreground service for the open IMAP connection), and "hiding other apps' floating windows over the PIN screen" in the apps that list it.
+  - **Honest testing notes** for the apps whose README says they haven't been tried on real hardware yet: ShutterCtrl (Canon cameras), SoundCtrl (JBL), TalkCtrl (Cardo) and TapoCtrl (Tapo).
+- **Every listing in French and German too.** All 37 apps now also have a French (`fr`, "vous") and a German (`de`, "du") summary and description, with the same structure as the English one. The Dutch listings (`nl`, informal Belgian Dutch with "je") were rewritten to match the new English text. Product names, Ctrl app names, units and technical names are left as they are. F-Droid, Droid-ify and Neo Store show the listing in your phone's language; any other language still gets English. "What's new" stays in English, because it comes from each app's English release notes.
+- **The listing check and the website know about the new languages.** `scripts/listing.py` now expects `nl`, `fr` and `de` (a missing one is only a warning, as before), and the app pages and landing page on the website name French and German too. The README explains where the French and German text goes.
+
 ### New
 
 - **Every listing in Dutch.** All 37 apps now have a Dutch summary and description next to the English one. F-Droid, Droid-ify and Neo Store show the listing in your phone's language: Dutch on a phone set to Dutch, English on every other phone. "What's new" stays in English, because it comes from each app's English release notes.

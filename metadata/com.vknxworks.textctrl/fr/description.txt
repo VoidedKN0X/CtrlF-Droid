@@ -1,0 +1,29 @@
+Une application SMS et MMS qui fonctionne comme n'importe quelle autre messagerie (elle devient l'application SMS de votre téléphone), mais sans accès à Internet, sans pistage et sans rien de Google.
+
+* SMS et messages photo (MMS), reçus dès que votre téléphone les reçoit
+* Discussions de groupe en un seul MMS de groupe, ou en SMS séparés si vous préférez
+* Photos, vidéos et fichiers (jusqu'à 5), réduits à la limite de votre opérateur, et fiches de contact
+* Messages programmés, Annuler l'envoi, et réactions compatibles avec les iPhone et Google Messages en SMS simple
+* Copie des codes à usage unique depuis le message ou sa notification
+* Notifications avec Répondre et Marquer comme lu, sourdine et son par discussion, et choix de ce qu'elles affichent
+* Épingler, archiver, mettre en sourdine, masquer, bloquer et supprimer des discussions, marquer comme lu ou non lu, et actions de balayage avec Annuler
+* Filtres pour les discussions non lues et les expéditeurs inconnus
+* Filtre anti-spam avec vos propres règles (mots, motifs, préfixes de numéro, noms d'expéditeur et plus), qui déplacent les SMS dans Spam, bloquent l'expéditeur ou les rendent silencieux
+* Discussions masquées derrière un code PIN distinct
+* Recherche dans tous les messages, ceux d'une personne ou dans une discussion
+* Suppression automatique des anciens messages, et en option des codes à usage unique après un jour ; les messages favoris ne sont jamais supprimés
+* Un avertissement avant d'ouvrir les liens de numéros absents de vos contacts
+* Envoi sans accents (facultatif), signature et modèles
+* Export d'une discussion en fichier texte, sauvegarde et restauration chiffrées, import et export XML de SMS Backup & Restore, et export des réglages
+* Double SIM, accusés de réception, nouvel essai, brouillons par discussion, et numéros bloqués partagés avec votre application Téléphone
+* « Envoyer un SMS à ce numéro » depuis le numéroteur, les contacts et les liens, partage vers TextCtrl, et réponse par message quand vous refusez un appel
+* Verrouillage avec son propre code PIN et empreinte digitale, Masquer dans les captures d'écran et Masquer dans les applications récentes
+* Couleur de bulle et taille de texte personnalisées, affichage pour tablettes et pliables, et anglais et néerlandais
+
+Autorisations : SMS et MMS (envoi, réception et lecture), contacts (noms et photos), téléphone (vos cartes SIM et numéro), notifications, alarmes exactes et lancement au démarrage (messages programmés), biométrie (uniquement pour l'empreinte) et masquage des fenêtres flottantes sur l'écran du code PIN. Aucune autorisation Internet. Nécessite une carte SIM capable d'envoyer des SMS (les MMS nécessitent les données mobiles), et Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte. TextCtrl n'a aucune autorisation d'accès à Internet et ne se connecte donc jamais à aucun serveur. Les SMS passent par le réseau mobile via votre téléphone, et les MMS sont envoyés et récupérés par le service MMS d'Android auprès de votre opérateur.
+
+Open source et développé en public : TextCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

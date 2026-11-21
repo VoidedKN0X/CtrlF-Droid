@@ -1,15 +1,20 @@
-Manage your OpenWrt router from your phone: a fast, touch-first alternative to LuCI, through the same ubus API LuCI uses.
+A fast, touch-first alternative to LuCI for what you do on a phone. See who's connected, check bandwidth, switch Wi-Fi and the guest network on or off, manage DHCP leases and port forwards, and reboot. It talks to the same ubus API LuCI uses.
 
-* Overview with live WAN throughput, CPU, memory, storage, WAN and IPv6 status, Wi-Fi radios and a needs-attention list
-* Every device on your network with vendor, connection, signal and lease, and actions: static lease, disconnect from Wi-Fi, block from the internet, Wake-on-LAN, notes
-* Wi-Fi and guest Wi-Fi, DHCP and static leases, port forwards and interfaces
-* Services, package updates (apk or opkg), the system log, config backups and reboot
-* Every risky change applied with OpenWrt's rollback: if a change cuts you off, the router undoes it by itself
-* Notifications for router down, WAN down and up, new devices and package updates, woken by your self-hosted ntfy
-* Home screen widget, a guest Wi-Fi Quick Settings tile and app shortcuts
-* Several routers, a dedicated least-privilege login (see the README), read-only mode, app lock with its own PIN and optional fingerprint, certificate pinning and screenshot protection
+* Overview: model, OpenWrt version, uptime, load, CPU, memory, temperature and storage, WAN status and public IP (read from the router itself), a live WAN throughput graph, Wi-Fi radios and an attention list
+* Clients: every device on your network with vendor (from a list built into the app), connection type, signal and lease expiry, and per device its signal history and a bandwidth graph
+* Network: Wi-Fi networks and a guest network switch, DHCP leases, static leases and DHCP options, port forwards, interfaces, the firewall, and local hostnames
+* When your router has them: Tailscale (with the exit node switch), WireGuard peers, dynamic DNS and multi-WAN status
+* System: services, package updates (apk or opkg), a firmware check (WrtCtrl never installs firmware), the system log, reboot and config backups
+* Changes that could cut you off (Wi-Fi, DHCP, firewall) are applied with OpenWrt's rollback, so the router puts the old settings back if WrtCtrl can't reach it afterwards
+* Notifications: router unreachable, WAN down or back up, a new device and a daily package-update digest, from background checks, woken at once by your self-hosted ntfy
+* App shortcuts: Clients, Guest Wi-Fi, Reboot
+* Several routers, such as a main router and an access point
+* Export and import of the app's settings and router list (never passwords)
+* Device nicknames and notes stored encrypted on the phone
+* App lock with its own PIN and fingerprint, a read-only mode per router, certificate pinning, Hide in screenshots and Hide in recent apps
+* English and Dutch, following your phone's language
 
-Needs OpenWrt with LuCI (uhttpd, rpcd and luci-base), and Android 15 or newer on a 64-bit ARM phone. Unofficial app, not affiliated with the OpenWrt project.
+WrtCtrl only connects to your own OpenWrt routers. Needs OpenWrt with LuCI's ubus API, and Android 15 or newer on a 64-bit ARM phone.
 
 Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 

@@ -1,0 +1,28 @@
+Eine App für Proxmox VE 8 und 9: eine schnelle, für Touch gemachte Alternative zur Weboberfläche, um deinen Node zu überwachen und deine Container und VMs im Alltag zu verwalten.
+
+* Übersicht mit Live-Graphen für CPU, Speicher und Netzwerk und einer Hinweisliste für volle Datenträger, hohen Speicherverbrauch, fehlgeschlagene Backups und mehr
+* Gäste: alle Container und VMs mit CPU-, Speicher- und Datenträgernutzung, Tags, Suche, Sortierung und Massen-Start/Stopp
+* Container und VMs erstellen, oder einen vollständigen oder verknüpften Klon einer Vorlage
+* Gastseiten mit Live-Status, Graphen, Ein/Aus-Steuerung, IP-Adressen, Notizen, Konsole, Snapshots, Backups und Wiederherstellung
+* Firewall-Regeln der Gäste, Aktionen über den Guest Agent, Cloud-init-Einstellungen, Datenträger auf einen anderen Speicher verschieben und einen Gast löschen
+* Konsolentext zum Auswählen, Kopieren oder Teilen, und eine Node-Shell
+* Speicher: Inhalt, Backups, ISO-Upload, Container-Vorlagen, OCI-Images (Proxmox VE 9.1+), Datenträger mit SMART-Status, ZFS-Pools, LVM und Backup-Jobs
+* Tasks mit Live-Logs, Filtern und Stoppen
+* Node: Status, Dienste, Updates mit Changelogs, Netzwerk und SDN, GPU- und PCI-Passthrough, Neustart und Herunterfahren, Wake-on-LAN
+* Cluster (wenn es mehr als einen Node gibt): Mitglieder und Quorum, Hochverfügbarkeit, Replikation, Ceph-Status und Migrieren
+* Benachrichtigungen aus Hintergrundprüfungen, plus Sofort-Push von Proxmox über ntfy
+* Mehrere Server, angemeldet mit API-Token oder Passwort (Zwei-Faktor-Codes funktionieren), mit dem, was jede Anmeldung darf
+* Funktioniert offline: der letzte Stand bleibt auf dem Bildschirm, als veraltet markiert
+* Einen Gast aus anderen Apps mit einem proxctrl://-Link öffnen (TrueCtrl nutzt das); ein Link ändert nie etwas
+* Sicher gebaut: Nur-Lesen-Modus, Bestätigungen und eingetippte IDs vor riskanten Aktionen, Zertifikat-Pinning und standardmäßig HTTPS
+* Export und Import der App-Einstellungen (nie Logins, Zertifikate oder die App-Sperre)
+* App-Sperre mit eigener PIN und Fingerabdruck, beim Öffnen und vor Änderungen
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+ProxCtrl spricht nur mit deinen eigenen Proxmox-Servern. Benötigt Proxmox VE 8 oder 9 und Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art.
+
+Open Source und öffentlich gebaut: ProxCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

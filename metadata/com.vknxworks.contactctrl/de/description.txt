@@ -1,0 +1,27 @@
+Eine private Offline-Kontakte-App, die die Kontakte auf deinem Handy und in deinen Konten (das Handy selbst, DAVx⁵, Exchange und andere) anzeigt, durchsucht, hinzufügt und bearbeitet, .vcf-Dateien importiert und exportiert und anderen Apps die Kontaktauswahl bietet, die sie erwarten. Sie behält keine eigene Kopie deiner Kontakte. Funktioniert komplett offline.
+
+* Private Kontakte: ein Tab Privat für Kontakte, die in ContactCtrl bleiben, verschlüsselt auf dem Handy, wo keine andere App sie lesen kann
+* Schnelle Suche nach Namen, Spitznamen, Telefonnummern (jeder Teil, mit oder ohne Ländervorwahl) und E-Mail-Adressen, Akzente egal
+* Alphabetische Liste mit deinen Favoriten oben, und Wahl von Namensreihenfolge und Sortierung
+* Kontaktseite mit Anruf, Nachricht und E-Mail per Tipp; lange drücken, um etwas zu kopieren
+* Namen, Nummern, E-Mails, Adressen, Firma, Daten, Websites, Messenger-Kennungen, Beziehungen, Notizen und ein Foto hinzufügen und bearbeiten
+* Sicher mit jedem Konto: nur Geändertes wird geschrieben, und Kontakte von Messengern wie WhatsApp oder Signal werden angezeigt, aber nie geändert
+* Wähle, wohin neue Kontakte kommen: nur auf dieses Handy oder in ein Sync-Konto wie DAVx⁵
+* Labels und ein Kontofilter; Labels sind die eigenen Kontaktgruppen von Android, sie synchronisieren also mit Konten, die das unterstützen
+* Geburtstagserinnerungen zur gewählten Stunde (kein Name auf dem Sperrbildschirm)
+* Geplantes Backup aller Kontakte in eine .vcf-Datei in einem Ordner deiner Wahl, täglich oder wöchentlich
+* Import und Export von .vcf-Dateien (vCard 2.1, 3.0 und 4.0, mit Fotos) und Import von der SIM-Karte
+* Duplikate finden und zusammenführen, so wie Android Kontakte verknüpft, ohne etwas zu löschen und mit Rückgängig
+* Favoriten, ein Klingelton pro Kontakt, Teilen als .vcf-Datei, ein Kontakt als QR-Code und mehrere Kontakte auf einmal auswählen
+* Funktioniert mit anderen Apps: „zu Kontakten hinzufügen“, „Kontakt bearbeiten“ und die Auswahl für Kontakte, Nummern, E-Mails und Adressen
+* Export und Import der App-Einstellungen (nie Kontakte oder die PIN)
+* App-Sperre mit eigener PIN und Fingerabdruck sowie In Screenshots ausblenden / In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+Berechtigungen: Kontakte (lesen und ändern), Telefon (aus einem Kontakt anrufen), Benachrichtigungen und beim Start ausführen (Geburtstagserinnerungen), Biometrie (nur zum Entsperren per Fingerabdruck) und schwebende Fenster anderer Apps über dem PIN-Bildschirm ausblenden. Keine Internetberechtigung. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. ContactCtrl hat überhaupt keine Internetberechtigung und verbindet sich daher nie mit irgendetwas.
+
+Open Source und öffentlich gebaut: ContactCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

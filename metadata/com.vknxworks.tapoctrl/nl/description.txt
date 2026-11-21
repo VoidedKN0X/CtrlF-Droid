@@ -1,16 +1,27 @@
-Bedient TP-Link Tapo-stekkers en -lampen rechtstreeks op je thuisnetwerk (KLAP), zonder de cloud of app van TP-Link.
+Bedient je TP-Link Tapo-stekkers en -lampen rechtstreeks via je wifi, met hetzelfde versleutelde lokale protocol (KLAP) dat de officiële app op je netwerk gebruikt. Je telefoon neemt nooit contact op met TP-Link: geen online aanmelding, geen cloud en geen tracking.
 
-* Toestellen vinden op je wifi of toevoegen via IP-adres
-* Aan/uit, helderheid, kleurtemperatuur en kleur
-* Energieverbruik en kosten voor stekkers die energie meten
-* Hernoemen, toestelinfo, en firmware-updates die het toestel zelf downloadt
-* Wijzigt een toestel alleen als je op de bediening tikt: verversen en zoeken lezen alleen
-* Je Tapo-login wordt alleen bewaard als de twee hashes die de toestellen controleren, versleuteld op de telefoon
+* Je toestellen in één oogopslag in een raster of lijst, met hun status en een grote aan/uit-knop
+* Een toestel toevoegen via zijn IP-adres, of je wifi laten scannen; toestellen die van adres veranderen, worden teruggevonden via hun MAC-adres
+* Lampen: helderheid, kleurtemperatuur, tint en verzadiging, voorinstellingen die op de lamp bewaard zijn, en de ingebouwde effecten van strips en kleurenlampen
+* Energie op stekkers die het meten (zoals de P110 en P115): vermogen nu, vandaag en deze maand, en een geschatte kost op basis van je elektriciteitsprijs
+* Energiegrafieken per uur, dag en maand, gelezen uit het geheugen van de stekker zelf, met CSV-export
+* Stekkerdozen met een schakelaar per stopcontact, wandschakelaars en dimmers
+* Hubsensoren (alleen lezen): temperatuur en vochtigheid, contact- en bewegingssensoren gekoppeld aan een Tapo-hub
+* Instellingen op het toestel: statuslampje en automatisch uit, en hoelang het vandaag en de voorbije 7 en 30 dagen aanstond
+* Kamers en je eigen volgorde, een toestel hernoemen, en toestelinfo
+* Firmware-updates: het toestel kijkt bij TP-Link en installeert na jouw OK, met voortgang
+* Schakelt nooit iets uit zichzelf: een toestel verandert alleen als je op zijn bediening tikt of een update bevestigt
+* Je Tapo-wachtwoord wordt nooit bewaard: alleen de twee hashes die de toestellen controleren, versleuteld op de telefoon
+* Instellingenbestand met je toestellenlijst (nooit je Tapo-account)
+* App-vergrendeling met eigen pincode en vingerafdruk, en Verbergen in screenshots / Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Rechten: internet en netwerkstatus, alleen voor je thuisnetwerk (TapoCtrl weigert elk adres daarbuiten), biometrie (app-vergrendeling). Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+Nog geen enkel Tapo-toestel is volledig bediend: de protocolcode is gecontroleerd met unittests, en een echte P110 antwoordde op de eerste stap van de handshake. Laat weten wat werkt bij jou.
+
+Toestemmingen: internet en netwerkstatus, alleen voor je thuisnetwerk (TapoCtrl weigert elk adres daarbuiten), biometrie (alleen voor ontgrendelen met vingerafdruk) en zwevende vensters van andere apps verbergen boven het pincodescherm. Vereist dat je telefoon op dezelfde wifi zit als je Tapo-toestellen, het Tapo-account waarmee ze ingesteld zijn, en Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet gemaakt door TP-Link.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 
-Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. TapoCtrl neemt nooit contact op met TP-Link.
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. TapoCtrl neemt nooit contact op met TP-Link of een andere server.
 
 Open source en openlijk gebouwd: TapoCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

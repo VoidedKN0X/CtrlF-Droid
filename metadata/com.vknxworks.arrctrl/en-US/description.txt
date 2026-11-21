@@ -1,18 +1,22 @@
 One app for your whole self-hosted download stack: Radarr, Sonarr, Lidarr, Prowlarr, Bazarr, qBittorrent, autobrr and Cleanuparr.
 
-* Radarr movies, Sonarr series and Lidarr music with search, monitoring, renaming and bulk edits
-* Wanted: missing and cutoff-unmet lists with search
-* Calendar of upcoming movies, episodes and album releases
-* Activity: queues with manual import, qBittorrent torrents with full controls, and history
-* Add torrents from magnet links and .torrent files
+* Radarr movies, Sonarr series and Lidarr music with automatic and interactive search, monitoring, quality profiles, renaming and bulk edits
+* Wanted: missing and cutoff-unmet lists with search for one item, a selection or everything
+* Calendar of upcoming episodes, movies and album releases, as an agenda or a month grid, with filters
+* Activity: live queues with manual import, qBittorrent torrents with full controls (move files, share limits, speed limits), and history
+* Add torrents from magnet links and .torrent files, straight from the share sheet
 * Bazarr subtitles in any language for every movie and episode
-* Prowlarr, autobrr and Cleanuparr tools, and System health with disk space warnings
-* Notifications through ntfy, with the app's own background checks as a fallback
-* Upcoming and Downloads widgets, and a tile for qBittorrent's alternative speed limits
-* Several servers of each type, every service optional, imported by paste or QR code
-* App lock with its own PIN and fingerprint, encrypted API keys, and self-signed certificates trusted by fingerprint
+* Prowlarr indexers and search, autobrr filters and releases, Cleanuparr stats and jobs
+* System health for every server with low disk space warnings, statistics, and backups, updates and logs of your Radarr, Sonarr, Lidarr and Prowlarr servers
+* Edit quality profiles and custom formats
+* Notifications from background checks, plus instant push through ntfy and your own ntfy server
+* Several servers of each type, every service optional, imported at once by paste or QR code
+* Encrypted backup of the app's own configuration (API keys and passwords are never in it)
+* Play in JellyCtrl and Open in SeerrCtrl buttons when those apps are installed
+* App lock with its own PIN and fingerprint, API keys and passwords encrypted with the Android Keystore, self-signed certificates trusted by fingerprint, Hide in screenshots and Hide in recent apps
+* English and Dutch, following your phone's language
 
-Needs Android 15 or newer on a 64-bit ARM phone. Unofficial app, not affiliated with any of these projects.
+ArrCtrl only connects to the servers you add; posters and covers come from your own servers. Needs Android 15 or newer on a 64-bit ARM phone. Unofficial app, not affiliated with any of these projects.
 
 Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 

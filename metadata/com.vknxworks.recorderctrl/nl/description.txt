@@ -1,16 +1,25 @@
-Een spraakrecorder voor spraaknotities, gesprekken en muziek, met een live niveaumeter. Hij blijft opnemen met het scherm uit, en bewaart elke opname in zijn eigen privéopslag tot je ze deelt of een kopie bewaart.
+Een privé, offline dictafoon voor spraakmemo's, gesprekken en muziek, met een live niveaumeter. Hij neemt door met het scherm uit, en bewaart elke opname in zijn eigen privéopslag tot je ze deelt of een kopie bewaart. Werkt volledig offline.
 
-* Opnemen met een timer en live niveaumeter, Pauzeren en Hervatten, Stoppen en bewaren, en Weggooien, ook met het scherm uit of in een andere app, met Pauzeren en Stoppen in de melding
-* Kwaliteit: Standaard en Hoog (AAC .m4a) of Klein (Opus .ogg), mono of stereo, en de microfoon afgestemd op normaal geluid, spraak (minder ruis en echo) of onbewerkt voor muziek
-* Lijst met opnames met naam, datum, lengte en grootte, zoeken, en een speler met spoelen en snelheid van 0,75× tot 2×
-* Standaard privé: opnames staan in de eigen opslag van RecorderCtrl, die andere apps niet kunnen lezen. Deel er een, of bewaar een kopie in de map Recordings van je telefoon, wanneer je wilt
-* Herstelt afgebroken opnames als de telefoon uitviel of de app tijdens het opnemen gestopt werd, zolang het bestand nog leesbaar is
-* Apps die om een spraakopname vragen, krijgen die van RecorderCtrl, met toegang tot alleen dat ene bestand
-* App-vergrendeling met pincode en vingerafdruk, en Verbergen in screenshots / Verbergen in recente apps
+* Opnemen met een timer en live niveaumeter, Pauzeren en Hervatten, Stoppen en bewaren, en Weggooien; neemt door met het scherm uit of in een andere app, met Pauzeren, Bladwijzer en Stoppen in de melding
+* Bladwijzers tijdens het opnemen, in de speler opgelijst om er meteen naartoe te springen
+* Pauzeert tijdens gesprekken en gaat daarna verder (kan uit)
+* Kwaliteit: Standaard en Hoog (AAC .m4a), Klein (Opus .ogg) of Lossless (16-bit WAV), mono of stereo, met de microfoon afgestemd op gewoon geluid, spraak of muziek
+* Keuze van microfoon: die van de telefoon, een bedrade of USB-microfoon, of een Bluetooth-headset
+* Lijst met opnames met zoeken, en een speler met spoelen, snelheid van 0,75× tot 2× en bediening in de melding
+* Inkorten en knippen zonder opnieuw te coderen, bewaard als nieuwe opname
+* Spraak naar tekst op de telefoon met whisper.cpp, met een modelbestand dat je zelf importeert: transcripties met tijden, doorzoekbaar, te exporteren als .txt of .srt
+* Standaard privé: opnames blijven in de eigen opslag van RecorderCtrl; deel er een of bewaar een kopie wanneer je wilt
+* Transcripties en de lijst van opnames versleuteld op de telefoon
+* Herstelt afgebroken opnames als de telefoon uitging of de app gestopt werd
+* Apps die om een spraakopname vragen, krijgen die van RecorderCtrl
+* De instellingen van de app exporteren en importeren
+* App-vergrendeling met eigen pincode en vingerafdruk, en Verbergen in screenshots / Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
+* Werkt op elke Android-ROM als gewone app, zonder root
 
-Rechten: microfoon (alleen terwijl je opneemt), voorgronddienst voor de microfoon (opnemen met het scherm uit of in een andere app), meldingen (de melding Opname) en biometrie (alleen om te ontgrendelen met je vingerafdruk). Geen internet of andere toestemming. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+Toestemmingen: microfoon, een voorgronddienst (opnemen en transcriberen op de achtergrond), wakker houden, meldingen, biometrie (alleen voor ontgrendelen met vingerafdruk) en zwevende vensters van andere apps verbergen boven het pincodescherm. Geen internettoestemming. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
-Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-bibliotheken, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 
 Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. RecorderCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met iets.
 

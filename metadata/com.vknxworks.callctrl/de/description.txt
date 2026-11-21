@@ -1,0 +1,27 @@
+Eine vollständige Telefon-App, die Wähltastatur und Anrufbildschirm deines Handys ersetzt: eine Tastatur mit Kontaktsuche, deine Anrufliste, deine Kontakte mit Nummer und der Bildschirm für eingehende und laufende Anrufe. Anrufe laufen weiter über die Telefonie deines Handys, deine SIM, die Funktionen deines Anbieters und Notrufe funktionieren also genau wie vorher. Funktioniert komplett offline.
+
+* Anrufbildschirm für eingehende, ausgehende und wartende Anrufe, auch auf dem Sperrbildschirm: annehmen, ablehnen, mit einer SMS ablehnen (auch mit deinen eigenen Texten), stummschalten, Tastentöne, Lautsprecher, Headset und Bluetooth, halten, Anruf hinzufügen, wechseln und zur Konferenz zusammenführen
+* Tastatur mit Buchstaben, abschaltbaren Tönen und Vibration, Kontaktsuche beim Tippen und Kurzwahl auf den Tasten 2 bis 9
+* Anrufliste mit gruppierten aufeinanderfolgenden Anrufen, verpassten Anrufen in Rot, einem Filter Verpasst und Suche nach Name, Nummer oder deinen eigenen Notizen und Tags
+* Notizen und Tags zu Anrufen (verschlüsselt gespeichert), Rückruf-Erinnerungen und Export deiner Anrufliste als CSV-Datei
+* Anrufe filtern mit deinen eigenen Regeln (Nummernmuster, Anrufer, die nicht in deinen Kontakten sind, unterdrückte Nummern, deine eigenen Listen), die ablehnen, stummschalten oder durchlassen; Notrufnummern werden nie gefiltert
+* Anrufaufnahme über Shizuku (ohne Root): aus, jedes Mal fragen, immer, unbekannte Nummern oder ausgewählte Kontakte; FLAC, WAV, Opus oder AAC, verschlüsselt im privaten Speicher. Nie über das Mikrofon
+* Ruhemodus nach Zeitplan, bei dem Favoriten oder alle Kontakte trotzdem durchkommen; Notrufnummern klingeln immer
+* Optionale Bestätigung vor dem Anrufen, und Handy umdrehen, um das Klingeln stummzuschalten
+* Kontakte mit Telefonnummer, Favoriten oben, Suche und Auswahl der Nummer bei Kontakten mit mehreren Nummern
+* Benachrichtigungen über verpasste Anrufe mit Zurückrufen und Nachricht
+* Blockierte Nummern über die eigene Sperrliste deines Handys für Anrufe und SMS
+* Zwei SIMs: wähle die SIM für jeden Anruf und sieh, über welche SIM ein Anruf läuft
+* Telefonnummer-Links und „Anrufen“-Buttons in anderen Apps öffnen die Tastatur von CallCtrl mit bereits eingetragener Nummer
+* Export und Import deiner Einstellungen als Datei
+* App-Sperre mit PIN und Fingerabdruck (eingehende Anrufe kannst du immer annehmen) sowie In Screenshots ausblenden / In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+* Läuft auf jedem Android-ROM als normale App, ohne Root
+
+Berechtigungen: Telefon (anrufen und deine SIMs sehen), Anrufliste (deinen Verlauf zeigen und ausgewählte Anrufe löschen), Kontakte (Namen, Fotos und Suche), Benachrichtigungen und Vollbild-Benachrichtigungen (Anrufbildschirm und verpasste Anrufe), wach halten (Bildschirm am Ohr ausschalten), beim Start ausführen (Rückruf-Erinnerungen nach einem Neustart neu setzen), Shizuku (nur für die Anrufaufnahme, nachdem du es in Shizuku erlaubst), Biometrie (nur zum Entsperren per Fingerabdruck) und schwebende Fenster anderer Apps über dem PIN-Bildschirm ausblenden. Keine Internetberechtigung. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. CallCtrl hat überhaupt keine Internetberechtigung und verbindet sich daher nie mit irgendetwas.
+
+Open Source und öffentlich gebaut: CallCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

@@ -1,0 +1,28 @@
+Une application native pour Jellyfin : regardez films et séries, écoutez de la musique, regardez la TV en direct et gérez votre serveur, sur téléphones, tablettes et appareils pliables.
+
+* Lit presque tout directement : lecteur Media3 avec repli automatique sur mpv pour les formats et sous-titres difficiles
+* Accueil avec Reprendre, À suivre, épisodes à venir et nouveautés de chaque bibliothèque, dans les rangées et l'ordre de votre choix
+* Passer le générique de début, le résumé et le générique de fin, lecture automatique de l'épisode suivant, aperçus pendant la navigation, saut de chapitres et minuterie de mise en veille
+* Taille et couleur des sous-titres, décalage des sous-titres dans mpv, et recherche et téléchargement de sous-titres via les plugins de sous-titres de votre serveur
+* Passthrough audio facultatif du son Dolby et DTS vers un téléviseur, un ampli ou une barre de son
+* Musique avec lecture en arrière-plan, file d'attente, lecture aléatoire et paroles synchronisées
+* TV en direct avec chaînes, guide, enregistrements et enregistrements programmés
+* Téléchargements pour regarder hors ligne (fichier d'origine ou converti par votre serveur), avec sous-titres, limite d'espace, Wi-Fi uniquement et reprise ; ce que vous regardez hors ligne est marqué sur votre serveur ensuite
+* Favoris et bibliothèques de photos
+* Télécommande pour vos autres appareils Jellyfin, et contrôle depuis un autre appareil (désactivable)
+* Regarder ensemble avec SyncPlay de Jellyfin
+* Tableau de bord d'administration complet : utilisateurs, bibliothèques, plugins, tâches planifiées, journaux, appareils, clés API et réglages du serveur
+* Trouve les serveurs de votre réseau, connexion et validation Quick Connect, et plusieurs comptes
+* Ouvrir dans ArrCtrl et Demander dans SeerrCtrl depuis les pages de films et de séries
+* Image dans l'image, gestes de balayage, préférences de langue et limite de qualité séparée pour les données mobiles
+* Sauvegarde et restauration des réglages de l'application dans un fichier (jamais les connexions ni le code PIN)
+* Verrouillage avec son propre code PIN et empreinte digitale, Masquer dans les captures d'écran et Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+JellyCtrl ne communique qu'avec votre propre serveur Jellyfin. Nécessite Jellyfin 10.9 ou plus récent (10.10 ou plus récent pour passer le générique), et Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte.
+
+Open source et développé en public : JellyCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

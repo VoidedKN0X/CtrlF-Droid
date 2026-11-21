@@ -1,25 +1,27 @@
-An email app in the spirit of Thunderbird: several accounts, folders, search and attachments, talking straight to your own mail servers over IMAP and SMTP. No MailCtrl server sits in between.
+An email app in the spirit of Thunderbird: several accounts, folders, search and attachments, talking straight to your own mail servers over IMAP and SMTP. No MailCtrl server sits in between, nothing is tracked, and nothing comes from Google.
 
-* Several accounts, each with its own name, signature and notifications, and a combined inbox
-* All your folders with unread counts; Sent, Drafts, Archive, Junk and Trash are found by themselves
-* Read mail safely: HTML messages without scripts, and pictures from the internet blocked until you tap Load
-* Write, reply, reply all and forward, with Cc and Bcc, attachments from any app, and the original attachments when forwarding
-* Drafts kept on the phone, encrypted
-* Open, share or save attachments
-* Archive, delete, flag, mark read or unread and move messages, several at once with a long press
-* Swipe actions you choose, with Undo for archive and delete
-* Search on the server, in the inbox, Sent, Archive or every folder
-* New-mail notifications with Mark as read and Delete, checked in the background, and instantly through ntfy (UnifiedPush) if you set it up
-* Any IMAP provider: Gmail and other known addresses only need an app password; anything else takes a server address
-* Proton Mail through hydroxide or Proton Mail Bridge on your own server
+* Several accounts, each with its own name, colour, signature and notifications, plus identities and aliases to send from
+* All inboxes together, newest first, or one account at a time
+* OpenPGP encryption built in: read and send encrypted and signed mail, make or import keys, Autocrypt, no other app needed
+* S/MIME signed and encrypted mail with your certificate from a .p12/.pfx file
+* All your folders with unread counts, and conversations shown as one row
+* Read mail safely: HTML without scripts, and pictures from the internet blocked until you load them; HTML mail shown dark in dark mode
+* Write, reply, reply all and forward, with Cc, Bcc and attachments, and recipient suggestions without the contacts permission
+* Drafts kept encrypted on the phone, Send later, Undo send and Snooze
+* Archive, delete, flag, mark and move, select several at once, and swipe actions with Undo
+* Search on the server, in one folder or every folder
+* New-mail notifications with Mark as read and Delete: background checks, instant with ntfy, or instant over an open connection (IMAP IDLE)
+* Any IMAP provider, Gmail with an app password, and Proton Mail through hydroxide or Proton Mail Bridge on your own server
 * Self-signed certificates you choose to trust, matched by their exact fingerprint
 * mailto: links and Share to MailCtrl from any app
-* App lock with PIN and fingerprint, and Hide in screenshots / Hide in recent apps
+* Back up and restore settings and account details (never passwords) to a file
+* App lock with its own PIN and fingerprint, Hide in screenshots and Hide in recent apps
+* English and Dutch, following your phone's language
 
-Permissions: internet (your mail servers), network state, notifications (new mail), run at startup and keep awake (background mail checks), ignore battery optimisations (only asked when you tap the Battery row) and biometrics (only for fingerprint unlock). No contacts, location, camera, microphone, storage or phone permission. Needs a mail account with IMAP and SMTP access, and Android 15 or newer on a 64-bit ARM phone.
+Permissions: internet (your mail servers), network state, notifications (new mail), run at startup and keep awake (background mail checks), a foreground service (the open connection, if you turn it on), ignore battery optimisations (only asked when you tap the Battery row), biometrics (only for fingerprint unlock) and hiding other apps' floating windows over the PIN screen. No contacts, location, camera, microphone, storage or phone permission. Needs a mail account with IMAP and SMTP access, and Android 15 or newer on a 64-bit ARM phone.
 
 Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google (apart from Gmail's own mail servers, if you add a Gmail account). It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 
-Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind. MailCtrl only connects to your own mail servers (IMAP and SMTP), and to your own ntfy address when you send a test wake-up. There's no MailCtrl server and no online look-up of server settings.
+Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind. MailCtrl only connects to your own mail servers (IMAP and SMTP), to your own ntfy address when you send a test wake-up, and to a contact's mail domain when you tap Look up for a missing OpenPGP key. There's no MailCtrl server and no online look-up of server settings.
 
 Open source and built in the open: MailCtrl is a one-person project by VoidedKN0X, much of it written with the help of AI (Claude). Every release is built from the public code by GitHub Actions and signed with the same key.

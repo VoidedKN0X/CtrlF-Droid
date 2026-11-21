@@ -1,0 +1,29 @@
+Une application pour Crafty Controller 4, le panneau auto-hébergé pour serveurs Minecraft. Démarrez, arrêtez et surveillez vos serveurs, utilisez la console et gérez les sauvegardes sans ouvrir de navigateur.
+
+* Liste des serveurs avec état, CPU, mémoire, joueurs et durée de fonctionnement envoyés en direct par Crafty, et un message diffusé à tous les serveurs en marche
+* Démarrer, redémarrer, arrêter et forcer l'arrêt, avec une vérification par empreinte ou verrouillage d'écran avant, et un compte à rebours facultatif en jeu
+* Console en direct avec recherche, filtres, commandes rapides et complétion des noms de joueurs
+* Journaux, et graphiques d'historique du CPU, de la mémoire et des joueurs
+* Réglages du serveur : chaque option de server.properties, liste blanche, opérateurs et bannissements
+* Joueurs : message, expulsion, bannissement, statut d'opérateur, mode de jeu ou vidage de l'inventaire
+* Plugins et mods : activer ou désactiver, ajouter ou supprimer des jars
+* Explorateur de fichiers avec éditeur de texte, envoi, décompression et téléchargement sur le téléphone
+* Sauvegardes et tâches planifiées : lancer, modifier, restaurer, planifier et télécharger
+* Notifications de progression pendant le démarrage ou l'arrêt d'un serveur ou une sauvegarde
+* Création, clonage, mise à jour et suppression de serveurs Java et Bedrock
+* Utilisateurs, rôles et journal d'audit du panneau
+* Plusieurs panneaux, à changer depuis la page Vous
+* Alertes quand un serveur s'arrête ou plante, même application fermée, et alertes d'arrivée et de départ de joueurs
+* Push de Crafty via ntfy (UnifiedPush), configuré en un appui
+* HTTPS par défaut ; HTTP simple uniquement pour votre propre panneau après un avertissement
+* Sauvegarde et restauration des réglages de l'application dans un fichier (jamais d'identifiant, d'adresse ni de code PIN)
+* Verrouillage avec son propre code PIN et empreinte digitale, identifiant chiffré tant que l'application est verrouillée, Masquer dans les captures d'écran et Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+CraftyCtrl ne communique qu'avec votre panneau Crafty, plus Mojang pour rechercher un nom de joueur pour la liste blanche, les opérateurs ou un bannissement, et le catalogue de téléchargement de Crafty sur l'écran Créer un serveur. Nécessite Crafty Controller 4.x (4.4 ou plus récent pour le push), et Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte.
+
+Open source et développé en public : CraftyCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

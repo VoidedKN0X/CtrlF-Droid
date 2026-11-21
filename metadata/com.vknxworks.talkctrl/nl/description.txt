@@ -1,16 +1,26 @@
-Bedient Cardo-motorintercoms (Packtalk, Freecom, Spirit) via Bluetooth, zonder Cardo-account.
+Bedient Cardo Packtalk-, Freecom X- en Spirit-motorintercoms via Bluetooth, als privévervanger voor de Cardo Connect-app. Geen Cardo-account, en er wordt niets over jou verstuurd.
 
-* Batterij, firmwareversie, hernoemen
-* Volumes, automatisch volume, EQ, muziek delen, gesproken meldingen en microfooninstellingen
-* FM-radio: afstemmen, zoeken, scannen, voorkeurzenders
-* Intercom koppelen, conferentie, snelkiezen en mesh-groepen
-* Profielen voor alleen, met z'n tweeën en in groep rijden
-* Firmware-updates via Bluetooth (GAIA); de intercom controleert de handtekening van Cardo
+* Verbinden via Bluetooth LE, met klassieke Bluetooth als reserve; TalkCtrl onthoudt je toestel en maakt opnieuw verbinding
+* Toestelinfo: batterij en opladen, firmwareversie, naam (hernoemen) en serienummer (alleen op de telefoon getoond)
+* Optionele waarschuwing bij lage batterij terwijl je verbonden bent
+* Volumes voor luidspreker, intercom, muziek, telefoon en FM, en geluidsinstellingen: automatisch volume, audioprofielen, muziek delen
+* Spraakmeldingen en hun taal, spraakopdrachten, en VOX-gevoeligheid en noise gate van de microfoon
+* FM-radio: afstemmen, zoeken, scannen, automatisch afstemmen, zes voorkeurzenders met je eigen zendernamen, regio en RDS
+* Intercom: mesh-groepen, Bluetooth-intercomkanalen A/B/C, en snelkeuze
+* Rijmodus met grote knoppen die je met handschoenen aan kunt raken, en het scherm blijft aan
+* Profielen (Solo, Duo, Groep) om met één tik te wisselen, te exporteren en te importeren
+* Instellingenbestand en diagnose-export (zonder de naam, het serienummer of het adres van je toestel)
+* Fabrieksinstellingen terugzetten, met een bevestiging
+* Firmware-update van de updateserver van Cardo of uit een bestand dat je laadt, met voortgang, Afbreken en hervatten; alleen nieuwere firmware, met minstens 50 % batterij
+* App-vergrendeling met eigen pincode en vingerafdruk, en Verbergen in screenshots / Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Rechten: Bluetooth zoeken (niet gebruikt voor locatie) en verbinden, internet (alleen om firmware te controleren en te downloaden van de updateserver van Cardo, waarbij alleen het model wordt verstuurd), een voorgronddienst en meldingen (tijdens een update), biometrie (app-vergrendeling). Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+Nog niet getest op een echt Cardo-toestel, en vooral het overzetten van firmware is niet getest. Instellingen die niet bevestigd konden worden, staan grijs als Moet nog bevestigd worden op je toestel. Laat weten wat werkt op het jouwe.
+
+Toestemmingen: toestellen in de buurt (Bluetooth zoeken, gemarkeerd als nooit voor locatie, en verbinden), internet (alleen de firmwarecontrole en -download, als je erop tikt), een voorgronddienst en meldingen (firmware-updates en de batterijwaarschuwing), biometrie (alleen voor ontgrendelen met vingerafdruk) en zwevende vensters van andere apps verbergen boven het pincodescherm. Vereist een Cardo-toestel met het nieuwere protocol, en Android 15 of nieuwer op een 64-bit ARM-telefoon met Bluetooth LE. Onofficiële app, niet gemaakt door Cardo.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 
-Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. TalkCtrl gaat alleen online als je op Controleren op update of Downloaden tikt, en dan alleen naar de openbare updateserver van Cardo, met alleen de modelnaam.
 
 Open source en openlijk gebouwd: TalkCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.
