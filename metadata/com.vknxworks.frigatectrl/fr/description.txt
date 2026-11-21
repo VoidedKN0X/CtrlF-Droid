@@ -1,0 +1,26 @@
+Une application pour Frigate NVR : regardez vos caméras en direct, parcourez les enregistrements sur une frise chronologique précise et pilotez les caméras PTZ.
+
+* Grille de caméras avec instantanés en direct, filtres par groupe de caméras et badge pour les nouvelles alertes
+* Vue en direct avec environ une seconde de décalage, avec son, zoom et image dans l'image, un mur de toutes les caméras, et Birdseye quand Frigate le rediffuse
+* Interphone bidirectionnel sur les caméras avec haut-parleur, et commandes PTZ avec joystick, zoom, mise au point et préréglages
+* Historique avec une frise précise que vous pouvez zoomer, montrant enregistrements, mouvements et alertes, avec des images d'aperçu qui suivent votre doigt
+* Explorer chaque objet suivi, filtré par caméra, objet et période, et recherché par description quand votre serveur a la recherche sémantique activée
+* Liste des événements : glisser pour marquer comme vu, tout marquer, filtrer par non vus ou alertes
+* Enregistrer ou partager des extraits de n'importe quel événement ou période, et exports sur le serveur (temps réel ou accéléré) avec leur progression, enregistrés dans votre galerie une fois prêts
+* Notifications d'alerte avec l'instantané, la caméra, les objets et l'heure, avec les boutons Marquer comme vu et Mettre la caméra en sourdine ; vérifications en arrière-plan et push instantané facultatif via votre propre serveur ntfy
+* Filtres de notification par caméra et par objet, heures calmes et notification de test
+* Interrupteurs par caméra : caméra activée/désactivée, détection, enregistrement, instantanés, détection audio et notifications
+* Frigate 0.18 : changer le profil du serveur et lancer une recherche de mouvement sur une partie de l'image d'une caméra
+* État du système : CPU, GPU, mémoire, vitesse du détecteur, i/s par caméra et occupation du disque
+* Sauvegarde et restauration des réglages dans un fichier (jamais l'adresse du serveur, un identifiant ni le code PIN)
+* Verrouillage avec son propre code PIN et empreinte digitale, identifiant chiffré tant que l'application est verrouillée, Masquer dans les captures d'écran et Masquer dans les applications récentes
+* Certificats auto-signés épinglés après une seule confirmation de leur empreinte
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+FrigateCtrl ne communique qu'avec votre propre serveur Frigate, et pour l'interphone uniquement avec les serveurs STUN/TURN de votre configuration go2rtc. Les rapports de plantage et de vue en direct restent sur votre téléphone. Nécessite Frigate 0.14 ou plus récent (go2rtc pour la vidéo en direct), et Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte.
+
+Open source et développé en public : FrigateCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

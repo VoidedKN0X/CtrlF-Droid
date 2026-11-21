@@ -1,18 +1,18 @@
-Een snelle app, gemaakt voor aanraking, voor je eigen AdGuard Home-server: zie wat er geblokkeerd wordt, deblokkeer een site die niet meer werkt, pauzeer de bescherming en houd de toestellen op je netwerk in het oog, vanuit de app, een snelle-instellingentegel, een widget op je startscherm of app-snelkoppelingen.
+Een snelle app, gemaakt voor aanraking, voor je eigen AdGuard Home-server: zie wat er geblokkeerd wordt, deblokkeer een site die niet meer werkt, pauzeer de bescherming en houd de toestellen op je netwerk in het oog, vanuit de app of met app-snelkoppelingen, met meldingen als de bescherming uit blijft of een server onbereikbaar is.
 
-* Overzicht met een beschermingsschakelaar, pauzeren met aftelling, statistieken, topdomeinen, clients en upstreams
-* Live querylog met zoeken en filters, en elk domein met één tik blokkeren of deblokkeren
-* Blokkeerlijsten, toelatingslijsten, eigen regels, geblokkeerde diensten, DNS-herschrijvingen, veilig browsen, ouderlijk toezicht en veilig zoeken
+* Overzicht met een beschermingsschakelaar, pauzeren met aftelling, pauzeren op een vast tijdstip (één keer of elke dag), statistieken, topdomeinen, clients en upstreams
+* Live querylog met zoeken en filters, de regel die bij elk antwoord paste, en elk domein blokkeren of toelaten (ook voor één client), met eerst de exacte regel en Ongedaan maken
+* Blokkeerlijsten en toelatingslijsten (met 45 bekende lijsten om uit te kiezen), een editor voor eigen regels, geblokkeerde diensten met een pauzeschema, DNS-herschrijvingen, veilig browsen, ouderlijk toezicht en veilig zoeken
 * Upstream-DNS-servers met Upstreams testen, en instellingen voor querylog en statistieken
-* Clients met hun eigen instellingen, en een toestel volledig blokkeren
-* Snelle-instellingentegel om de bescherming te pauzeren of weer aan te zetten
-* Startschermwidget met bescherming aan, gepauzeerd (met aftelling) of uit, en de queries en het geblokkeerde aandeel van de laatste 24 uur
+* DHCP (als de eigen DHCP-server van AdGuard Home aanstaat) met leases en vaste leases, en de status van de versleuteling met het aantal dagen dat het certificaat nog geldig is
+* Clients met hun eigen instellingen, een toestel volledig blokkeren, en een tijdelijke pauze voor één toestel
 * App-snelkoppelingen: Bescherming pauzeren, Querylog, Querylog doorzoeken, Geblokkeerde queries
 * Meldingen van controles op de achtergrond: bescherming te lang uit of gepauzeerd, onbereikbare servers, filterlijsten die niet meer bijwerken, updates van AdGuard Home, met optionele push via ntfy
-* Meerdere servers, met "op alle servers toepassen"
-* App-vergrendeling met eigen pincode en vingerafdruk, alleen-lezenmodus, bevestiging vóór wijzigingen, certificaat-pinning en bescherming tegen screenshots
+* Meerdere servers, met "op alle servers toepassen" en Instellingen kopiëren naar een andere server
+* Exporteren en importeren van de instellingen van de app en je serverlijst (nooit wachtwoorden)
+* App-vergrendeling met eigen pincode en vingerafdruk, alleen-lezenmodus, bevestiging vóór wijzigingen, certificaat-pinning, Verbergen in screenshots en Verbergen in recente apps
 
-Vereist AdGuard Home v0.107.37 of nieuwer, en Android 15 of nieuwer op een 64-bit ARM-telefoon.
+AdCtrl maakt alleen verbinding met je eigen AdGuard Home-servers. Vereist AdGuard Home v0.107.37 of nieuwer, en Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 

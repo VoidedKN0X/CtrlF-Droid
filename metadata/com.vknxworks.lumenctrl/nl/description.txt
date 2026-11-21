@@ -1,21 +1,27 @@
-Een foto- en video-editor die werkt zoals raw-editors op de computer: elke wijziging is niet-destructief, het origineel wordt nooit aangeraakt, en de hele look wordt live op de GPU van de telefoon gerenderd. AI-maskers, AI Denoise en HDR draaien allemaal op de telefoon zelf.
+Een foto- en video-editor die werkt zoals raw-editors op de computer: elke wijziging is niet-destructief, het origineel wordt nooit aangeraakt, en de hele look wordt live op de GPU van de telefoon gerenderd. AI-maskers, AI Denoise en HDR draaien allemaal op de telefoon zelf. Geen account en geen cloud. Werkt volledig offline.
 
-* Bewerkingstools: licht, curven, kleur met een pipet voor de witbalans, een kleurenmixer, kleurgradering, effecten (textuur, helderheid, ontnevelen, vignet, korrel, gloed), detail, lenscorrecties en lensvervaging, met een live histogram
-* Maskers: lineair, radiaal, luminantie- en kleurbereik, elk met eigen lokale schuifregelaars
-* Offline AI-maskers: selecteer met één tik het onderwerp, de achtergrond, personen, de huid van gezicht of lichaam, haar, kleren of de lucht
+* Niet-destructief bewerken met ongedaan maken en opnieuw, een geschiedenis met namen, bewaarde versies en ingedrukt houden om te vergelijken
+* Licht, curves, kleur, een mixer met 8 kleurbanden, color grading, effecten, detail, optiek en lensonscherpte
+* Maskers: lineair, radiaal, luminantiebereik en kleurbereik, elk met 10 lokale schuifregelaars
+* Offline AI-maskers: Onderwerp, Achtergrond, Personen, Gezichtshuid, Lichaamshuid, Haar, Kleding of Lucht met één tik
 * Offline AI Denoise (Kwaliteit of Snel), live ingemengd met een schuifregelaar Hoeveelheid
-* Herstellen en klonen, bijsnijden met vaste verhoudingen, draaien, spiegelen, automatisch rechtzetten en perspectief
-* Voorinstellingen, een bewerking kopiëren en plakken op andere foto's, ongedaan maken en opnieuw, een geschiedenis met namen en bewaarde versies
-* HDR: bewerken en bekijken in HDR, Ultra HDR-JPEG's exporteren die er ook op SDR-schermen goed uitzien, en 2 tot 7 bracketingopnames samenvoegen tot één HDR-foto
-* Video: dezelfde looks op video's, plus inkorten, dempen, snelheid en reels uit meerdere clips
-* Bibliotheek met zoeken, beoordelingen, vlaggen, albums, diavoorstelling en collage; importeren via de fotokiezer, de camera, elke app, of rechtstreeks van een camera via USB
-* Exporteren naar JPEG, PNG of WebP, met je locatie standaard uit de metadata verwijderd, een optioneel watermerk, en exporteren in bulk
-* App-vergrendeling met vingerafdruk, gezicht of je schermvergrendeling, en Verbergen in screenshots / Verbergen in recente apps
+* Herstellen en klonen, en objecten verwijderen die je overschildert, op de telefoon zonder AI-model of download
+* Tekstlagen en vrij tekenen, deel van de bewerking zodat je ze kunt verplaatsen, wijzigen of ongedaan maken
+* Bijsnijden met vaste verhoudingen, draaien, spiegelen, automatisch rechtzetten en perspectief
+* 12 presets, je eigen bewaarde presets, een bewerking kopiëren en plakken, en geïmporteerde 3D-LUT's (.cube)
+* HDR: bewerken in HDR, bekijken op HDR-schermen, Ultra HDR-JPEG's exporteren, en 2 tot 7 bracketingopnames samenvoegen
+* Video: dezelfde looks plus inkorten, dempen, snelheid, bijsnijden, draaien, muziek van je telefoon, en reels van meerdere clips
+* Bibliotheek met zoeken, filters, sterren, vlaggen, albums, diavoorstelling en collage
+* Importeren via de Photo Picker, de camera, delen en "Openen met", of rechtstreeks van een camera via USB (PTP/MTP), en "Bewerken" in elke galerij-app opent LumenCtrl
+* Exporteren naar JPEG, PNG, WebP, HEIC of AVIF, standaard zonder locatie, met een optioneel watermerk, één foto of een reeks
+* Bibliotheek exporteren en importeren in één ZIP-bestand, en instellingen exporteren en importeren
+* App-vergrendeling met pincode en vingerafdruk, en Verbergen in screenshots / Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Rechten: biometrie (alleen voor de app-vergrendeling). Geen toestemming voor internet, opslag, camera, locatie of fotobibliotheek: importeren gaat via de fotokiezer van Android of de app waaruit je deelt, en exports worden opgeslagen via de mediaopslag van Android. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon met OpenGL ES 3.0.
+Toestemmingen: biometrie (alleen voor de app-vergrendeling) en zwevende vensters van andere apps verbergen boven het pincodescherm. Geen toestemming voor internet, opslag, camera, locatie of fotobibliotheek: importeren gaat via de Photo Picker van Android of de app waaruit je deelt, en exports worden bewaard via de mediaopslag van Android. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon met OpenGL ES 3.0.
 
-Google-vrij en de-Googled: geen Google Play-services, Firebase of Google-SDK's, en de app neemt nooit contact op met Google. De AI-modellen draaien op LiteRT, de opensource-engine (Apache 2.0) voor op het toestel, die geen Google-software op de telefoon nodig heeft. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+Google-vrij en de-Googled: geen Google Play-services, Firebase of Google-SDK's, en de app neemt nooit contact op met Google. De AI-modellen draaien op LiteRT, de open-source (Apache 2.0) engine op het toestel, die geen Google-software op de telefoon nodig heeft. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 
-Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. LumenCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met iets. De AI-modellen zitten in de app, en geen enkele foto verlaat ooit de telefoon.
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. LumenCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met iets. De AI-modellen zitten in de app, en geen enkele foto verlaat de telefoon.
 
 Open source en openlijk gebouwd: LumenCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

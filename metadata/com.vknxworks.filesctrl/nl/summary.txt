@@ -1,1 +1,1 @@
-Bestandsbeheer met NFS, SMB, SFTP, FTP en WebDAV ingebouwd
+Bestandsbeheer met ingebouwde NFS, SMB, SFTP, FTP en WebDAV

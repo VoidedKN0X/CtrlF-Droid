@@ -1,0 +1,29 @@
+Empêche votre écran de s'éteindre pendant que vous lisez, cuisinez, suivez une carte ou présentez. Activez-le vous-même, avec une minuterie facultative, ou laissez-le s'activer tout seul dans les situations que vous choisissez. Pas de publicité, pas de compte et pas d'achats intégrés. Fonctionne entièrement hors ligne.
+
+* Gardez l'écran allumé en un appui, jusqu'à ce que vous l'arrêtiez ou pour une durée fixe (5 minutes à 2 heures, ou une durée que vous saisissez, jusqu'à 24 heures), avec un compte à rebours en direct
+* AppWake : tant que les applications choisies sont à l'écran, chacune en option seulement en charge et avec sa propre limite de temps
+* ChargeWake : pendant la charge du téléphone
+* BTWake : tant qu'un appareil Bluetooth associé que vous choisissez est connecté (votre voiture, une enceinte)
+* ScheduleWake : pendant des heures fixes, y compris au-delà de minuit
+* DevWake : tant qu'une version de débogage d'une application est à l'écran
+* MediaWake : pendant la lecture de musique, d'un podcast ou d'une vidéo
+* DockWake : tant que le téléphone est sur une station d'accueil
+* HeadsetWake : tant qu'un casque ou des écouteurs sont connectés
+* Luminosité de l'écran pendant qu'il reste allumé (rétablie ensuite), ou atténuation en cas d'inactivité
+* Protection poche : laisse l'écran se mettre en veille quand le capteur de proximité est couvert
+* Soin de la batterie : arrêt à un niveau de batterie faible ou quand la batterie chauffe, et un rappel après 3 heures sur batterie
+* Reprend après un redémarrage s'il était actif
+* Une vignette de réglages rapides (avec Faire défiler les minuteries), un raccourci et un bouton marche/arrêt dans la notification
+* Fonctionne avec Tasker, Home Assistant, MacroDroid et d'autres, seulement si vous l'autorisez
+* Export et import de vos réglages et automatisations, et un journal d'activité gardé chiffré sur le téléphone
+* Fonctionne sur les téléphones stricts comme ColorOS, sans superposition et sans l'autorisation « Afficher par-dessus les autres applications »
+* Verrouillage avec son propre code PIN et empreinte digitale, et Masquer dans les captures d'écran / Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+Autorisations : maintien éveillé et service de premier plan (pour garder l'écran allumé), notifications, modification des paramètres système (facultatif, pour la luminosité), accès aux données d'utilisation (facultatif, pour AppWake et DevWake : seulement l'application au premier plan), Bluetooth (facultatif, pour BTWake), lancement au démarrage, alarmes et rappels (facultatif), exemption d'optimisation de la batterie (facultatif), biométrie (uniquement pour l'empreinte) et masquage des fenêtres flottantes sur l'écran du code PIN. Pas d'Internet ni d'« Afficher par-dessus les autres applications ». Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte. WakeCtrl n'a aucune autorisation d'accès à Internet et ne se connecte donc jamais à rien.
+
+Open source et développé en public : WakeCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

@@ -1,18 +1,30 @@
-A gallery for the photos and videos on your phone, where they already are. No cloud, no account and no AI service; private photos go in an encrypted vault, and what you delete is gone for good.
+A private, offline gallery that replaces your phone maker's gallery app. It shows the photos and videos on your phone where they already are. No cloud, no account and no AI service, and nothing is uploaded or scanned elsewhere. Private photos go in an encrypted vault, and what you delete is gone for good. Works fully offline.
 
-* Photos grouped by day, On this day, albums for every folder, Favourites and Videos
-* Viewer with zoom (sharper as you zoom on large photos), Ultra HDR, video playback and slideshows
-* Info with camera, lens, exposure and location; search by name, folder or date
-* Share without your location (on by default)
-* Duplicate finder that keeps the best photo
-* Encrypted vault (AES-256-GCM, key in the phone's secure hardware), optionally behind your PIN
-* Delete means deleted: no trash bin
-* Edit in LumenCtrl or any editor
+* Photos tab, newest first and grouped by day, with 2 to 6 columns and fast scroll through the years
+* On this day: photos and videos from this date in earlier years
+* Albums tab with every folder, plus Favourites, Videos, the Vault, Duplicates and Storage; pin folders to the top or hide them
+* Storage page: how much space photos, videos, the vault, each folder and each file type take, and the largest files
+* Viewer with zoom (photos up to 200 MP load sharper as you zoom) and Ultra HDR photos in HDR on HDR screens
+* Video playback with playback speed and one-frame steps, and animated GIF, WebP, AVIF and HEIF
+* Move, copy and rename photos and videos through Android's own confirmation (no "all files" access)
+* Info with date, size, camera, lens, exposure and the photo's location (shown on the phone only)
+* Search by file name, folder or date ("june 2024")
+* Select several to share, favourite, delete or move to the vault
+* Opens photos and videos from other apps, and works as the photo picker when an app asks for photos
+* Edit in LumenCtrl if it's installed, otherwise in any editor you choose
+* Set as wallpaper or contact photo, and slideshows of any album
+* Duplicate finder for near-identical photos, worked out on the phone
+* Encrypted vault: photos and videos moved into GalleryCtrl's own storage, encrypted with AES-256-GCM
+* Delete means deleted: no trash bin, and Android asks you to confirm each delete
+* Limited access: allow only the photos you pick
+* Back up and restore settings to a file (no PIN, keys, vault or photos in it)
+* App lock with its own PIN and fingerprint, and Hide in screenshots / Hide in recent apps
+* English and Dutch, following your phone's language
 
-Permissions: photos and videos (all, or only the ones you pick), media location (shown on the phone only, and removed from shared copies), biometrics (app lock). No internet and no "all files" access. Needs Android 15 or newer on a 64-bit ARM phone.
+Permissions: photos and videos (all, or only the ones you pick), photo locations (only shown in Info), biometrics (only for fingerprint unlock) and hiding other apps' floating windows over the PIN screen. No internet permission. Needs Android 15 or newer on a 64-bit ARM phone.
 
 Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 
-Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind. GalleryCtrl has no internet permission at all.
+Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind. GalleryCtrl has no internet permission at all, so it never connects to anything.
 
 Open source and built in the open: GalleryCtrl is a one-person project by VoidedKN0X, much of it written with the help of AI (Claude). Every release is built from the public code by GitHub Actions and signed with the same key.

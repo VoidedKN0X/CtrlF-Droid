@@ -1,18 +1,24 @@
-Capture thoughts, links and to-dos on your self-hosted Memos server, like tweeting to yourself.
+An app for self-hosted Memos servers: capture thoughts, links and to-dos like tweeting to yourself.
 
-* Timeline with pinned memos first, and pull to sync
-* Works offline: changes sync when your server can be reached, without losing anything
-* Background sync on a schedule, optionally only on Wi-Fi or while charging
-* Use without a server: a local-only mode you can move to a server account later
-* Editor with formatting, tasks, tags, pictures, the camera, attachments and location
-* Markdown the way Memos shows it, with tappable tasks and #tags
-* Drafts or autosave, pin, share, archive and delete
-* Tags with a heatmap, rename or delete a tag everywhere, offline search, Explore, archive and attachments
-* Share to MemoCtrl, a New memo shortcut, and Memos and Memory widgets
-* App lock with its own PIN and optional fingerprint unlock
-* Client certificates (mutual TLS), several servers and accounts
+* Timeline of your memos, pinned ones first, with pull to sync
+* Works offline: memos are kept on the phone and changes sync when your server can be reached, without losing anything when both sides changed
+* Background sync on a schedule you pick (or off), optionally only on Wi-Fi or while charging
+* Use without a server: a local-only mode, and move your memos to a server account whenever you add one
+* Editor with formatting, tasks, tags, pictures, the camera, file attachments, a location, voice memos and who can see the memo
+* Markdown the way Memos shows it, with tappable tasks and #tags, and drafts or autosave
+* Pin, edit, share, copy, archive and delete memos
+* Tags with a heatmap and stats; rename or delete a tag in every memo
+* Explore what others shared on your server, with comments and reactions, linked memos and live updates (Memos 0.27 or newer)
+* Link previews looked up by your server, so your phone never contacts those websites (Memos 0.29 or newer)
+* Search that works offline, a calendar with memos per day, and Places with memos on a map (map pictures only after you turn them on)
+* Saved views: your Memos shortcuts (Memos 0.27 or newer)
+* Export and import memos as a ZIP file in Memos' own format, and the app's settings to a file (never a login, token or PIN)
+* Archive and attachments pages, Share to MemoCtrl from any app and a New memo app shortcut
+* Sign in with your password (never kept) or an access token, client certificates, and several servers and accounts
+* App lock with its own PIN and fingerprint, Hide in screenshots and Hide in recent apps
+* English and Dutch, following your phone's language
 
-Works with Memos 0.21 or 0.27 to 0.31, or without a server. Needs Android 15 or newer on a 64-bit ARM phone.
+MemoCtrl only talks to your own Memos server, plus openstreetmap.org for the Places map if you turn that on. Your location is only read when you tap Use current location on a memo. Needs Memos 0.21 or 0.27 to 0.31 (or no server), and Android 15 or newer on a 64-bit ARM phone.
 
 Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 

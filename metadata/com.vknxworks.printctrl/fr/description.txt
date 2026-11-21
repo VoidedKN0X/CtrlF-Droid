@@ -1,0 +1,28 @@
+Une application compagnon pour les serveurs auto-hébergés Bambuddy (gestion d'impression Bambu Lab) et Spoolman (inventaire de filament). Elle ne communique qu'avec vos serveurs, jamais directement avec les imprimantes. Bambuddy et Spoolman sont chacun facultatifs.
+
+* Imprimantes : état, progression, couches, temps restant et heure de fin, en direct, avec graphiques de température de la buse et du plateau
+* Caméra en direct via le flux partagé de Bambuddy, en plein écran, avec zoom et enregistrement d'une image
+* Commandes : pause, reprise, arrêt, vitesse, lumière, ventilateurs, chauffe, origine et déplacement, chargement et déchargement du filament, saut de pièces et « plateau dégagé », avec confirmation pour les actions sensibles
+* Emplacements AMS et AMS lite avec couleur, matériau, quantité restante et bobine liée
+* Séchage AMS pour un AMS 2 Pro ou AMS HT, immédiat ou programmé, avec notification à la fin
+* Messages de l'imprimante (HMS) avec l'explication de Bambu, détection d'échec par IA Obico, maintenance, prise connectée et fichiers de la carte SD
+* Historique de l'imprimante : graphiques de température jusqu'à une semaine, humidité de l'AMS, profils de pressure advance et mises à jour du firmware
+* File d'attente : réordonner, programmer, lancer et retirer des tâches, imprimer des fichiers de la bibliothèque avec attribution du plateau et des emplacements AMS, plusieurs copies à la fois, découpage sur le serveur, et grand aperçu du plateau
+* Bibliothèque, projets, et file de validation pour approuver ou rejeter les fichiers en attente
+* Archives : historique d'impression consultable avec timelapses, réimpression, notes, étiquettes, statistiques et coûts par mois ; marquez une impression réussie ou ratée avec des photos du résultat
+* Liens vers la source du modèle (MakerWorld, Printables et autres) sur les impressions et les fichiers
+* Bobines de Spoolman ou de l'inventaire de Bambuddy, avec recherche, poids en direct, alertes de stock bas, pesée, historique d'utilisation, recherche SpoolmanDB, lecture d'étiquettes QR et de tags NFC
+* Notifications : progression pendant l'impression (une Live Update sous Android 16), une image après la première couche, et alertes par vérifications en arrière-plan ou instantanées via ntfy
+* Deux adresses par serveur, que vous changez vous-même, et certificats auto-signés approuvés par serveur et par empreinte
+* Sauvegarde et restauration des réglages et serveurs dans un fichier (jamais les clés API ni les mots de passe)
+* Discret sur l'écran de verrouillage, verrouillage avec son propre code PIN et empreinte digitale, Masquer dans les captures d'écran et Masquer dans les applications récentes
+* Affichage adapté aux téléphones, tablettes et appareils pliables
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+PrintCtrl ne communique qu'avec vos serveurs Bambuddy et Spoolman. Nécessite un serveur Bambuddy, un serveur Spoolman ou les deux, et Android 15 ou plus récent sur un téléphone ARM 64 bits. Application non officielle, sans lien avec Bambu Lab.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google). Pas de ML Kit : les codes QR et étiquettes sont lus sur le téléphone avec du code open source.
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte.
+
+Open source et développé en public : PrintCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

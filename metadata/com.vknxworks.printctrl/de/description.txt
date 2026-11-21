@@ -1,0 +1,28 @@
+Eine Begleit-App für selbst gehostete Bambuddy-Server (Druckverwaltung für Bambu Lab) und Spoolman-Server (Filamentbestand). Sie spricht nur mit deinen Servern, nie direkt mit den Druckern. Bambuddy und Spoolman sind jeweils optional.
+
+* Drucker: Status, Fortschritt, Schichten, Restzeit und Fertigstellungszeit, live, mit Temperaturgraphen für Düse und Bett
+* Live-Kamera über den geteilten Stream von Bambuddy, mit Vollbild, Zoom und Bild speichern
+* Steuerung: Pause, Fortsetzen, Stopp, Geschwindigkeit, Licht, Lüfter, Heizungen, Home und Jog, Filament laden und entladen, Teile überspringen und „Platte geräumt“, mit Bestätigung für die heiklen Aktionen
+* AMS- und AMS lite-Slots mit Farbe, Material, Restmenge und der verknüpften Spule
+* AMS-Trocknung für ein AMS 2 Pro oder AMS HT, sofort oder geplant, mit einer Benachrichtigung, wenn sie fertig ist
+* Druckermeldungen (HMS) mit der Erklärung von Bambu, Obico-KI-Fehlererkennung, Wartung, smarter Steckdose und Dateien auf der SD-Karte
+* Druckerverlauf: Temperaturdiagramme bis zu einer Woche, AMS-Luftfeuchtigkeit, Pressure-Advance-Profile und Firmware-Updates
+* Warteschlange: Aufträge umsortieren, planen, starten und entfernen, Mediathekdateien mit Platten- und AMS-Slot-Zuordnung drucken, mehrere Kopien auf einmal, auf dem Server slicen und eine große Plattenvorschau
+* Bibliothek, Projekte und eine Prüfwarteschlange zum Freigeben oder Verwerfen wartender Dateien
+* Archiv: durchsuchbarer Druckverlauf mit Zeitraffern, Erneut drucken, Notizen, Tags, Statistiken und Kosten pro Monat; einen Druck als gelungen oder fehlgeschlagen markieren, mit Fotos vom Ergebnis
+* Links zur Modellquelle (MakerWorld, Printables und andere) bei Drucken und Bibliotheksdateien
+* Spulen aus Spoolman oder dem eigenen Bestand von Bambuddy, mit Suche, Live-Gewichten, Warnungen bei niedrigem Bestand, Wiegen, Verbrauchsverlauf, SpoolmanDB-Suche, QR-Etiketten und NFC-Tags scannen
+* Benachrichtigungen: Fortschritt während des Drucks (ein Live Update unter Android 16), ein Bild nach der ersten Schicht, und Hinweise über Hintergrundprüfungen oder sofort über ntfy
+* Zwei Adressen pro Server, zwischen denen du selbst wechselst, und selbst signierte Zertifikate pro Server per Fingerabdruck vertraut
+* Backup und Wiederherstellung von Einstellungen und Servern in einer Datei (nie API-Schlüssel oder Passwörter)
+* Diskret auf dem Sperrbildschirm, App-Sperre mit eigener PIN und Fingerabdruck, In Screenshots ausblenden und In letzten Apps ausblenden
+* Layouts für Handys, Tablets und Faltbare
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+PrintCtrl spricht nur mit deinen Bambuddy- und Spoolman-Servern. Benötigt einen Bambuddy-Server, einen Spoolman-Server oder beide und Android 15 oder neuer auf einem 64-Bit-ARM-Handy. Inoffizielle App, nicht mit Bambu Lab verbunden.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps). Kein ML Kit: QR-Codes und Etiketten werden auf dem Handy mit Open-Source-Code gelesen.
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art.
+
+Open Source und öffentlich gebaut: PrintCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

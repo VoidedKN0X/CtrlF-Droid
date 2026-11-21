@@ -1,0 +1,29 @@
+Garde la trace de tout ce qui concerne vos véhicules : carburant et consommation, mélange deux-temps, entretiens et échéance du prochain, pièces, modifications, relevés de température et documents. Conçu d'abord pour les scooters deux-temps, mais fonctionne pour tout véhicule. Fonctionne entièrement hors ligne.
+
+* Garage avec chaque véhicule, chacun avec son tableau de bord : kilométrage, prochain entretien, consommation, coût au km, dernière température et boutons d'ajout rapide
+* Carnet de carburant avec consommation mesurée uniquement entre pleins, coût au km, dépenses mensuelles et annuelles, et graphiques de consommation par véhicule et côte à côte
+* Calculateur de mélange conçu pour la pompe, qui retient le ratio et l'huile de chaque véhicule
+* Entretien avec vos propres intervalles en km et/ou en temps, fiches d'entretien avec pièces, coûts et photos, et une liste OK / bientôt / en retard
+* Rappels sous forme de notifications locales pour l'entretien (par date et par km) et l'expiration des documents
+* Inventaire des pièces avec un stock qui suit les pièces utilisées et une alerte de stock bas
+* Carnet des modifications avec photos avant et après, et une fiche technique par véhicule où chaque valeur est la vôtre, avec sa source
+* Carnet de température avec conditions et configuration, un graphique, et min/moy/max par configuration
+* Carnet de gicleurs pour les moteurs à carburateur, avec météo et couleur de bougie par réglage
+* Carnet des pneus avec contrôles de pression et d'usure, et kilométrage et âge des pneus montés
+* Listes de contrôle avant de rouler, par véhicule, enregistrées avec la date
+* Historique du kilométrage et trajets (sans GPS), documents avec date d'expiration et photos, et coûts par véhicule, catégorie et année
+* Rapport annuel en PDF, créé sur votre téléphone
+* Sauvegarde dans un seul fichier avec toutes les photos, chiffrée par mot de passe en option, sauvegardes locales programmées, et export CSV
+* Vos carnets et photos stockés chiffrés sur le téléphone
+* Raccourcis : Ajouter un plein, Calculateur de mélange, Ajouter un relevé de température
+* Unités à votre goût : km ou miles, litres ou gallons, °C ou °F, et votre devise
+* Verrouillage avec son propre code PIN et empreinte digitale, et Masquer dans les captures d'écran / Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+Autorisations : notifications (rappels), lancement au démarrage (reprogrammer la vérification des rappels après un redémarrage), biométrie (uniquement pour le déverrouillage par empreinte) et masquage des fenêtres flottantes d'autres applications sur l'écran du code PIN. Aucune autorisation Internet, appareil photo ou stockage : les photos passent par le sélecteur de photos d'Android et votre application d'appareil photo. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte. RideCtrl n'a aucune autorisation d'accès à Internet et ne se connecte donc jamais à rien.
+
+Open source et développé en public : RideCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

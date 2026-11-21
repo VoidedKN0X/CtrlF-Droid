@@ -1,19 +1,25 @@
-A full music player for self-hosted Navidrome servers.
+A full music player for self-hosted Navidrome servers, or for music stored on the phone.
 
-* Songs tab with your whole library, A to Z or by date added
-* Shuffle all (an endless random queue) and a Favourites tab for songs, albums and artists
-* Playlists tab: play, shuffle, download, create, rename, delete and edit your Navidrome playlists
+* Songs tab with your whole library, A to Z or by date added, that opens instantly, and Shuffle all for an endless random queue
+* Favourites tab for songs, albums and artists
+* Playlists tab with your playlists and shared ones: play, shuffle, download, create, rename, delete and remove songs
 * Background playback with lock screen and Bluetooth controls
-* Gapless playback, crossfade, ReplayGain and an equalizer
-* Synced lyrics, sleep timer and mixes of similar songs
-* Reorderable up-next queue that survives a restart, and continue a queue from another device
-* Downloads for offline listening and a cache of played songs
+* Synced lyrics that follow the song, from your server or, when it has none, from LRCLIB
+* Sleep timer, and a mix of similar songs started from any song
+* Up next queue you can reorder, and play queue sync between devices through your server
+* Gapless playback, crossfade and ReplayGain
+* Equalizer with your phone's presets or your own levels, bass boost, and a parametric equalizer with up to 10 bands
+* Downloads of songs, albums and playlists for offline listening, original or converted, with Wi-Fi only and a space limit
 * Scrobbling to Last.fm and ListenBrainz through Navidrome
-* Album and artist pages, search and Add to playlist
-* Several servers and accounts; separate Wi-Fi and mobile data quality
-* App lock with its own PIN and optional fingerprint unlock
+* Album and artist pages, search, and Add to playlist
+* Share links to a song, album or playlist (needs EnableSharing on your server)
+* Scan for new music on your server (admin accounts)
+* Several servers and accounts, streaming quality for Wi-Fi and mobile data, and optionally loading the next song ahead on mobile data
+* Export and import of settings as a file (no accounts or passwords)
+* App lock with its own PIN and fingerprint (music keeps playing), Hide in screenshots and Hide in recent apps
+* English and Dutch, following your phone's language
 
-Needs a Navidrome server, and Android 15 or newer on a 64-bit ARM phone.
+NaviCtrl only talks to your own Navidrome server, and to LRCLIB for lyrics your server doesn't have (only the song's title, artist, album and length). Music on this phone never goes online. Needs Android 15 or newer on a 64-bit ARM phone.
 
 Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 

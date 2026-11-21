@@ -1,0 +1,29 @@
+Eine App für TrueNAS: eine schnelle, für Touch gemachte Alternative zur Weboberfläche, um den Zustand deines Speichers im Blick zu behalten, deine Daten zu schützen und die tägliche Verwaltung zu erledigen.
+
+* Übersicht mit einer Hinweisliste für Alarme, fehlerhafte oder volle Pools, ausfallende Datenträger, überfällige Scrubs, fehlgeschlagene oder veraltete Backups, gestoppte Dienste, abgestürzte Apps und ausstehende Updates, dazu Live-Graphen für CPU, Speicher und Netzwerk
+* Alarme, die live aktualisiert werden, mit Verwerfen und Wiederherstellen
+* Speicher: Pools mit Zustand, Platz und Aufbau, Scrubs mit Live-Fortschritt, einen Datenträger offline oder online nehmen, einen Datenträger ersetzen und einen Pool upgraden
+* Datasets als Baum: erstellen, Quotas bearbeiten, verschlüsselte Datasets sperren und entsperren, und mit Vorschau löschen
+* Datenträger mit Temperaturen, Graphen und SMART-Zustand
+* Schutz: Snapshot-, Replikations-, Cloud-Sync-, rsync- und Scrub-Aufgaben mit Zeitplan und dem Alter des letzten guten Backups; sofort ausführen
+* Snapshots: durchsuchen, erstellen, löschen, zurückrollen und klonen
+* Freigaben: SMB- und NFS-Freigaben erstellen, bearbeiten und löschen, sehen, wer verbunden ist, und die Dienste dahinter
+* Apps: starten, stoppen, neu ausrollen, upgraden, deinstallieren, Live-Logs, Alle Apps aktualisieren, und der App-Katalog mit Installationsformularen
+* Jobs, TrueNAS-Updates, Netzwerkschnittstellen, die Shell, Neustart und Herunterfahren
+* Virtuelle Maschinen und Container, Benutzer und Gruppen, USV-Status, iSCSI-Übersicht, Audit-Log, Boot-Umgebungen, Cronjobs und das Konfigurations-Backup
+* Benachrichtigungen aus Hintergrundprüfungen, und TrueNAS-Alarme innerhalb von Sekunden über ntfy gepusht
+* Optionale Warnungen zum Zustand der Datenträger aus einer separaten Hintergrundprüfung
+* ProxCtrl-Link: die TrueNAS-VM in ProxCtrl öffnen, wenn TrueNAS auf Proxmox läuft
+* Mehrere Server, angemeldet mit API-Schlüssel oder Passwort (Zwei-Faktor-Codes funktionieren), mit dem, was jede Anmeldung darf
+* Funktioniert offline: der letzte bekannte Stand bleibt auf dem Bildschirm, als veraltet markiert
+* Sicher gebaut: Nur-Lesen-Modus, Bestätigungen für alles Störende, Zertifikat-Pinning, App-Sperre mit eigener PIN und Fingerabdruck, In Screenshots ausblenden und In letzten Apps ausblenden
+* Einstellungsdatei (nie Schlüssel, Passwörter oder vertrauenswürdige Zertifikate)
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+TrueCtrl spricht nur mit deinen eigenen TrueNAS-Servern, deinem ntfy-Server, wenn du Datenträgerwarnungen dorthin senden lässt, und den Bildern einer Katalog-App, wenn du sie anforderst. Benötigt TrueNAS 25.04 oder neuer (Community Edition) und Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art.
+
+Open Source und öffentlich gebaut: TrueCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

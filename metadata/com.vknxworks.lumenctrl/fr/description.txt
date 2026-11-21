@@ -1,0 +1,27 @@
+Un éditeur de photos et de vidéos qui fonctionne comme les logiciels de développement RAW sur ordinateur : chaque modification est non destructive, l'original n'est jamais modifié, et le rendu complet est calculé en direct par le GPU du téléphone. Les masques IA, AI Denoise et le HDR tournent tous sur le téléphone. Pas de compte ni de cloud. Fonctionne entièrement hors ligne.
+
+* Retouche non destructive avec annuler et rétablir, un historique nommé, des versions enregistrées et un appui long pour comparer
+* Lumière, courbes, couleur, mélangeur à 8 bandes, étalonnage des couleurs, effets, détail, optique et flou d'objectif
+* Masques : linéaire, radial, plage de luminance et plage de couleur, chacun avec 10 curseurs locaux
+* Masques IA hors ligne : Sujet, Arrière-plan, Personnes, Peau du visage, Peau du corps, Cheveux, Vêtements ou Ciel en un appui
+* AI Denoise hors ligne (Qualité ou Rapide), dosé en direct avec un curseur Intensité
+* Correction et clonage, et suppression d'objets qui remplit ce que vous peignez, sur le téléphone sans modèle d'IA ni téléchargement
+* Calques de texte et dessin à main levée, intégrés à la retouche pour pouvoir les déplacer, modifier ou annuler
+* Recadrage avec proportions fixes, rotation, miroir, redressement automatique et perspective
+* 12 préréglages, vos propres préréglages, copier-coller d'une retouche, et LUT 3D importées (.cube)
+* HDR : retouche en HDR, affichage sur écrans HDR, export de JPEG Ultra HDR, et fusion de 2 à 7 prises en bracketing
+* Vidéo : les mêmes rendus plus découpe, coupure du son, vitesse, recadrage, rotation, musique de votre téléphone, et montages de plusieurs clips
+* Bibliothèque avec recherche, filtres, étoiles, marqueurs, albums, diaporama et collage
+* Import via le sélecteur de photos, l'appareil photo, le partage et « Ouvrir avec », ou directement depuis un appareil photo en USB (PTP/MTP), et « Modifier » dans n'importe quelle galerie ouvre LumenCtrl
+* Export en JPEG, PNG, WebP, HEIC ou AVIF, sans la position par défaut, avec filigrane facultatif, une photo ou un lot
+* Export et import de la bibliothèque dans un seul fichier ZIP, et export et import des réglages
+* Verrouillage avec code PIN et empreinte digitale, et Masquer dans les captures d'écran / Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+Autorisations : biométrie (uniquement pour le verrouillage) et masquage des fenêtres flottantes d'autres applications sur l'écran du code PIN. Aucune autorisation Internet, stockage, appareil photo, localisation ou photothèque : les imports passent par le sélecteur de photos d'Android ou l'application qui partage, et les exports sont enregistrés via le stockage multimédia d'Android. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits avec OpenGL ES 3.0.
+
+Sans Google : pas de services Google Play, de Firebase ni de SDK Google, et l'application ne contacte jamais Google. Les modèles d'IA tournent sur LiteRT, le moteur embarqué open source (Apache 2.0), qui ne nécessite aucun logiciel Google sur le téléphone. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte. LumenCtrl n'a aucune autorisation d'accès à Internet et ne se connecte donc jamais à rien. Les modèles d'IA sont inclus dans l'application, et aucune photo ne quitte jamais le téléphone.
+
+Open source et développé en public : LumenCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

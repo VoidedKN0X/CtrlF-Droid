@@ -1,0 +1,27 @@
+Remplace Canon Camera Connect pour ce que vous faites en Wi-Fi, et fait de même par câble USB, sans compte Canon et sans cloud. L'application communique directement avec l'appareil photo via PTP, le protocole standard de transfert d'images, sur le Wi-Fi de l'appareil ou votre Wi-Fi domestique.
+
+* Connexion en Wi-Fi (recherche sur le réseau, point d'accès de l'appareil ou adresse IP) ou par câble USB
+* Navigateur de carte avec miniatures, les plus récentes d'abord, avec filtres JPEG, RAW et prises aujourd'hui
+* Téléchargement JPEG et RAW (CR2, CR3), un fichier ou un lot, avec reprise après une coupure, et téléchargement automatique pendant la prise de vue
+* Suppression sur la carte après confirmation
+* Ouvrir dans LumenCtrl pour télécharger et retoucher en un appui
+* Déclencheur à distance avec Mise au point et Déclencher et un retardateur, et une télécommande Bluetooth pour Mise au point et Déclencher (à confirmer sur votre appareil)
+* Visée en direct avec Av, Tv, ISO et correction d'exposition, grille, histogramme et loupe
+* Balance des blancs, mode d'entraînement, mode AF et style d'image, démarrage et arrêt vidéo, et minuterie de pose longue (Bulb)
+* Intervallomètre, même écran éteint
+* Bracketing d'exposition et focus stacking, sur les appareils qui les prennent en charge
+* Géolocalisation des JPEG téléchargés avec la position du téléphone (désactivée jusqu'à ce que vous l'activiez)
+* Transfert de firmware d'un fichier .FIR que vous avez téléchargé vous-même chez Canon, avec contrôles de sécurité
+* Export et import des réglages
+* Verrouillage avec son propre code PIN et empreinte digitale, et Masquer dans les captures d'écran / Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+Pas encore testé avec un vrai appareil Canon : le code du protocole suit ce qu'envoie Canon Camera Connect et a été testé avec un appareil simulé. Signalez ce qui fonctionne sur le vôtre.
+
+Autorisations : Internet et état du réseau (uniquement vers l'appareil sur votre réseau local), multidiffusion Wi-Fi (pour trouver l'appareil), service de premier plan et notifications (intervallomètre), Bluetooth (facultatif, uniquement pour la télécommande Bluetooth), position (facultative, uniquement pour la géolocalisation), biométrie (uniquement pour l'empreinte) et masquage des fenêtres flottantes sur l'écran du code PIN. Nécessite un appareil Canon pilotable en Wi-Fi ou en USB via EOS Utility, et Android 15 ou plus récent sur un téléphone ARM 64 bits. Application non officielle, non créée par Canon.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte. ShutterCtrl ne se connecte qu'à des adresses de votre réseau local et ne contacte jamais Canon.
+
+Open source et développé en public : ShutterCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

@@ -1,0 +1,26 @@
+Eine App für Frigate NVR: sieh deine Kameras live, scrolle auf einer genauen Zeitleiste durch Aufnahmen und steuere PTZ-Kameras.
+
+* Kameraraster mit Live-Schnappschüssen, Filtern nach Kameragruppe und einem Badge für neue Alarme
+* Live-Ansicht mit etwa einer Sekunde Verzögerung, mit Ton, Zoom und Bild-in-Bild, eine Live-Wand aller Kameras und Birdseye, wenn Frigate es weiterstreamt
+* Gegensprechen bei Kameras mit Lautsprecher, und PTZ-Steuerung mit Joystick, Zoom, Fokus und Presets
+* Verlauf mit einer genauen Zeitleiste, die du per Pinch zoomen kannst, mit Aufnahmen, Bewegung und Alarmen und Vorschaubildern, die deinem Finger folgen
+* Jedes verfolgte Objekt erkunden, gefiltert nach Kamera, Objekt und Zeit, und nach Beschreibung durchsuchbar, wenn dein Server die semantische Suche an hat
+* Ereignisliste: wischen zum Als-gesehen-Markieren, alle markieren, nach ungesehen oder Alarmen filtern
+* Clips von jedem Ereignis oder Zeitraum speichern oder teilen, und Exporte auf dem Server (Echtzeit oder Zeitraffer) mit Fortschritt, in deiner Galerie gespeichert, sobald sie fertig sind
+* Alarm-Benachrichtigungen mit Schnappschuss, Kamera, Objekten und Uhrzeit, mit den Buttons Als gesehen markieren und Kamera schlummern; Hintergrundprüfungen und optionaler Sofort-Push über deinen eigenen ntfy-Server
+* Benachrichtigungsfilter pro Kamera und Objekt, Ruhezeiten und eine Testbenachrichtigung
+* Kameraschalter: Kamera an/aus, Erkennung, Aufnahme, Schnappschüsse, Audioerkennung und Benachrichtigungen
+* Frigate 0.18: das Profil des Servers wechseln und eine Bewegungssuche über einen Teil des Kamerabilds starten
+* Systemzustand: CPU, GPU, Speicher, Detektorgeschwindigkeit, Kamera-FPS und Speicherbelegung
+* Backup und Wiederherstellung der Einstellungen in einer Datei (nie Serveradresse, Login oder PIN)
+* App-Sperre mit eigener PIN und Fingerabdruck, dein Login verschlüsselt, solange die App gesperrt ist, In Screenshots ausblenden und In letzten Apps ausblenden
+* Selbst signierte Zertifikate gepinnt, nachdem du den Fingerabdruck einmal bestätigt hast
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+FrigateCtrl spricht nur mit deinem eigenen Frigate-Server, und für das Gegensprechen nur mit den STUN/TURN-Servern aus deiner go2rtc-Konfiguration. Absturz- und Live-Ansicht-Berichte bleiben auf deinem Handy. Benötigt Frigate 0.14 oder neuer (go2rtc für Live-Video) und Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art.
+
+Open Source und öffentlich gebaut: FrigateCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

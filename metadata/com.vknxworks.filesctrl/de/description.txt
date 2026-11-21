@@ -1,0 +1,28 @@
+Ein kontrastreicher Dateimanager im Stil von Material Files, mit eingebautem Netzwerkspeicher: NFS, SMB, SFTP, FTP und WebDAV. Kein Root nötig.
+
+* Lokaler Speicher: interner Speicher, SD-Karten und USB-Sticks, und optional Android/data und Android/obb über Shizuku
+* Netzwerkspeicher über einen Button Netzwerk hinzufügen: NFS (v3 und v4), SMB (2/3), SFTP (mit Jump-Hosts), FTP/FTPS und WebDAV (Nextcloud, ownCloud und andere)
+* Netzwerkdateien in jeder App öffnen (Videos werden gestreamt, ohne vorher herunterzuladen), und deine Server in der Dateiauswahl des Systems
+* Kopieren, verschieben, umbenennen und löschen zwischen deinem Handy und jedem Server im Hintergrund, mit einer Übertragungsliste zum Pausieren, Fortsetzen, Abbrechen und Wiederholen
+* Einweg-Ordnersynchronisation zwischen zwei beliebigen Ordnern, mit vorherigem Probelauf und optionalem Spiegelmodus
+* Speicheranalyse: was in einem Ordner den Platz belegt, auf dem Handy oder einem Server
+* Mehrere Dateien auf einmal umbenennen mit Suchen und Ersetzen oder einer Namensvorlage, mit Vorschau
+* Archive: ZIP, 7z, RAR, TAR und mehr wie Ordner öffnen, entpacken und in ZIP, 7z oder TAR packen, mit optionalem AES-256-Passwort
+* Cryptomator-Tresore (Format 8) auf deinem Handy oder einem Server, im Betrieb ver- und entschlüsselt
+* Tabs und zwei Bereiche nebeneinander auf Tablets, Faltbaren und im Querformat
+* Eingebauter Bildbetrachter, PDF-Betrachter, Hex-Betrachter, Audioplayer und Texteditor, auch für Dateien auf Servern, in Archiven und in Tresoren
+* In FilesCtrl speichern aus dem Teilen-Menü jeder App, in jeden Ordner auf dem Handy oder einem Server
+* Prüfsummen (MD5, SHA-1, SHA-256, SHA-512, CRC32) mit Vergleichen mit
+* Startbildschirm-Verknüpfungen zu Ordnern und Lesezeichen, Mehrfachauswahl, Suche, Vorschaubilder, Listen- und Rasteransicht
+* Schreibgeschützte Server, SFTP-Hostschlüssel und selbst signierte Zertifikate erst nach Bestätigung ihres Fingerabdrucks vertraut, SMB-Signierung standardmäßig an und WebDAV standardmäßig über HTTPS
+* Backup und Wiederherstellung der Einstellungen in einer Datei (nie Passwörter oder Schlüssel)
+* Gespeicherte Server, Lesezeichen und Tabs verschlüsselt abgelegt; App-Sperre mit eigener PIN und Fingerabdruck
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+FilesCtrl spricht nur mit den Servern, die du hinzufügst. Zugriff auf alle Dateien ist nötig, um den Speicher deines Handys zu durchsuchen; Netzwerkfreigaben funktionieren ohne. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art.
+
+Open Source und öffentlich gebaut: FilesCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

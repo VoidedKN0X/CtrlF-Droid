@@ -1,18 +1,24 @@
-Een Matrix-chatclient in de geest van Element X, gebouwd op de Matrix Rust SDK.
+Een Matrix-chatclient in de geest van Element X, gebouwd op dezelfde Matrix Rust SDK, zodat versleuteling en verificatie op dezelfde manier werken.
 
-* Werkt met matrix.org, openbare servers of je eigen homeserver
+* Werkt met matrix.org, andere publieke servers of je eigen homeserver
 * Aanmelden met OAuth, wachtwoord, single sign-on of een QR-code, en een nieuw toestel koppelen met een QR-code
-* End-to-end-versleuteling met toestelverificatie en sleutelback-up
-* Antwoorden, threads, reacties, bewerkingen, peilingen, spraakberichten, bestanden en locaties op een OpenStreetMap-kaart
+* Standaard end-to-end-versleuteling, met toestelverificatie, sleutelback-up en een optionele modus voor alleen geverifieerde toestellen
+* Antwoorden, threads, reacties, bewerkingen, peilingen, spraakberichten, afbeeldingen, video's en bestanden
+* Stickers uit je eigen pakket en uit pakketten van rooms, en gif's van je telefoon (geen zoekdienst voor gif's)
+* Swipen om te antwoorden, dubbeltikken om te reageren, leesmarkeringen, en de reden waarom een bericht mislukte, met opnieuw proberen
+* Privé-leesbevestigingen en een schakelaar voor typmeldingen
+* Locaties op een OpenStreetMap-kaart, ook live locaties die anderen delen; je kunt een plek sturen die je op de kaart kiest, en ChatCtrl leest nooit waar je telefoon is (geen locatietoestemming)
 * Zoeken in chats, ook versleutelde, en een pagina met media en bestanden per chat
-* Pushmeldingen via ntfy, met een controle op de achtergrond als terugval
-* Spraak- en videogesprekken via je eigen server (MatrixRTC/Element Call, werkt met Element X en Element Web)
-* Linkvoorbeelden, concepten en zes stijlen voor chatballonnen
-* Ruimtes en privéchats aanmaken, openbare ruimtes verkennen, moderatie
-* Lijst van toestellen, en app-vergrendeling met eigen pincode en optioneel vingerafdruk
-* Indeling met twee panelen op tablets en vouwtelefoons
+* Pushmeldingen via ntfy, gegroepeerd per chat met antwoorden en Markeren als gelezen, met een controle op de achtergrond als reserve
+* Spraak- en videogesprekken in privéchats en rooms met Element Call ingebouwd in de app, werkt met Element X en Element Web
+* Spaces, rooms aanmaken, privéchats, publieke rooms verkennen, leden en moderatie
+* Delen naar ChatCtrl vanuit andere apps en berichten doorsturen
+* Linkvoorbeelden (opgehaald door je homeserver), concepten en zes stijlen voor chatballonnen
+* Lijst van toestellen met hernoemen en afmelden, en back-up van de instellingen van de app in een bestand
+* App-vergrendeling met eigen pincode en vingerafdruk, Verbergen in screenshots en Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon, en een indeling met twee panelen op tablets en vouwtelefoons
 
-Vereist een server met Simplified Sliding Sync (Synapse 1.114 of nieuwer, Conduit, Conduwuit of Tuwunel), en Android 15 of nieuwer op een 64-bit ARM-telefoon.
+ChatCtrl praat alleen met je homeserver, je ntfy-server als je push aanzet, de beldienst van je server tijdens gesprekken, en de tegelserver van OpenStreetMap zolang er een kaart open is. Vereist een server met Simplified Sliding Sync (Synapse 1.114 of nieuwer, Conduit, Conduwuit of Tuwunel), en Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 

@@ -1,0 +1,28 @@
+Eine App für die Busse und Straßenbahnen von De Lijn in Flandern, gebaut auf den offenen Daten von De Lijn mit deinem eigenen kostenlosen API-Schlüssel.
+
+* Tab Haltestellen mit deinen gespeicherten Haltestellen und Linien, jeweils mit den nächsten Abfahrten, alle 30 Sekunden live aktualisiert
+* Live-Zeiten aus der Position des Fahrzeugs, mit Verspätung oder Verfrühung, ergänzt durch den Fahrplan; ausgefallene Fahrten sind durchgestrichen
+* Linien-Badges in den eigenen Farben von De Lijn
+* Haltestellenseiten mit den nächsten 30 Abfahrten, den Linien, die dort halten, und den heutigen Störungen, und ein vollständiger Fahrplan für heute oder die nächsten sechs Tage
+* Fahrtseiten mit jeder Haltestelle und Live-Zeiten, und ein Teilen-Button für eine Abfahrt
+* Linienseiten mit beiden Richtungen Haltestelle für Haltestelle und wohin die nächsten Fahrzeuge unterwegs sind
+* Live-Busse und -Straßenbahnen auf den Karten, mit ihrer Auslastung, wenn De Lijn sie meldet (benötigt den kostenlosen GTFS Realtime-Schlüssel von De Lijn)
+* Routenplaner von Transitous mit allen belgischen Verkehrsunternehmen, Züge inklusive; jeder Fußweg lässt sich an MapsCtrl oder eine andere Karten-App übergeben
+* Fahrtbegleitung mit einer Benachrichtigung, wann du losgehen musst, wann dein Bus kommt und wann du aussteigen musst (ein Live Update unter Android 16 und neuer)
+* „Dein Bus fährt in X Minuten“-Hinweise, die der Live-Zeit folgen, und optionale Störungsmeldungen für deine gespeicherten Haltestellen und Linien
+* Nach Hause / Zur Arbeit mit einem Tipp, auch als App-Verknüpfungen, eine Abfahrtstafel mit jedem Bus in deiner Nähe und Linienfilter pro Haltestelle
+* Suche nach Haltestellen, Linien, Gemeinden und (wenn du es einschaltest) Adressen und Orten; mit Transitous auch NMBS/SNCB-Bahnhöfe und STIB/MIVB- und TEC-Haltestellen mit ihren Abfahrten
+* Haltestellen in der Nähe als Liste oder auf einer OpenStreetMap-Karte
+* Störungsmeldungen auf Englisch, Niederländisch, Französisch oder Deutsch
+* Export und Import deiner Haltestellen, Linien, Zuhause und Arbeit und Einstellungen (nie deine API-Schlüssel oder PIN)
+* Gespeicherte Haltestellen, Linien, Orte und letzte Routen verschlüsselt auf dem Handy
+* App-Sperre mit eigener PIN und Fingerabdruck, In Screenshots ausblenden und In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+Berechtigungen: Internet, Netzwerkstatus, Standort (nur bei offener App, für Haltestellen in der Nähe und Routen), Benachrichtigungen, Vordergrunddienst (Fahrtbegleitung), beim Start ausführen und wach halten (Störungsprüfungen), Live Updates, Biometrie (Fingerabdruck) und schwebende Fenster über dem PIN-Bildschirm ausblenden. Kein Standort im Hintergrund, keine Kamera, kein Mikrofon, keine Kontakte und kein Speicher. Benötigt einen kostenlosen API-Schlüssel von De Lijn und Android 15 oder neuer auf einem 64-Bit-ARM-Handy. Inoffizielle App, nicht von De Lijn erstellt oder unterstützt.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps). Haltestellen in der Nähe nutzen den eigenen Standortdienst von Android.
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art, und keine eigenen Server. LijnCtrl verbindet sich nur mit der API von De Lijn (api.delijn.be) mit deinem eigenen Schlüssel, mit OpenStreetMap für Kartenkacheln und mit Transitous (api.transitous.org) für Routenplanung, Adresssuche und Abfahrten anderer Verkehrsunternehmen, nur wenn du es einschaltest.
+
+Open Source und öffentlich gebaut: LijnCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

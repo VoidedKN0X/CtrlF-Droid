@@ -1,0 +1,29 @@
+Eine App für selbst gehostete Paperless-ngx-Server: ein Dokumentenscanner, der Papier mit ein paar Tipps in Paperless bringt, und ein schneller Dokumentenbrowser fürs Handy.
+
+* Scanner mit Kantenerkennung, automatischer Aufnahme, mehrseitigen Dokumenten, verschiebbaren Ecken und vier Filtern, als ein PDF gespeichert zum Hochladen oder Behalten auf dem Handy; oder Fotos aus deiner Galerie hinzufügen. Alles auf dem Gerät, mit eigenem Code von PaperCtrl
+* Angaben vor dem Hochladen: Titel, Korrespondent, Dokumenttyp, Speicherpfad, Tags und Archiv-Seriennummer (ASN), mit ASN-Etiketten, die die Kamera liest
+* Upload-Warteschlange, die offline funktioniert und hochlädt, sobald dein Server erreichbar ist
+* An PaperCtrl teilen aus jeder App
+* Posteingang zum Sortieren neuer Dokumente per Wischen mit den eigenen Vorschlägen von Paperless
+* Dokumente mit Volltextsuche, globaler Suche, Filtern, gespeicherten Ansichten und Massenbearbeitung
+* Dokumente auf dem Handy behalten, um sie ohne Verbindung zu lesen, verschlüsselt gespeichert
+* Live-Updates, solange Posteingang, Dokumente oder ein Dokument auf dem Bildschirm sind
+* Dokumentbetrachter für das Original und die durchsuchbare (OCR-)Version, mit Notizen, Verlauf und Freigabelinks
+* Versionen der Datei eines Dokuments, Passwort aus einem PDF entfernen und Freigabelink-Bündel (Paperless-ngx 3)
+* Ein Dokument über das Mailkonto deines Servers mailen, und fehlgeschlagene Importe sehen
+* Seitenverwaltung: Seiten auf deinem Server löschen, umsortieren, drehen und teilen
+* Tags, Korrespondenten, Dokumenttypen, Speicherpfade, eigene Felder und gespeicherte Ansichten ordnen, und Dokumente aus dem Papierkorb wiederherstellen
+* Benachrichtigungen, wenn Uploads fertig sind oder fehlschlagen, eine tägliche Posteingangs-Erinnerung und Push von Paperless über ntfy
+* App-Verknüpfungen, um mit einem Tipp einen Scan zu starten
+* Mehrere Server und Konten, Zwei-Faktor-Anmeldung, selbst signierte Zertifikate per Fingerabdruck bestätigt, und eine optionale Heimnetzadresse
+* Dein Passwort wird nie gespeichert (nur ein API-Token, verschlüsselt); App-Sperre mit eigener PIN und Fingerabdruck, In Screenshots ausblenden und In letzten Apps ausblenden
+* Backup und Wiederherstellung der App-Einstellungen in einer Datei (nie Server, Logins oder Tokens)
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+PaperCtrl spricht nur mit deinem eigenen Paperless-ngx-Server. Benötigt einen aktuellen Paperless-ngx-Server und Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps). Kein ML Kit: der Scanner läuft komplett auf dem Gerät und ist Open Source.
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art.
+
+Open Source und öffentlich gebaut: PaperCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

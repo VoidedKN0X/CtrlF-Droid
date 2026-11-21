@@ -1,17 +1,21 @@
-Een beheerapp voor je zelfgehoste Matrix Synapse-server, via de admin-API van Synapse. Het is een beheertool, geen chatclient: om te chatten gebruik je ChatCtrl of een andere Matrix-app.
+Een beheer-app voor Synapse, de Matrix-homeserver. Hij gebruikt de admin-API van Synapse om gebruikers, uitnodigingen, rooms, media, meldingen en de gezondheid van de server te beheren. Het is een beheertool, geen chatapp: om te chatten gebruik je ChatCtrl of een andere Matrix-app.
 
-* Overzicht met gebruikers, ruimtes, media en meldingen, een lijst van wat aandacht vraagt en statuscontroles voor discovery, federatie en gesprekken (MatrixRTC), zonder externe tester
-* Gebruikers: zoeken, filteren en sorteren; gebruikers aanmaken; toestellen, ruimtes, media en snelheidslimieten; wachtwoord resetten, beheerder maken, shadow-ban, schorsen, vergrendelen en deactiveren (met wissen volgens de AVG)
-* Uitnodigingen: registratietokens, en een kant-en-klare uitnodiging om te delen
-* Ruimtes: leden en instellingen, jezelf beheerder van een ruimte maken, blokkeren, in quarantaine plaatsen en verwijderen met live voortgang
-* Media: opslag per gebruiker, gecachte externe media opruimen, oude of grote lokale media verwijderen, quarantaine
-* Meldingen van berichten en gebruikers, federatiebestemmingen met verbinding resetten, en servermededelingen
-* Meldingen van controles op de achtergrond (nieuwe meldingen, mislukte statuscontroles, nieuwe gebruikers, media boven een limiet, onbereikbare servers), met optionele push via ntfy
-* Startschermwidget en app-snelkoppelingen: Nieuwe uitnodiging, Gebruikers, Meldingen
-* Werkt met het LAN-adres van Synapse, zodat de admin-API van het internet kan blijven
-* Meerdere servers, alleen-lezenmodus, getypte bevestiging voor alles wat niet ongedaan kan worden, app-vergrendeling met eigen pincode en vingerafdruk, certificaat-pinning en bescherming tegen screenshots
+* Overzicht: versie, gebruikers, rooms, mediagrootte en open meldingen, een lijst met aandachtspunten en gezondheidscontroles voor discovery, federatie en meer
+* Gebruikers: zoeken, filteren en sorteren, gebruikers aanmaken met een gegenereerd wachtwoord, een account vinden op e-mailadres, e-mailadressen en telefoonnummers bewerken, toestellen en sessies, en beheeracties
+* Uitnodigingen: registratietokens met aantal keer gebruiken en vervaldatum, en een kant-en-klare uitnodiging delen via het deelmenu van Android
+* Rooms: zoeken, filteren en sorteren, instellingen, state en leden, een berichtenbrowser, oude geschiedenis wissen, blokkeren, media in quarantaine zetten en meer
+* Media: opslag per gebruiker, quarantaine en verwijderen, gecachete externe media opruimen, en oude of grote lokale media verwijderen
+* Meldingen: gemelde berichten en gemelde gebruikers, met een sprong naar het account van de afzender
+* Federatie: elke server waar de jouwe mee praat, falende eerst, met verbinding resetten
+* Servermededelingen aan één gebruiker of aan alle actieve lokale gebruikers
+* Notificaties van controles op de achtergrond: nieuwe meldingen, falende gezondheidscontroles, onbereikbare servers, nieuwe gebruikers en media boven een limiet, met optionele push via ntfy
+* App-snelkoppelingen: Nieuwe uitnodiging, Gebruikers, Meldingen
+* Veilig ontworpen: alleen-lezenmodus per server, een bevestiging voor elke wijziging, ingetypte ID's voor riskante acties, app-vergrendeling met Wijzigingen bevestigen, certificaat-pinning, Verbergen in screenshots en Verbergen in recente apps, en toegangstokens versleuteld met de Android Keystore
+* Meerdere servers, aangemeld met een beheerderswachtwoord (nooit bewaard) of een toegangstoken
+* Back-up en herstel van de instellingen in een bestand (nooit servers, tokens, de pincode of certificaten)
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Vereist een Synapse-server met een serverbeheerdersaccount, en Android 15 of nieuwer op een 64-bit ARM-telefoon.
+SynapseCtrl praat alleen met de Synapse-servers die je toevoegt, plus de openbare discovery-adressen van je server voor de gezondheidscontroles. Vereist een Synapse-server en een account met serverbeheerrechten, en Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 

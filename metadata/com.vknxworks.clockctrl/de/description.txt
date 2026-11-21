@@ -1,0 +1,23 @@
+Eine private Offline-Uhr-App, die die deines Handys ersetzt: Wecker, die zuverlässig klingeln (auch bei Bitte nicht stören und vor dem Entsperren nach einem Neustart), eine Weltuhr, mehrere Timer gleichzeitig und eine Stoppuhr mit Runden. Funktioniert komplett offline.
+
+* Wecker, die an den gewählten Tagen wiederholen oder einmal klingeln, mit Label, eigenem Ton (oder lautlos) und Vibration; überspringe nur das nächste Klingeln und sieh, wie lange es bis zu jedem Wecker dauert
+* Zuverlässiges Klingeln in Weckerlautstärke trotz Bitte nicht stören, über dem Sperrbildschirm und nach einem Neustart, neu gesetzt nach einer Änderung von Zeitzone oder Uhrzeit
+* Klingelbildschirm mit Schlummern und Beenden (die Lautstärketasten schlummern), mit Schlummerdauer, Klingeldauer und ansteigender Lautstärke in den Einstellungen, und eine Benachrichtigung über verpasste Wecker
+* Sonnenaufgangswecker (pro Wecker): der Bildschirm wird vor dem Wecker langsam heller, dann wird der Ton eingeblendet
+* Eine Rechenaufgabe lösen zum Beenden (pro Wecker): leicht, mittel oder schwer, mit TalkBack-Unterstützung; Schlummern bleibt ein Tipp
+* Weltuhr mit deiner Ortszeit und deinem Datum, dem nächsten Wecker und den Städten, die du hinzufügst
+* Timer: mehrere gleichzeitig, mit Vorgaben, Pause, +1 Minute und Namen, und ein Live-Countdown in der Benachrichtigung (ein Chip in der Statusleiste mit Live Updates unter Android 16)
+* Stoppuhr mit Runden (schnellste und langsamste markiert), läuft in einer Benachrichtigung weiter; Runden kopieren oder als CSV-Datei speichern
+* Export und Import deiner Wecker, Einstellungen und Weltuhr-Städte als Dateien
+* „Wecker stellen“ und „Timer stellen“ aus anderen Apps und Assistenten
+* App-Sperre mit eigener PIN und Fingerabdruck (klingelnde Wecker und Timer lassen sich immer stoppen) sowie In Screenshots ausblenden / In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+* Läuft auf jedem Android-ROM als normale App, ohne Root
+
+Berechtigungen: Wecker, beim Start ausführen, Benachrichtigungen und Vollbild-Benachrichtigungen (der Klingelbildschirm), ein Vordergrunddienst für den Weckton, Vibration, wach halten, Live Updates, Biometrie (nur zum Entsperren per Fingerabdruck) und schwebende Fenster anderer Apps über dem PIN-Bildschirm ausblenden. Keine Internetberechtigung. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. ClockCtrl hat überhaupt keine Internetberechtigung und verbindet sich daher nie mit irgendetwas.
+
+Open Source und öffentlich gebaut: ClockCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

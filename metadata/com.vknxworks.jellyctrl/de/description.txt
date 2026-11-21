@@ -1,0 +1,28 @@
+Eine native App für Jellyfin: schau Filme und Serien, hör Musik, sieh Live-TV und verwalte deinen Server, auf Handys, Tablets und Faltbaren.
+
+* Spielt fast alles direkt ab: Media3-Player mit automatischem Rückgriff auf mpv für schwierige Formate und Untertitel
+* Startseite mit Weiterschauen, Als Nächstes, kommenden Folgen und dem Neuesten aus jeder Mediathek, in den Reihen und der Reihenfolge deiner Wahl
+* Intro, Rückblick und Abspann überspringen, nächste Folge automatisch, Vorschaubilder beim Spulen, Kapitel überspringen und ein Sleep-Timer
+* Größe und Farbe der Untertitel, Untertitel-Timing in mpv, und Untertitel über die Untertitel-Plugins deines Servers suchen und herunterladen
+* Optionales Audio-Passthrough von Dolby- und DTS-Ton an Fernseher, Receiver oder Soundbar
+* Musik mit Wiedergabe im Hintergrund, Warteschlange, Zufallswiedergabe und synchronisierten Songtexten
+* Live-TV mit Sendern, Programmführer, Aufnahmen und geplanten Aufnahmen
+* Downloads zum Offline-Schauen (Original oder von deinem Server umgewandelt), mit Untertiteln, Speicherlimit, nur WLAN und Fortsetzen; was du offline schaust, wird später auf deinem Server markiert
+* Favoriten und Fotomediatheken
+* Fernbedienung für deine anderen Jellyfin-Geräte, und Steuerung von einem anderen Gerät aus (abschaltbar)
+* Gemeinsam schauen mit Jellyfins SyncPlay
+* Vollständiges Admin-Dashboard: Benutzer, Mediatheken, Plugins, geplante Aufgaben, Logs, Geräte, API-Schlüssel und Servereinstellungen
+* Findet Server in deinem Netzwerk, Anmeldung und Freigabe per Quick Connect, und mehrere Konten
+* In ArrCtrl öffnen und In SeerrCtrl anfragen auf Film- und Serienseiten
+* Bild-in-Bild, Wischgesten, Spracheinstellungen und ein eigenes Qualitätslimit für mobile Daten
+* Backup und Wiederherstellung der App-Einstellungen in einer Datei (nie Anmeldungen oder die PIN)
+* App-Sperre mit eigener PIN und Fingerabdruck, In Screenshots ausblenden und In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+JellyCtrl spricht nur mit deinem eigenen Jellyfin-Server. Benötigt Jellyfin 10.9 oder neuer (10.10 oder neuer zum Intro-Überspringen) und Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art.
+
+Open Source und öffentlich gebaut: JellyCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

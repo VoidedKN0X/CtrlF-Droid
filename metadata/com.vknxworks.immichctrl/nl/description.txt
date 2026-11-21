@@ -1,19 +1,22 @@
-Een native Android-app voor zelfgehoste Immich-fotoservers (2.x en 3.x).
+Een app voor zelfgehoste Immich-fotoservers: blader door je tijdlijn, maak een back-up van je telefoon, bewerk en orden je foto's, en houd albums bij om offline te bekijken. Werkt met Immich 2.x en 3.x, of zonder server als galerij voor de foto's op je telefoon.
 
-* Snelle tijdlijn gegroepeerd per dag of maand, met de foto's van je telefoon ertussen
-* Automatische back-up met opties voor alleen wifi en alleen tijdens het laden, albumsynchronisatie en ruimte vrijmaken
-* Herinneringen, diavoorstellingen en live updates van andere toestellen
-* Weergave met bewerken, tekst uit foto's, gezichten, stapels en datum/locatie wijzigen
-* Albums, gedeelde albums, offline albums en dubbels nakijken
-* Personen, plaatsen, kaart, tags, mappen, archief, prullenbak en vergrendelde map
-* Slim zoeken met filters
-* Gedeelde links en delen met partners
-* App-vergrendeling, alleen-lezenmodus, locatie verwijderen bij delen, schakelaar Kaarten tonen
-* Startschermwidgets en een snelle-instellingentegel voor back-up
-* Thuis- en openbaar adres: jij kiest welk adres de app gebruikt; hij wisselt nooit vanzelf
-* Beheertools: gebruikers, taken, opslag en serverwaarschuwingen
+* Tijdlijn die meteen opent, ook bij heel grote bibliotheken, gesynchroniseerd door alleen de wijzigingen te downloaden, met de foto's op deze telefoon in dezelfde tijdlijn
+* Herinneringen ("Op deze dag"), diavoorstellingen, en live updates van andere toestellen
+* Viewer met zoom, video's en livefoto's; bijsnijden, draaien en spiegelen bewaard op de server, en video's inkorten zonder kwaliteitsverlies
+* Tekst kopiëren uit foto's (OCR), zien en wijzigen wie er op een foto staat, stapels, en de datum, tijd en locatie van één of meer foto's wijzigen
+* Albums, gedeelde albums met reacties en likes, en offline albums die je zonder verbinding kunt bekijken
+* Dubbels nakijken, favorieten, archief, prullenbak, tags, mappen en een vergrendelde map
+* Personen, plaatsen en een kaart; partnerdelen; gedeelde links met vervaldatum, wachtwoord en downloadopties
+* Slim zoeken ("hond op een strand") plus zoeken op bestandsnaam, beschrijving en tekst in foto's, met filters
+* Automatische back-up van de albums die je kiest, met opties voor alleen wifi en alleen tijdens het opladen, back-upregels, albumsynchronisatie en Ruimte vrijmaken
+* Foto's delen vanuit elke app om ze te uploaden
+* Alleen-lezenmodus, Locatie verwijderen bij delen, een schakelaar Kaarten tonen, een thuisnetwerkadres naast het publieke adres, eigen headers en clientcertificaten
+* Beheerdersmeldingen, opslaggebruik, gebruikers en taken voor beheerders; meerdere servers en accounts, aangemelde toestellen en API-sleutels
+* Back-up en herstel van de instellingen in een bestand (nooit aanmeldgegevens of de app-vergrendeling)
+* App-vergrendeling met eigen pincode en vingerafdruk
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Vereist een Immich 2.x- of 3.x-server, en Android 15 of nieuwer op een 64-bit ARM-telefoon.
+ImmichCtrl praat alleen met je Immich-servers, plus de kaartdienst van je server als kaarten aanstaan. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 

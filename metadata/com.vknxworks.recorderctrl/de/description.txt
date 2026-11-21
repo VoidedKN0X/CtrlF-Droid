@@ -1,0 +1,26 @@
+Ein privates Offline-Diktiergerät für Sprachnotizen, Vorträge und Musik, mit Live-Pegelanzeige. Es nimmt bei ausgeschaltetem Bildschirm weiter auf und behält jede Aufnahme in seinem eigenen privaten Speicher, bis du sie teilst oder eine Kopie speicherst. Funktioniert komplett offline.
+
+* Aufnahme mit Timer und Live-Pegelanzeige, Pause und Fortsetzen, Stoppen und speichern, und Verwerfen; nimmt bei ausgeschaltetem Bildschirm oder in einer anderen App weiter auf, mit Pause, Lesezeichen und Stopp in der Benachrichtigung
+* Lesezeichen während der Aufnahme, im Player aufgelistet, um direkt dorthin zu springen
+* Pausiert während Anrufen und macht danach weiter (abschaltbar)
+* Qualität: Standard und Hoch (AAC .m4a), Klein (Opus .ogg) oder Verlustfrei (16-Bit-WAV), mono oder stereo, mit dem Mikrofon abgestimmt auf normalen Ton, Sprache oder Musik
+* Mikrofonwahl: das des Handys, ein kabelgebundenes oder USB-Mikrofon oder ein Bluetooth-Headset
+* Aufnahmeliste mit Suche, und ein Player mit Spulen, 0,75× bis 2× Geschwindigkeit und Steuerung in der Benachrichtigung
+* Kürzen und Schneiden ohne Neukodierung, als neue Aufnahme gespeichert
+* Sprache zu Text auf dem Handy mit whisper.cpp, mit einer Modelldatei, die du selbst importierst: Transkripte mit Zeitangaben, durchsuchbar, als .txt oder .srt exportierbar
+* Standardmäßig privat: Aufnahmen bleiben im eigenen Speicher von RecorderCtrl; teile eine oder speichere eine Kopie, wenn du willst
+* Transkripte und die Aufnahmeliste verschlüsselt auf dem Handy
+* Stellt abgebrochene Aufnahmen wieder her, wenn das Handy ausging oder die App beendet wurde
+* Apps, die eine Sprachaufnahme anfordern, bekommen sie von RecorderCtrl
+* Export und Import der App-Einstellungen
+* App-Sperre mit eigener PIN und Fingerabdruck sowie In Screenshots ausblenden / In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+* Läuft auf jedem Android-ROM als normale App, ohne Root
+
+Berechtigungen: Mikrofon, ein Vordergrunddienst (Aufnehmen und Transkribieren im Hintergrund), wach halten, Benachrichtigungen, Biometrie (nur zum Entsperren per Fingerabdruck) und schwebende Fenster anderer Apps über dem PIN-Bildschirm ausblenden. Keine Internetberechtigung. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. RecorderCtrl hat überhaupt keine Internetberechtigung und verbindet sich daher nie mit irgendetwas.
+
+Open Source und öffentlich gebaut: RecorderCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

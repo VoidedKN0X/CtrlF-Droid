@@ -1,19 +1,25 @@
-Een volledige muziekspeler voor zelfgehoste Navidrome-servers.
+Een volledige muziekspeler voor zelfgehoste Navidrome-servers, of voor muziek op je telefoon.
 
-* Tabblad Nummers met je hele bibliotheek, van A tot Z of op datum toegevoegd
-* Alles shufflen (een eindeloze willekeurige wachtrij) en een tabblad Favorieten voor nummers, albums en artiesten
-* Tabblad Afspeellijsten: je Navidrome-afspeellijsten afspelen, shufflen, downloaden, aanmaken, hernoemen, verwijderen en bewerken
+* Tabblad Nummers met je hele bibliotheek, van A tot Z of op datum toegevoegd, dat meteen opent, en Alles shuffelen voor een eindeloze willekeurige wachtrij
+* Tabblad Favorieten voor nummers, albums en artiesten
+* Tabblad Afspeellijsten met je eigen en gedeelde afspeellijsten: afspelen, shuffelen, downloaden, aanmaken, hernoemen, verwijderen en nummers weghalen
 * Afspelen op de achtergrond met bediening op het vergrendelscherm en via Bluetooth
-* Naadloos afspelen, crossfade, ReplayGain en een equalizer
-* Gesynchroniseerde songteksten, slaaptimer en mixen van gelijkaardige nummers
-* Wachtrij Hierna die je kunt herschikken en die een herstart overleeft, en een wachtrij van een ander toestel verderzetten
-* Downloads om offline te luisteren en een cache van afgespeelde nummers
+* Gesynchroniseerde songteksten die het nummer volgen, van je server of, als die er geen heeft, van LRCLIB
+* Slaaptimer, en een mix van gelijkaardige nummers vanaf elk nummer
+* Wachtrij die je kunt herschikken, en de wachtrij synchroniseren tussen toestellen via je server
+* Naadloos afspelen, crossfade en ReplayGain
+* Equalizer met de voorinstellingen van je telefoon of je eigen niveaus, basversterking, en een parametrische equalizer met tot 10 banden
+* Nummers, albums en afspeellijsten downloaden om offline te luisteren, origineel of omgezet, met alleen wifi en een ruimtelimiet
 * Scrobbelen naar Last.fm en ListenBrainz via Navidrome
-* Album- en artiestpagina's, zoeken en Aan afspeellijst toevoegen
-* Meerdere servers en accounts; aparte kwaliteit voor wifi en mobiele data
-* App-vergrendeling met eigen pincode en optioneel ontgrendelen met vingerafdruk
+* Album- en artiestpagina's, zoeken, en Toevoegen aan afspeellijst
+* Deellinks naar een nummer, album of afspeellijst (vereist EnableSharing op je server)
+* Nieuwe muziek scannen op je server (beheerdersaccounts)
+* Meerdere servers en accounts, streamingkwaliteit voor wifi en mobiele data, en optioneel het volgende nummer vooraf laden op mobiele data
+* Instellingen exporteren en importeren als bestand (geen accounts of wachtwoorden)
+* App-vergrendeling met eigen pincode en vingerafdruk (de muziek speelt door), Verbergen in screenshots en Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Vereist een Navidrome-server, en Android 15 of nieuwer op een 64-bit ARM-telefoon.
+NaviCtrl praat alleen met je eigen Navidrome-server, en met LRCLIB voor songteksten die je server niet heeft (alleen de titel, artiest, album en lengte van het nummer). Muziek op je telefoon gaat nooit online. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 

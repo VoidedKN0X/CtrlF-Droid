@@ -1,18 +1,24 @@
-A Matrix chat client in the spirit of Element X, built on the Matrix Rust SDK.
+A Matrix chat client in the spirit of Element X, built on the same Matrix Rust SDK, so encryption and verification work the same way.
 
-* Works with matrix.org, public servers or your own homeserver
+* Works with matrix.org, other public servers or your own homeserver
 * Sign in with OAuth, password, single sign-on or a QR code, and link a new device by QR code
-* End-to-end encryption with device verification and key backup
-* Replies, threads, reactions, edits, polls, voice messages, files and locations on an OpenStreetMap map
+* End-to-end encryption by default, with device verification, key backup and an optional verified-devices-only mode
+* Replies, threads, reactions, edits, polls, voice messages, images, videos and files
+* Stickers from your own pack and room packs, and GIFs from your phone (no GIF search service)
+* Swipe to reply, double-tap to react, read markers, and the reason a message failed with retry
+* Private read receipts and a switch for typing notices
+* Locations on an OpenStreetMap map, including live locations others share; you can send a spot you pick on the map, and ChatCtrl never reads where your phone is (no location permission)
 * Search inside chats, including encrypted ones, and a media and files page for each chat
-* Push notifications through ntfy, with a background check as a fallback
-* Voice and video calls through your own server (MatrixRTC/Element Call, works with Element X and Element Web)
-* Link previews, drafts and six chat bubble styles
-* Create rooms, direct chats, explore public rooms, moderation
-* Device list, and app lock with its own PIN and optional fingerprint
-* Two-pane layout on tablets and foldables
+* Push notifications through ntfy, grouped per chat with reply and Mark as read, with a background check as a fallback
+* Voice and video calls in direct chats and rooms with Element Call bundled in the app, working with Element X and Element Web
+* Spaces, creating rooms, direct chats, exploring public rooms, members and moderation
+* Share to ChatCtrl from other apps and forward messages
+* Link previews (fetched by your homeserver), drafts and six chat bubble styles
+* Device list with rename and sign-out, and backup of the app's settings to a file
+* App lock with its own PIN and fingerprint, Hide in screenshots and Hide in recent apps
+* English and Dutch, following your phone's language, and a two-pane layout on tablets and foldables
 
-Needs a server with Simplified Sliding Sync (Synapse 1.114 or newer, Conduit, Conduwuit or Tuwunel), and Android 15 or newer on a 64-bit ARM phone.
+ChatCtrl only talks to your homeserver, your ntfy server if you turn on push, your server's call service during calls, and OpenStreetMap's tile server while a map is open. Needs a server with Simplified Sliding Sync (Synapse 1.114 or newer, Conduit, Conduwuit or Tuwunel), and Android 15 or newer on a 64-bit ARM phone.
 
 Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 

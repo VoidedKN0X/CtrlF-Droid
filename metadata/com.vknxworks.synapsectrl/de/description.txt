@@ -1,0 +1,24 @@
+Eine Admin-App für Synapse, den Matrix-Homeserver. Sie nutzt die Admin-API von Synapse, um Benutzer, Einladungen, Räume, Medien, Meldungen und den Serverzustand zu verwalten. Sie ist ein Admin-Werkzeug, kein Chat-Client: zum Chatten nimm ChatCtrl oder eine andere Matrix-App.
+
+* Übersicht: Version, Benutzer, Räume, Mediengröße und offene Meldungen, eine Hinweisliste und Zustandsprüfungen für Discovery, Föderation und mehr
+* Benutzer: suchen, filtern und sortieren, Benutzer mit generiertem Passwort anlegen, ein Konto per E-Mail-Adresse finden, E-Mail-Adressen und Telefonnummern bearbeiten, Geräte und Sitzungen, und Admin-Aktionen
+* Einladungen: Registrierungstokens mit Nutzungen und Ablauf, und eine fertige Einladung über das Teilen-Menü von Android teilen
+* Räume: suchen, filtern und sortieren, Einstellungen, State und Mitglieder, ein Nachrichtenbrowser, alten Verlauf löschen, sperren, Medien unter Quarantäne stellen und mehr
+* Medien: Speicher pro Benutzer, Quarantäne und Löschen, zwischengespeicherte Remote-Medien bereinigen, und alte oder große lokale Medien löschen
+* Meldungen: gemeldete Nachrichten und Benutzer, mit direktem Sprung zum Konto des Absenders
+* Föderation: jeder Server, mit dem deiner spricht, fehlerhafte zuerst, mit Verbindung zurücksetzen
+* Serverhinweise an einen Benutzer oder alle aktiven lokalen Benutzer
+* Benachrichtigungen aus Hintergrundprüfungen: neue Meldungen, fehlgeschlagene Zustandsprüfungen, nicht erreichbare Server, neue Benutzer und Medien über einem Limit, mit optionalem Push über ntfy
+* App-Verknüpfungen: Neue Einladung, Benutzer, Meldungen
+* Sicher gebaut: Nur-Lesen-Modus pro Server, eine Bestätigung für jede Änderung, eingetippte IDs für riskante Aktionen, App-Sperre mit Änderungen bestätigen, Zertifikat-Pinning, In Screenshots ausblenden und In letzten Apps ausblenden, und Zugriffstokens mit dem Android Keystore verschlüsselt
+* Mehrere Server, angemeldet mit einem Admin-Passwort (nie gespeichert) oder einem Zugriffstoken
+* Backup und Wiederherstellung der Einstellungen in einer Datei (nie Server, Tokens, die PIN oder Zertifikate)
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+SynapseCtrl spricht nur mit den Synapse-Servern, die du hinzufügst, dazu mit den öffentlichen Discovery-Adressen deines Servers für die Zustandsprüfungen. Benötigt einen Synapse-Server und ein Server-Admin-Konto sowie Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art.
+
+Open Source und öffentlich gebaut: SynapseCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

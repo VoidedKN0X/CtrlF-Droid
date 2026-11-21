@@ -1,0 +1,27 @@
+Une application d'appareil photo pour qui veut les vraies données du capteur. Elle demande à votre téléphone quels modes il propose, objectif par objectif, et vous permet de photographier en RAW (DNG) sur chaque objectif qui le permet, avec ou à la place du JPEG. Pas d'Internet ni d'accès à la position : rien ne quitte votre téléphone et aucune photo ne contient votre position.
+
+* RAW du capteur : chaque profil RAW proposé par votre téléphone (RAW16, RAW12, RAW10) enregistré en DNG, rien de figé par modèle de téléphone
+* Mode résolution maximale sur les objectifs qui le proposent, pour toute la définition du capteur
+* Chaque objectif : la caméra multiple AUTO avec zoom par pincement, plus chaque objectif physique séparément quand le téléphone le permet, et changement automatique d'objectif pour les gros plans
+* Une page des modes de l'appareil avec tout ce que votre téléphone indique pour chaque objectif
+* Réglages pro : ISO, vitesse d'obturation, mise au point manuelles, préréglages de balance des blancs et correction d'exposition
+* Bracketing d'exposition, histogramme en direct, focus peaking et niveau
+* Toucher pour faire la mise au point, grille, retardateur, lampe torche, flash, et touches de volume comme déclencheur
+* Zero shutter lag et photos Ultra HDR sur les objectifs qui les proposent
+* Mode nuit : une rafale de photos alignées et fusionnées en un seul JPEG avec beaucoup moins de bruit
+* Prise de vue à intervalles et vidéos timelapse créées sur le téléphone
+* Lecteur de codes QR et de codes-barres, décodés sur le téléphone ; les liens ne s'ouvrent que si vous touchez Ouvrir
+* Vidéo en 4K ou 1080p, HEVC ou H.264, à 24, 30 ou 60 i/s, avec stabilisation et HDR 10 bits quand l'objectif les propose
+* Prend une photo pour les autres applications qui en demandent une, sans l'enregistrer dans votre bibliothèque
+* S'ouvre depuis l'écran de verrouillage avec seulement le viseur et les photos prises à ce moment
+* RAW + JPEG, RAW seul ou JPEG seul, et export et import de vos réglages
+* Verrouillage avec son propre code PIN et empreinte digitale, Masquer dans les captures d'écran et Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+Autorisations : appareil photo, micro (facultatif, pour le son des vidéos), biométrie (uniquement pour le déverrouillage par empreinte), masquage des fenêtres flottantes d'autres applications sur l'écran du code PIN, et service de premier plan pour l'appareil photo (uniquement pendant une prise de vue à intervalles que vous lancez). Aucune autorisation Internet ni de localisation. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte. CameraCtrl n'a aucune autorisation d'accès à Internet et ne se connecte donc jamais à rien.
+
+Open source et développé en public : CameraCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

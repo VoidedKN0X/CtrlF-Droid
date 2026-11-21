@@ -1,0 +1,28 @@
+Une application pour les bus et trams De Lijn en Flandre, basée sur les données ouvertes de De Lijn avec votre propre clé API gratuite.
+
+* Onglet Arrêts avec vos arrêts et lignes enregistrés, chacun avec ses prochains départs, actualisés en direct toutes les 30 secondes
+* Horaires en direct d'après la position du véhicule, avec son retard ou son avance, complétés par l'horaire théorique ; les courses supprimées sont barrées
+* Badges de ligne aux couleurs de De Lijn
+* Pages d'arrêt avec les 30 prochains départs, les lignes qui y passent et les perturbations du jour, et l'horaire complet pour aujourd'hui ou les six jours suivants
+* Pages de course avec chaque arrêt et les horaires en direct, et un bouton Partager pour un départ
+* Pages de ligne avec les deux sens arrêt par arrêt et la position des prochains véhicules
+* Bus et trams en direct sur les cartes, avec leur taux d'occupation quand De Lijn l'indique (nécessite la clé GTFS Realtime gratuite de De Lijn)
+* Planificateur d'itinéraire calculé par Transitous avec tous les opérateurs belges, trains compris ; chaque trajet à pied peut être transmis à MapsCtrl ou une autre application de cartes
+* Guidage de trajet avec une notification indiquant quand partir, quand votre bus arrive et quand descendre (une Live Update sous Android 16 et plus récent)
+* Alertes « Votre bus part dans X minutes » qui suivent l'horaire en direct, et alertes de perturbation facultatives pour vos arrêts et lignes enregistrés
+* Rentrer / Aller au travail en un appui, aussi en raccourcis d'application, un tableau des départs de tous les bus près de vous, et des filtres de ligne par arrêt
+* Recherche d'arrêts, de lignes, de communes et (si vous l'activez) d'adresses et de lieux ; avec Transitous activé, aussi les gares SNCB/NMBS et les arrêts STIB/MIVB et TEC avec leurs départs
+* Arrêts à proximité en liste ou sur une carte OpenStreetMap
+* Messages de perturbation en anglais, néerlandais, français ou allemand
+* Export et import de vos arrêts, lignes, Domicile et Travail et réglages (jamais vos clés API ni votre code PIN)
+* Arrêts, lignes, lieux et itinéraires récents enregistrés chiffrés sur le téléphone
+* Verrouillage avec son propre code PIN et empreinte digitale, Masquer dans les captures d'écran et Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+Autorisations : Internet, état du réseau, position (seulement application ouverte, pour les arrêts proches et les itinéraires), notifications, service de premier plan (guidage), lancement au démarrage et maintien éveillé (perturbations), Live Updates, biométrie (empreinte) et masquage des fenêtres flottantes sur l'écran du code PIN. Pas de position en arrière-plan, d'appareil photo, de micro, de contacts ni de stockage. Nécessite une clé API De Lijn gratuite, et Android 15 ou plus récent sur un téléphone ARM 64 bits. Application non officielle, ni créée ni approuvée par De Lijn.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google). Les arrêts à proximité utilisent le service de localisation d'Android.
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte, et aucun serveur propre. LijnCtrl ne se connecte qu'à l'API de De Lijn (api.delijn.be) avec votre propre clé, à OpenStreetMap pour les tuiles de carte, et à Transitous (api.transitous.org) pour les itinéraires, la recherche d'adresses et les départs des autres opérateurs, seulement si vous l'activez.
+
+Open source et développé en public : LijnCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

@@ -1,0 +1,27 @@
+Une application Contacts privée et hors ligne qui affiche, recherche, ajoute et modifie les contacts de votre téléphone et de vos comptes (le téléphone lui-même, DAVx⁵, Exchange et d'autres), importe et exporte des fichiers .vcf, et fournit aux autres applications les sélecteurs de contacts qu'elles attendent. Elle ne garde aucune copie de vos contacts. Fonctionne entièrement hors ligne.
+
+* Contacts privés : un onglet Privé pour les contacts qui restent dans ContactCtrl, chiffrés sur le téléphone, où aucune autre application ne peut les lire
+* Recherche rapide par nom, surnom, numéro de téléphone (n'importe quelle partie, avec ou sans indicatif) et adresse e-mail, sans tenir compte des accents
+* Liste alphabétique avec vos favoris en haut, et choix de l'ordre des noms et du tri
+* Fiche de contact avec appel, message et e-mail en un appui ; appui long sur n'importe quel élément pour le copier
+* Ajout et modification des noms, numéros, e-mails, adresses, entreprise, dates, sites web, identifiants de messagerie, relations, notes et photo
+* Sûr avec tous les comptes : seul ce qui a changé est écrit, et les contacts de messageries comme WhatsApp ou Signal sont affichés mais jamais modifiés
+* Choix de l'emplacement des nouveaux contacts : ce téléphone uniquement, ou un compte synchronisé comme DAVx⁵
+* Étiquettes et filtre par compte ; les étiquettes sont les groupes de contacts d'Android, elles se synchronisent donc avec les comptes qui les prennent en charge
+* Rappels d'anniversaire à l'heure de votre choix (sans nom sur l'écran de verrouillage)
+* Sauvegarde programmée de tous les contacts dans un fichier .vcf, dans un dossier de votre choix, chaque jour ou chaque semaine
+* Import et export de fichiers .vcf (vCard 2.1, 3.0 et 4.0, photos comprises), et import depuis la carte SIM
+* Recherche et fusion des doublons, comme Android lie les contacts, sans rien supprimer et avec Annuler
+* Favoris, sonnerie par contact, partage en fichier .vcf, contact en code QR, et sélection de plusieurs contacts à la fois
+* Fonctionne avec les autres applications : « ajouter aux contacts », « modifier le contact » et les sélecteurs de contacts, numéros, e-mails et adresses
+* Export et import des réglages de l'application (jamais les contacts ni le code PIN)
+* Verrouillage avec son propre code PIN et empreinte digitale, et Masquer dans les captures d'écran / Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+Autorisations : contacts (lecture et modification), téléphone (appeler depuis une fiche), notifications et lancement au démarrage (rappels d'anniversaire), biométrie (uniquement pour le déverrouillage par empreinte) et masquage des fenêtres flottantes d'autres applications sur l'écran du code PIN. Aucune autorisation Internet. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte. ContactCtrl n'a aucune autorisation d'accès à Internet et ne se connecte donc jamais à rien.
+
+Open source et développé en public : ContactCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

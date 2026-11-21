@@ -1,0 +1,29 @@
+Hält alles über deine Fahrzeuge fest: Sprit und Verbrauch, Mischung, Wartungen und wann die nächste fällig ist, Teile, Mods, Temperaturmessungen und Dokumente. Zuerst für 2-Takt-Roller gemacht, funktioniert aber für jedes Fahrzeug. Funktioniert komplett offline.
+
+* Garage mit jedem Fahrzeug, jedes mit eigenem Dashboard: Kilometerstand, nächste Wartung, Verbrauch, Kosten pro km, letzte Temperatur und Schnell-Hinzufügen-Buttons
+* Tankbuch mit Verbrauch nur zwischen vollen Tanks gemessen, Kosten pro km, Ausgaben pro Monat und Jahr, und Verbrauchsdiagramme pro Fahrzeug und nebeneinander
+* Mischungsrechner für die Zapfsäule, der Verhältnis und Öl jedes Fahrzeugs speichert
+* Wartung mit eigenen Intervallen nach km und/oder Zeit, Wartungseinträge mit Teilen, Kosten und Fotos, und eine Liste OK / bald / überfällig
+* Erinnerungen als lokale Benachrichtigungen für Wartung (nach Datum und nach km) und ablaufende Dokumente
+* Teilelager mit einem Bestand, der den verwendeten Teilen folgt, und einer Warnung bei niedrigem Bestand
+* Mod-Logbuch mit Vorher-Nachher-Fotos, und ein Datenblatt pro Fahrzeug, in dem jeder Wert von dir stammt, mit seiner Quelle
+* Temperatur-Logbuch mit Bedingungen und Setup, einem Diagramm und Min/Mittel/Max pro Setup
+* Bedüsungs-Logbuch für Vergasermotoren, mit Wetter und Kerzenbild pro Einstellung
+* Reifen-Logbuch mit Druck- und Profilkontrollen, und km und Alter der montierten Reifen
+* Checklisten vor der Fahrt pro Fahrzeug, mit Datum gespeichert
+* Kilometerstand-Verlauf und Fahrten (kein GPS), Dokumente mit Ablaufdatum und Fotos, und Kosten pro Fahrzeug, Kategorie und Jahr
+* Jahresbericht als PDF, auf deinem Handy erstellt
+* Backup in eine Datei mit allen Fotos, optional mit Passwort verschlüsselt, geplante lokale Backups und CSV-Export
+* Deine Logbücher und Fotos verschlüsselt auf dem Handy gespeichert
+* App-Verknüpfungen: Tanken hinzufügen, Mischungsrechner, Temperatur hinzufügen
+* Einheiten nach deiner Wahl: km oder Meilen, Liter oder Gallonen, °C oder °F, und deine Währung
+* App-Sperre mit eigener PIN und Fingerabdruck sowie In Screenshots ausblenden / In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+Berechtigungen: Benachrichtigungen (Erinnerungen), beim Start ausführen (die Erinnerungsprüfung nach einem Neustart neu setzen), Biometrie (nur zum Entsperren per Fingerabdruck) und schwebende Fenster anderer Apps über dem PIN-Bildschirm ausblenden. Keine Berechtigung für Internet, Kamera oder Speicher: Fotos kommen über die Fotoauswahl von Android und deine Kamera-App. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. RideCtrl hat überhaupt keine Internetberechtigung und verbindet sich daher nie mit irgendetwas.
+
+Open Source und öffentlich gebaut: RideCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

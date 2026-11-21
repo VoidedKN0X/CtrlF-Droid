@@ -1,0 +1,25 @@
+Ein Rechner, der den deines Handys ersetzt, mit exakter Dezimalrechnung, wissenschaftlicher Tastatur, Verlauf, einem Einheitenumrechner und Werkzeugen für alltägliche Ladenrechnungen: MwSt., Rabatte, Margen, Ratenzahlungen und Prozente. Funktioniert komplett offline.
+
+* Exakte Dezimalrechnung: 0,1 + 0,2 ist 0,3, und Geldrechnungen bekommen nie Rundungsfehler
+* Live-Ergebnis beim Tippen, richtige Rechenreihenfolge und Multiplikation ohne Zeichen (2π, 3(4+1))
+* Prozente wie im Laden: 200 + 21% ist 242, 200 − 10% ist 180
+* Wissenschaftliche Tasten, eingeklappt, bis du sie brauchst
+* Verlauf fertiger Rechnungen, verschlüsselt auf dem Handy gespeichert, mit Notizen und CSV-Export
+* Bearbeiten mit dem Cursor an jeder Stelle der Rechnung
+* Speichertasten und benannte Werte, die du in späteren Rechnungen nutzt
+* „Berechnen“ in anderen Apps: markiere eine Rechnung in einer beliebigen App und kopiere das Ergebnis oder setze es an ihre Stelle
+* Einheitenumrechner mit 13 Kategorien, darunter Daten, Druck, Leistung und Verbrauch
+* Arbeitswerkzeuge: MwSt., Rabatte, Marge und Aufschlag, Ratenzahlungen mit Zinsen, Prozente, Trinkgeld und Aufteilen, Datumsdifferenz, ein Tilgungsplan und Währungsumrechnung mit einem Kurs, den du eingibst
+* Programmierermodus: 64-Bit-Ganzzahlen in Hex, Dezimal, Oktal und Binär
+* Zahlen nach deiner Wahl: Dezimalkomma oder -punkt, Tausendertrennung und deine Währung
+* Export und Import deiner Einstellungen (nie Verlauf, Speicher oder App-Sperre)
+* App-Sperre mit eigener PIN und Fingerabdruck sowie In Screenshots ausblenden / In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+Berechtigungen: Biometrie (nur zum Entsperren per Fingerabdruck) und schwebende Fenster anderer Apps über dem PIN-Bildschirm ausblenden. Keine Internetberechtigung. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. SumCtrl hat überhaupt keine Internetberechtigung und verbindet sich daher nie mit irgendetwas.
+
+Open Source und öffentlich gebaut: SumCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

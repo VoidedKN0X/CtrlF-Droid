@@ -1,18 +1,24 @@
-Leg gedachten, links en to-do's vast op je zelfgehoste Memos-server, alsof je naar jezelf tweet.
+Een app voor zelfgehoste Memos-servers: noteer gedachten, links en to-do's alsof je naar jezelf tweet.
 
-* Tijdlijn met vastgezette memo's eerst, en omlaag trekken om te synchroniseren
-* Werkt offline: wijzigingen synchroniseren zodra je server bereikbaar is, zonder iets te verliezen
-* Synchroniseren op de achtergrond volgens een schema, optioneel alleen via wifi of tijdens het laden
-* Gebruik zonder server: een modus alleen op het toestel die je later naar een serveraccount kunt overzetten
-* Editor met opmaak, taken, tags, afbeeldingen, de camera, bijlagen en locatie
-* Markdown zoals Memos het toont, met aantikbare taken en #tags
-* Concepten of automatisch opslaan, vastzetten, delen, archiveren en verwijderen
-* Tags met een heatmap, een tag overal hernoemen of verwijderen, offline zoeken, Verkennen, archief en bijlagen
-* Delen met MemoCtrl, een snelkoppeling Nieuwe memo, en widgets voor Memo's en Herinnering
-* App-vergrendeling met eigen pincode en optioneel ontgrendelen met vingerafdruk
-* Clientcertificaten (mutual TLS), meerdere servers en accounts
+* Tijdlijn van je memo's, vastgezette eerst, met omlaag trekken om te synchroniseren
+* Werkt offline: memo's worden op de telefoon bewaard en wijzigingen synchroniseren zodra je server bereikbaar is, zonder iets te verliezen als beide kanten iets wijzigden
+* Synchroniseren op de achtergrond volgens een schema naar keuze (of uit), optioneel alleen op wifi of tijdens het opladen
+* Gebruiken zonder server: een modus alleen op de telefoon, en verplaats je memo's naar een serveraccount zodra je er een toevoegt
+* Editor met opmaak, taken, tags, foto's, de camera, bijlagen, een locatie, spraakmemo's en wie de memo kan zien
+* Markdown zoals Memos het toont, met aantikbare taken en #tags, en concepten of automatisch opslaan
+* Memo's vastzetten, bewerken, delen, kopiëren, archiveren en verwijderen
+* Tags met een heatmap en statistieken; een tag hernoemen of verwijderen in alle memo's
+* Verken wat anderen deelden op je server, met reacties en emoji-reacties, gekoppelde memo's en live updates (Memos 0.27 of nieuwer)
+* Linkvoorbeelden opgezocht door je server, zodat je telefoon die websites nooit contacteert (Memos 0.29 of nieuwer)
+* Zoeken dat offline werkt, een kalender met memo's per dag, en Plaatsen met memo's op een kaart (kaartbeelden pas nadat je ze aanzet)
+* Bewaarde weergaven: je Memos-snelkoppelingen (Memos 0.27 of nieuwer)
+* Memo's exporteren en importeren als ZIP-bestand in het eigen formaat van Memos, en de instellingen van de app in een bestand (nooit een login, token of pincode)
+* Pagina's voor archief en bijlagen, Delen naar MemoCtrl vanuit elke app en een app-snelkoppeling Nieuwe memo
+* Aanmelden met je wachtwoord (nooit bewaard) of een toegangstoken, clientcertificaten, en meerdere servers en accounts
+* App-vergrendeling met eigen pincode en vingerafdruk, Verbergen in screenshots en Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Werkt met Memos 0.21 of 0.27 tot 0.31, of zonder server. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+MemoCtrl praat alleen met je eigen Memos-server, plus openstreetmap.org voor de kaart in Plaatsen als je die aanzet. Je locatie wordt alleen gelezen als je bij een memo op Huidige locatie gebruiken tikt. Vereist Memos 0.21 of 0.27 tot 0.31 (of geen server), en Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 

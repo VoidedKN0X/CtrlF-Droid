@@ -1,15 +1,20 @@
-Beheer je OpenWrt-router vanaf je telefoon: een snel alternatief voor LuCI, gemaakt voor aanraking, via dezelfde ubus-API die LuCI gebruikt.
+Een snel alternatief voor LuCI, gemaakt voor aanraking, voor wat je op een telefoon doet. Zie wie er verbonden is, bekijk de bandbreedte, zet wifi en het gastnetwerk aan of uit, beheer DHCP-leases en port forwards, en herstart. Hij praat met dezelfde ubus-API die LuCI gebruikt.
 
-* Overzicht met live WAN-doorvoer, CPU, geheugen, opslag, WAN- en IPv6-status, wifi-radio's en een lijst van wat aandacht vraagt
-* Elk toestel op je netwerk met fabrikant, verbinding, signaal en lease, en acties: vaste lease, loskoppelen van wifi, internet blokkeren, Wake-on-LAN, notities
-* Wifi en gastenwifi, DHCP en vaste leases, port forwards en interfaces
-* Diensten, pakketupdates (apk of opkg), het systeemlogboek, back-ups van de configuratie en herstarten
-* Elke riskante wijziging toegepast met de rollback van OpenWrt: als een wijziging je buitensluit, maakt de router ze zelf ongedaan
-* Meldingen als de router of WAN uitvalt of terugkomt, bij nieuwe toestellen en pakketupdates, gewekt door je zelfgehoste ntfy
-* Startschermwidget, een snelle-instellingentegel voor gastenwifi en app-snelkoppelingen
-* Meerdere routers, een aparte login met zo weinig mogelijk rechten (zie de README), alleen-lezenmodus, app-vergrendeling met eigen pincode en optioneel vingerafdruk, certificaat-pinning en bescherming tegen screenshots
+* Overzicht: model, OpenWrt-versie, uptime, belasting, CPU, geheugen, temperatuur en opslag, WAN-status en publiek IP-adres (gelezen van de router zelf), een live grafiek van de WAN-doorvoer, wifi-radio's en een lijst met aandachtspunten
+* Clients: elk toestel op je netwerk met fabrikant (uit een lijst in de app), verbindingstype, signaal en vervaltijd van de lease, en per toestel de signaalgeschiedenis en een bandbreedtegrafiek
+* Netwerk: wifinetwerken en een schakelaar voor het gastnetwerk, DHCP-leases, vaste leases en DHCP-opties, port forwards, interfaces, de firewall, en lokale hostnamen
+* Als je router ze heeft: Tailscale (met de schakelaar voor de exit node), WireGuard-peers, dynamische DNS en de status van multi-WAN
+* Systeem: services, pakketupdates (apk of opkg), een firmwarecontrole (WrtCtrl installeert nooit firmware), het systeemlog, herstarten en configuratieback-ups
+* Wijzigingen waarmee je jezelf kunt buitensluiten (wifi, DHCP, firewall) worden toegepast met de rollback van OpenWrt, zodat de router de oude instellingen terugzet als WrtCtrl hem daarna niet bereikt
+* Meldingen: router onbereikbaar, WAN uit of weer aan, een nieuw toestel en een dagelijks overzicht van pakketupdates, van controles op de achtergrond, meteen gewekt door je eigen ntfy
+* App-snelkoppelingen: Clients, Gastwifi, Herstarten
+* Meerdere routers, zoals een hoofdrouter en een access point
+* De instellingen van de app en je routerlijst exporteren en importeren (nooit wachtwoorden)
+* Bijnamen en notities van toestellen versleuteld bewaard op de telefoon
+* App-vergrendeling met eigen pincode en vingerafdruk, een alleen-lezenmodus per router, certificaat-pinning, Verbergen in screenshots en Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Vereist OpenWrt met LuCI (uhttpd, rpcd en luci-base), en Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan het OpenWrt-project.
+WrtCtrl maakt alleen verbinding met je eigen OpenWrt-routers. Vereist OpenWrt met de ubus-API van LuCI, en Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 

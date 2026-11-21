@@ -1,0 +1,26 @@
+Pilote les intercoms moto Cardo Packtalk, Freecom X et Spirit en Bluetooth, en remplacement privé de l'application Cardo Connect. Pas de compte Cardo, et rien ne vous concernant n'est envoyé nulle part.
+
+* Connexion en Bluetooth LE, avec le Bluetooth classique en secours ; TalkCtrl mémorise votre unité et se reconnecte
+* Infos de l'unité : batterie et charge, version du firmware, nom (à renommer) et numéro de série (affiché uniquement sur le téléphone)
+* Alerte facultative de batterie faible pendant la connexion
+* Volumes du haut-parleur, de l'intercom, de la musique, du téléphone et de la FM, et réglages du son : volume automatique, profils audio, partage de musique
+* Messages vocaux et leur langue, commandes vocales, et sensibilité VOX et noise gate du micro
+* Radio FM : syntonisation, recherche, balayage, réglage automatique, six présélections avec vos propres noms de stations, région et RDS
+* Intercom : groupes mesh, canaux d'intercom Bluetooth A/B/C, et numérotation rapide
+* Mode conduite avec de gros boutons utilisables avec des gants, et écran maintenu allumé
+* Profils (Solo, Duo, Groupe) à changer en un appui, à exporter et importer
+* Fichier de réglages et export de diagnostic (sans le nom, le numéro de série ni l'adresse de votre unité)
+* Réinitialisation d'usine, avec confirmation
+* Mise à jour du firmware depuis le serveur de mise à jour de Cardo ou depuis un fichier que vous chargez, avec progression, Abandonner et reprise ; uniquement un firmware plus récent, avec au moins 50 % de batterie
+* Verrouillage avec son propre code PIN et empreinte digitale, et Masquer dans les captures d'écran / Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+Pas encore testé sur une vraie unité Cardo, et le transfert du firmware en particulier n'est pas testé. Les réglages qui n'ont pas pu être confirmés sont grisés avec À confirmer sur votre unité. Signalez ce qui fonctionne sur la vôtre.
+
+Autorisations : appareils à proximité (recherche Bluetooth, marquée jamais pour la localisation, et connexion), Internet (seulement la vérification et le téléchargement du firmware, quand vous les touchez), service de premier plan et notifications (mises à jour du firmware et alerte de batterie), biométrie (uniquement pour l'empreinte) et masquage des fenêtres flottantes sur l'écran du code PIN. Nécessite une unité Cardo avec le protocole récent, et Android 15 ou plus récent sur un téléphone ARM 64 bits avec Bluetooth LE. Application non officielle, non créée par Cardo.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte. TalkCtrl ne va en ligne que quand vous touchez Rechercher une mise à jour ou Télécharger, et uniquement vers le serveur de mise à jour public de Cardo, avec seulement le nom du modèle.
+
+Open source et développé en public : TalkCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

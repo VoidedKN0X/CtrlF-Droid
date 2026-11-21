@@ -1,0 +1,27 @@
+Ersetzt Canon Camera Connect für das, was du über WLAN machst, und kann dasselbe über ein USB-Kabel, ohne Canon-Konto und ohne Cloud. Die App spricht direkt mit der Kamera über PTP, das Standardprotokoll zur Bildübertragung, im eigenen WLAN der Kamera oder in deinem Heim-WLAN.
+
+* Verbinden über WLAN (Netzwerk durchsuchen, Zugangspunkt der Kamera oder ihre IP-Adresse) oder über ein USB-Kabel
+* Kartenbrowser mit Vorschaubildern, neueste zuerst, mit Filtern für JPEG, RAW und heute aufgenommen
+* JPEG und RAW (CR2, CR3) herunterladen, eine Datei oder einen Stapel, mit Fortsetzen nach Verbindungsabbruch, und automatischer Download beim Fotografieren
+* Von der Karte löschen nach Bestätigung
+* In LumenCtrl öffnen, um mit einem Tipp herunterzuladen und zu bearbeiten
+* Fernauslöser mit Fokussieren und Auslösen und Selbstauslöser, und eine Bluetooth-Fernbedienung für Fokussieren und Auslösen (muss auf deiner Kamera noch bestätigt werden)
+* Live-View mit Av, Tv, ISO und Belichtungskorrektur, Raster, Histogramm und Lupe
+* Weißabgleich, Betriebsart, AF-Modus und Bildstil, Video starten und stoppen, und ein Bulb-Timer
+* Intervallometer, auch bei ausgeschaltetem Bildschirm
+* Belichtungsreihen und Focus Stacking, bei Kameras, die das unterstützen
+* Heruntergeladene JPEGs mit der Position des Handys versehen (aus, bis du es einschaltest)
+* Firmware-Übertragung einer .FIR-Datei, die du selbst bei Canon heruntergeladen hast, mit Sicherheitsprüfungen
+* Export und Import der Einstellungen
+* App-Sperre mit eigener PIN und Fingerabdruck sowie In Screenshots ausblenden / In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+Noch nicht mit einer echten Canon-Kamera getestet: der Protokollcode folgt dem, was Canon Camera Connect sendet, und wurde mit einer simulierten Kamera getestet. Bitte melde, was mit deiner funktioniert.
+
+Berechtigungen: Internet und Netzwerkstatus (nur zur Kamera in deinem lokalen Netzwerk), WLAN-Multicast (um die Kamera zu finden), ein Vordergrunddienst und Benachrichtigungen (Intervallometer), Bluetooth (optional, nur für die Bluetooth-Fernbedienung), Standort (optional, nur für Geotags), Biometrie (nur für den Fingerabdruck) und schwebende Fenster über dem PIN-Bildschirm ausblenden. Benötigt eine Canon-Kamera mit Fernsteuerung über WLAN oder über USB mit EOS Utility und Android 15 oder neuer auf einem 64-Bit-ARM-Handy. Inoffizielle App, nicht von Canon.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. ShutterCtrl verbindet sich nur mit Adressen in deinem lokalen Netzwerk und kontaktiert Canon nie.
+
+Open Source und öffentlich gebaut: ShutterCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

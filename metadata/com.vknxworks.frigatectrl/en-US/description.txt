@@ -1,18 +1,23 @@
-Watch and review your self-hosted Frigate NVR cameras.
+An app for Frigate NVR: watch your cameras live, scrub through recordings on a precise timeline, and control PTZ cameras.
 
-* Camera grid with live snapshots, camera groups and new-alert badges
-* Live view about one second behind, with sound, zoom and picture-in-picture
-* Two-way talk on cameras with a speaker
-* PTZ controls: joystick, zoom, focus and presets
-* History with a precise pinch-to-zoom timeline of recordings, motion and alerts
-* Events list: swipe to mark reviewed, filter by unreviewed or alerts
-* Save or share clips of any event or time range, and server exports (real time or time-lapse)
-* Alert notifications per camera and object, from background checks or instant push through your own ntfy server
-* Camera switches: on/off, detection, recording, snapshots, audio detection, notifications
-* System health: CPU, GPU, memory, detectors, camera FPS and storage
-* App lock with PIN and fingerprint, optional hiding from screenshots and recents, and self-signed certificates pinned by fingerprint
+* Camera grid with live snapshots, camera-group filters and a badge for new alerts
+* Live view about one second behind, with sound, zoom and picture-in-picture, a live wall of all cameras, and Birdseye when Frigate restreams it
+* Two-way talk on cameras with a speaker, and PTZ controls with joystick, zoom, focus and presets
+* History with a precise timeline you can pinch to zoom, showing recordings, motion and alerts, with preview pictures that follow your finger
+* Explore every tracked object, filtered by camera, object and time, and searched by description when your server has semantic search on
+* Events list: swipe to mark reviewed, mark all, filter by unreviewed or alerts
+* Save or share clips of any event or time range, and server exports (real time or time-lapse) with their progress, saved to your gallery when ready
+* Alert notifications with the snapshot, camera, objects and time, with Mark reviewed and Snooze camera buttons; background checks and optional instant push through your own ntfy server
+* Notification filters per camera and object, quiet hours and a test notification
+* Camera switches: camera on/off, detection, recording, snapshots, audio detection and notifications
+* Frigate 0.18: switch the server's profile and run a motion search over part of a camera's picture
+* System health: CPU, GPU, memory, detector speed, camera FPS and disk usage
+* Back up and restore settings to a file (never the server address, a login or the PIN)
+* App lock with its own PIN and fingerprint, your login encrypted while locked, Hide in screenshots and Hide in recent apps
+* Self-signed certificates pinned after you confirm the fingerprint once
+* English and Dutch, following your phone's language
 
-Needs Frigate 0.14 or newer (go2rtc for live video), and Android 15 or newer on a 64-bit ARM phone. Unofficial app, not affiliated with the Frigate project.
+FrigateCtrl only talks to your own Frigate server, and for two-way talk only the STUN/TURN servers in your go2rtc config. Crash and live view reports stay on your phone. Needs Frigate 0.14 or newer (go2rtc for live video), and Android 15 or newer on a 64-bit ARM phone.
 
 Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 

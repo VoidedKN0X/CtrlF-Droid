@@ -1,18 +1,23 @@
-Bekijk en controleer je zelfgehoste Frigate NVR-camera's.
+Een app voor Frigate NVR: bekijk je camera's live, scrol door opnames op een nauwkeurige tijdlijn, en bedien PTZ-camera's.
 
-* Cameraraster met live snapshots, cameragroepen en badges voor nieuwe waarschuwingen
-* Live beeld met ongeveer één seconde vertraging, met geluid, zoom en beeld-in-beeld
-* Tweerichtingsgesprek op camera's met een luidspreker
-* PTZ-bediening: joystick, zoom, scherpstelling en voorinstellingen
-* Geschiedenis met een nauwkeurige tijdlijn met knijpzoom voor opnames, beweging en waarschuwingen
-* Lijst met gebeurtenissen: veeg om als bekeken te markeren, filter op niet bekeken of waarschuwingen
-* Clips van elke gebeurtenis of elk tijdvak bewaren of delen, en exports op de server (in echte tijd of time-lapse)
-* Waarschuwingsmeldingen per camera en object, van controles op de achtergrond of directe push via je eigen ntfy-server
-* Cameraschakelaars: aan/uit, detectie, opnemen, snapshots, geluidsdetectie, meldingen
-* Systeemstatus: CPU, GPU, geheugen, detectors, FPS per camera en opslag
-* App-vergrendeling met pincode en vingerafdruk, optioneel verbergen in screenshots en recente apps, en zelfondertekende certificaten vastgepind op vingerafdruk
+* Cameraraster met live snapshots, filters per cameragroep en een badge voor nieuwe alerts
+* Live beeld met ongeveer één seconde vertraging, met geluid, zoom en beeld-in-beeld, een live wand met alle camera's, en Birdseye als Frigate het doorstuurt
+* Tweerichtingsgesprek op camera's met een luidspreker, en PTZ-bediening met joystick, zoom, scherpstelling en voorinstellingen
+* Geschiedenis met een nauwkeurige tijdlijn waarop je kunt inzoomen, met opnames, beweging en alerts, en voorbeeldbeelden die je vinger volgen
+* Verken elk gevolgd object, gefilterd op camera, object en tijd, en zoek op beschrijving als je server semantisch zoeken aan heeft
+* Lijst met gebeurtenissen: swipe om als bekeken te markeren, alles markeren, filteren op niet bekeken of alerts
+* Clips van elke gebeurtenis of periode bewaren of delen, en exports op de server (in echte tijd of als timelapse) met hun voortgang, in je galerij bewaard als ze klaar zijn
+* Meldingen van alerts met de snapshot, camera, objecten en tijd, met knoppen Bekeken en Camera snoozen; controles op de achtergrond en optionele directe push via je eigen ntfy-server
+* Meldingsfilters per camera en object, stille uren en een testmelding
+* Cameraschakelaars: camera aan/uit, detectie, opname, snapshots, audiodetectie en meldingen
+* Frigate 0.18: het profiel van de server wisselen en zoeken naar beweging in een deel van het camerabeeld
+* Systeemstatus: CPU, GPU, geheugen, detectorsnelheid, FPS per camera en schijfgebruik
+* Back-up en herstel van de instellingen in een bestand (nooit het serveradres, een login of de pincode)
+* App-vergrendeling met eigen pincode en vingerafdruk, je login versleuteld zolang de app vergrendeld is, Verbergen in screenshots en Verbergen in recente apps
+* Zelfondertekende certificaten vastgezet nadat je de vingerafdruk één keer bevestigt
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Vereist Frigate 0.14 of nieuwer (go2rtc voor live beeld), en Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan het Frigate-project.
+FrigateCtrl praat alleen met je eigen Frigate-server, en voor tweerichtingsgesprekken alleen met de STUN/TURN-servers uit je go2rtc-configuratie. Crashrapporten en rapporten over het live beeld blijven op je telefoon. Vereist Frigate 0.14 of nieuwer (go2rtc voor live video), en Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 

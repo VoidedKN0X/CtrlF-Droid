@@ -1,18 +1,30 @@
-Een galerij voor de foto's en video's op je telefoon, waar ze al staan. Geen cloud, geen account en geen AI-dienst; privéfoto's gaan in een versleutelde kluis, en wat je verwijdert is definitief weg.
+Een privé, offline galerij die de galerij-app van je telefoonfabrikant vervangt. Hij toont de foto's en video's op je telefoon op de plek waar ze al staan. Geen cloud, geen account en geen AI-dienst, en niets wordt ergens geüpload of gescand. Privéfoto's gaan in een versleutelde kluis, en wat je verwijdert is voorgoed weg. Werkt volledig offline.
 
-* Foto's gegroepeerd per dag, Op deze dag, albums voor elke map, Favorieten en Video's
-* Weergave met zoom (scherper naarmate je inzoomt op grote foto's), Ultra HDR, video afspelen en diavoorstellingen
-* Info met camera, lens, belichting en locatie; zoeken op naam, map of datum
-* Delen zonder je locatie (standaard aan)
-* Dubbels zoeken, waarbij de beste foto bewaard blijft
-* Versleutelde kluis (AES-256-GCM, sleutel in de beveiligde hardware van de telefoon), optioneel achter je pincode
-* Verwijderen is verwijderen: geen prullenbak
-* Bewerken in LumenCtrl of elke andere editor
+* Tabblad Foto's, nieuwste eerst en gegroepeerd per dag, met 2 tot 6 kolommen en snel scrollen door de jaren
+* Op deze dag: foto's en video's van deze datum in vorige jaren
+* Tabblad Albums met elke map, plus Favorieten, Video's, de Kluis, Dubbels en Opslag; mappen bovenaan vastzetten of verbergen
+* Opslagpagina: hoeveel ruimte foto's, video's, de kluis, elke map en elk bestandstype innemen, en de grootste bestanden
+* Viewer met zoom (foto's tot 200 MP worden scherper terwijl je inzoomt) en Ultra HDR-foto's in HDR op HDR-schermen
+* Video's afspelen met afspeelsnelheid en beeld per beeld, en geanimeerde GIF, WebP, AVIF en HEIF
+* Foto's en video's verplaatsen, kopiëren en hernoemen via de eigen bevestiging van Android (geen toegang tot "alle bestanden")
+* Info met datum, grootte, camera, lens, belichting en de locatie van de foto (alleen op de telefoon getoond)
+* Zoeken op bestandsnaam, map of datum ("juni 2024")
+* Meerdere selecteren om te delen, als favoriet te markeren, te verwijderen of naar de kluis te verplaatsen
+* Opent foto's en video's vanuit andere apps, en werkt als fotokiezer als een app om foto's vraagt
+* Bewerken in LumenCtrl als die geïnstalleerd is, anders in een editor naar keuze
+* Instellen als achtergrond of contactfoto, en diavoorstellingen van elk album
+* Dubbele foto's vinden die bijna identiek zijn, uitgezocht op de telefoon
+* Versleutelde kluis: foto's en video's verplaatst naar de eigen opslag van GalleryCtrl, versleuteld met AES-256-GCM
+* Verwijderen is verwijderen: geen prullenbak, en Android vraagt je elke verwijdering te bevestigen
+* Beperkte toegang: geef alleen toegang tot de foto's die je kiest
+* Back-up en herstel van de instellingen in een bestand (geen pincode, sleutels, kluis of foto's)
+* App-vergrendeling met eigen pincode en vingerafdruk, en Verbergen in screenshots / Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Rechten: foto's en video's (alle, of alleen degene die jij kiest), medialocatie (alleen op de telefoon getoond, en verwijderd uit gedeelde kopieën), biometrie (app-vergrendeling). Geen internet en geen toegang tot "alle bestanden". Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+Toestemmingen: foto's en video's (alle, of alleen degene die je kiest), fotolocaties (alleen getoond in Info), biometrie (alleen voor ontgrendelen met vingerafdruk) en zwevende vensters van andere apps verbergen boven het pincodescherm. Geen internettoestemming. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 
-Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. GalleryCtrl heeft helemaal geen internettoestemming.
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. GalleryCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met iets.
 
 Open source en openlijk gebouwd: GalleryCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

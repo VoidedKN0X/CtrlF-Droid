@@ -1,0 +1,27 @@
+Eine App für selbst gehostete Memos-Server: halte Gedanken, Links und To-dos fest, als würdest du dir selbst twittern.
+
+* Zeitleiste deiner Memos, angeheftete zuerst, mit Ziehen zum Synchronisieren
+* Funktioniert offline: Memos bleiben auf dem Handy, und Änderungen werden synchronisiert, sobald dein Server erreichbar ist, ohne etwas zu verlieren, wenn sich beide Seiten geändert haben
+* Synchronisation im Hintergrund nach einem Zeitplan deiner Wahl (oder aus), optional nur im WLAN oder beim Laden
+* Ohne Server nutzen: ein rein lokaler Modus, und deine Memos in ein Serverkonto verschieben, sobald du eins hinzufügst
+* Editor mit Formatierung, Aufgaben, Tags, Bildern, der Kamera, Dateianhängen, einem Standort, Sprachmemos und wer das Memo sehen kann
+* Markdown so, wie Memos es zeigt, mit antippbaren Aufgaben und #Tags, und Entwürfe oder automatisches Speichern
+* Memos anheften, bearbeiten, teilen, kopieren, archivieren und löschen
+* Tags mit Heatmap und Statistiken; einen Tag in allen Memos umbenennen oder löschen
+* Entdecke, was andere auf deinem Server geteilt haben, mit Kommentaren und Reaktionen, verknüpften Memos und Live-Updates (Memos 0.27 oder neuer)
+* Link-Vorschauen, die dein Server abruft, damit dein Handy diese Websites nie kontaktiert (Memos 0.29 oder neuer)
+* Suche, die offline funktioniert, ein Kalender mit Memos pro Tag, und Orte mit Memos auf einer Karte (Kartenbilder erst, wenn du sie einschaltest)
+* Gespeicherte Ansichten: deine Memos-Verknüpfungen (Memos 0.27 oder neuer)
+* Export und Import von Memos als ZIP-Datei im eigenen Exportformat von Memos, und der App-Einstellungen in eine Datei (nie Login, Token oder PIN)
+* Seiten für Archiv und Anhänge, An MemoCtrl teilen aus jeder App und eine App-Verknüpfung Neues Memo
+* Anmeldung mit deinem Passwort (nie gespeichert) oder einem Zugriffstoken, Client-Zertifikate, und mehrere Server und Konten
+* App-Sperre mit eigener PIN und Fingerabdruck, In Screenshots ausblenden und In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+MemoCtrl spricht nur mit deinem eigenen Memos-Server, dazu openstreetmap.org für die Karte in Orte, wenn du sie einschaltest. Dein Standort wird nur gelesen, wenn du bei einem Memo auf Aktuellen Standort verwenden tippst. Benötigt Memos 0.21 oder 0.27 bis 0.31 (oder keinen Server) und Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art.
+
+Open Source und öffentlich gebaut: MemoCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

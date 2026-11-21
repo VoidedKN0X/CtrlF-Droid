@@ -1,0 +1,27 @@
+Un client de messagerie Matrix dans l'esprit d'Element X, construit sur le même Matrix Rust SDK : le chiffrement et la vérification fonctionnent de la même manière.
+
+* Fonctionne avec matrix.org, d'autres serveurs publics ou votre propre serveur d'accueil
+* Connexion par OAuth, mot de passe, authentification unique ou code QR, et association d'un nouvel appareil par code QR
+* Chiffrement de bout en bout par défaut, avec vérification des appareils, sauvegarde des clés et un mode facultatif limité aux appareils vérifiés
+* Réponses, fils, réactions, modifications, sondages, messages vocaux, images, vidéos et fichiers
+* Stickers de votre propre pack et des packs des salons, et GIF depuis votre téléphone (pas de service de recherche de GIF)
+* Glisser pour répondre, toucher deux fois pour réagir, accusés de lecture, et la raison de l'échec d'un message avec nouvel essai
+* Accusés de lecture privés et un interrupteur pour les notifications de saisie
+* Positions sur une carte OpenStreetMap, y compris les positions en direct partagées par d'autres ; vous pouvez envoyer un endroit choisi sur la carte, et ChatCtrl ne lit jamais la position de votre téléphone (aucune autorisation de localisation)
+* Recherche dans les discussions, chiffrées comprises, et une page de médias et fichiers par discussion
+* Notifications push via ntfy, regroupées par discussion avec réponse et Marquer comme lu, avec une vérification en arrière-plan en secours
+* Appels vocaux et vidéo dans les discussions privées et les salons avec Element Call intégré à l'application, compatible avec Element X et Element Web
+* Espaces, création de salons, discussions privées, exploration des salons publics, membres et modération
+* Partage vers ChatCtrl depuis d'autres applications et transfert de messages
+* Aperçus de liens (récupérés par votre serveur d'accueil), brouillons et six styles de bulles
+* Liste des appareils avec renommage et déconnexion, et sauvegarde des réglages de l'application dans un fichier
+* Verrouillage avec son propre code PIN et empreinte digitale, Masquer dans les captures d'écran et Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone, et affichage sur deux volets sur tablettes et téléphones pliables
+
+ChatCtrl ne communique qu'avec votre serveur d'accueil, votre serveur ntfy si vous activez le push, le service d'appel de votre serveur pendant les appels, et le serveur de tuiles d'OpenStreetMap tant qu'une carte est ouverte. Nécessite un serveur avec Simplified Sliding Sync (Synapse 1.114 ou plus récent, Conduit, Conduwuit ou Tuwunel), et Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte.
+
+Open source et développé en public : ChatCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

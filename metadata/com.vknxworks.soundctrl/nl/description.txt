@@ -1,14 +1,23 @@
-Eén app voor JBL-koptelefoons, -oordopjes en -speakers, via Bluetooth, zonder Harman-account.
+Eén privé-app voor je JBL-koptelefoons, -oordopjes en -speakers, in plaats van JBL Headphones en JBL Portable. Hij vindt je JBL-toestellen via Bluetooth, toont hun batterij en firmware, en wijzigt hun instellingen. Geen account, geen JBL-cloud en geen analytics.
 
-* Batterij (oordopjes en hoesje), model en firmwareversie
-* Ruisbediening (ANC, Ambient, TalkThru), gebaren, automatisch uitschakelen, gesproken meldingen
-* Speakers: hernoemen, PartyBoost en Auracast, stereo, Zoeken
-* Firmware-updates voor ondersteunde speakers en koptelefoons, gecontroleerd met MD5 en door het toestel zelf
+* Je toestellen in één lijst, onthouden op deze telefoon met hun model, firmware en laatste batterijniveau, en Toestellen zoeken om JBL-toestellen in de buurt te vinden
+* Batterij: het niveau van de speaker, of van het linker- en rechteroordopje en de case als het toestel ze doorgeeft
+* Koptelefoons en oordopjes (modellen van 2024-2025): ruisbediening (uit, ruisonderdrukking, Ambient Aware, TalkThru), aanraakgebaren, automatisch uitschakelen en spraakmeldingen
+* Oudere koptelefoons: batterij, firmware en ruisonderdrukking aan/uit
+* Speakers: hernoemen, feedbacktonen, PartyBoost, Auracast aan/uit, stereokanaal, Zoeken, en geluid voor binnen/buiten op de BoomBox
+* Firmware-update van de openbare bestandsserver van Harman, gecontroleerd met de MD5; alleen nieuwere firmware, op een opgeladen toestel dat niets doet, met voortgang, Stoppen en hervatten
+* Eerlijk over wat ontbreekt: alles waarvan de exacte commando's voor jouw model niet vastgesteld konden worden, staat uit en is gemarkeerd als Moet nog bevestigd worden op je toestel; SoundCtrl stuurt nooit gegokte commando's
+* Protocollog (alleen in het geheugen) om te delen bij een bugmelding
+* Instellingen exporteren en importeren
+* App-vergrendeling met eigen pincode en vingerafdruk, en Verbergen in screenshots / Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Rechten: Bluetooth zoeken (niet gebruikt voor locatie) en verbinden, internet (alleen om updates te controleren en te downloaden van de openbare bestandsserver van Harman, waarbij alleen het product-id wordt verstuurd), een voorgronddienst en meldingen (tijdens een update), biometrie (app-vergrendeling). Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+Status: vroeg. SoundCtrl is nog niet getest op een echt JBL-toestel, en vooral het schrijven van firmware is niet getest. Laat weten wat werkt op jouw model.
+
+Toestemmingen: toestellen in de buurt (Bluetooth zoeken, gemarkeerd als nooit voor locatie, en verbinden), internet (alleen Controleren op update en het downloaden van firmware, als je erop tikt), een voorgronddienst en meldingen (alleen tijdens een firmware-update), biometrie (alleen voor ontgrendelen met vingerafdruk) en zwevende vensters van andere apps verbergen boven het pincodescherm. Vereist Bluetooth Low Energy, en Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet gemaakt door JBL of Harman.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 
-Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. SoundCtrl gaat alleen online als je op Controleren op update tikt of firmware downloadt, en dan alleen naar de openbare bestandsserver van Harman.
 
 Open source en openlijk gebouwd: SoundCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

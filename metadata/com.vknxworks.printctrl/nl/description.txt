@@ -1,21 +1,27 @@
-Je Bambu Lab-printers en filamentspoelen, vanaf je zelfgehoste Bambuddy- en Spoolman-servers.
+Een app voor zelfgehoste Bambuddy-servers (printbeheer voor Bambu Lab) en Spoolman-servers (filamentvoorraad). Hij praat alleen met je servers, nooit rechtstreeks met de printers. Bambuddy en Spoolman zijn elk optioneel.
 
-* Live printerstatus, voortgang en resterende tijd, met temperatuurgrafieken
-* Live camera met volledig scherm, zoom en foto's bewaren
-* Printbediening: pauzeren, hervatten, stoppen, snelheid, licht, ventilatoren, temperaturen, verplaatsen, filament, onderdelen overslaan
-* AMS-sleuven met filament en gekoppelde spoel, en AMS-drogen op units die kunnen drogen
-* Printermeldingen (HMS) met de uitleg van Bambu, en foutdetectie met Obico
-* Wachtrij, bestandsbibliotheek, projecten, slicen op de server en delen om te printen
-* Printarchief met timelapses, statistieken en kosten per maand
-* Spoelvoorraad (Spoolman of die van Bambuddy zelf) met wegen, scannen via QR en NFC en waarschuwingen bij lage voorraad
-* Voortgangsmelding (Live Update op Android 16), controle van de eerste laag en waarschuwingen via polling of ntfy
-* Startschermwidget en snelle-instellingentegel
-* Twee adressen per server (jij kiest welk gebruikt wordt), zelfondertekende certificaten die je vertrouwt op vingerafdruk, back-up van instellingen
-* App-vergrendeling met eigen pincode en vingerafdruk, en privé op het vergrendelscherm
+* Printers: status, voortgang, lagen, resterende tijd en eindtijd, live, met grafieken van de temperatuur van nozzle en bed
+* Live camera via de gedeelde stream van Bambuddy, met volledig scherm, zoom en een beeld bewaren
+* Bediening: pauzeren, hervatten, stoppen, snelheid, licht, ventilatoren, verwarming, home en jog, filament laden en lossen, onderdelen overslaan en "plaat leeg", met een bevestiging voor de riskante
+* AMS- en AMS lite-sleuven met kleur, materiaal, wat er nog over is en de gekoppelde spoel
+* AMS-drogen voor een AMS 2 Pro of AMS HT, nu of gepland, met een melding als het klaar is
+* Printerberichten (HMS) met de uitleg van Bambu, AI-foutdetectie van Obico, onderhoud, slimme stekker en bestanden op de SD-kaart
+* Printergeschiedenis: temperatuurgrafieken tot een week, AMS-vochtigheid, pressure advance-profielen en firmware-updates
+* Wachtrij: taken herschikken, plannen, starten en verwijderen, bibliotheekbestanden printen met plaat- en AMS-sleuftoewijzing, meerdere exemplaren tegelijk, slicen op de server, en een groot voorbeeld van de plaat
+* Bibliotheek, projecten, en een reviewwachtrij om wachtende bestanden goed te keuren of te verwerpen
+* Archief: doorzoekbare printgeschiedenis met timelapses, opnieuw printen, notities, tags, statistieken en kosten per maand; markeer een print als gelukt of mislukt met foto's van het resultaat
+* Links naar de modelbron (MakerWorld, Printables en andere) bij prints en bibliotheekbestanden
+* Spoelen uit Spoolman of de eigen voorraad van Bambuddy, met zoeken, live gewichten, waarschuwingen bij lage voorraad, wegen, verbruiksgeschiedenis, opzoeken in SpoolmanDB, en QR-labels en NFC-tags scannen
+* Meldingen: een voortgangsmelding tijdens het printen (een Live Update op Android 16), een beeld na de eerste laag, en waarschuwingen via controles op de achtergrond of meteen via ntfy
+* Twee adressen per server waartussen je zelf wisselt, en zelfondertekende certificaten per server vertrouwd op vingerafdruk
+* Back-up en herstel van instellingen en servers in een bestand (nooit API-sleutels of wachtwoorden)
+* Privé op het vergrendelscherm, app-vergrendeling met eigen pincode en vingerafdruk, Verbergen in screenshots en Verbergen in recente apps
+* Indelingen voor telefoons, tablets en vouwtelefoons
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Werkt met Bambuddy, Spoolman of beide. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan Bambu Lab, Bambuddy of Spoolman.
+PrintCtrl praat alleen met je Bambuddy- en Spoolman-servers. Vereist een Bambuddy-server, een Spoolman-server of beide, en Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan Bambu Lab.
 
-Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps). Geen ML Kit: QR-codes en labels worden op de telefoon gelezen met open-sourcecode.
 
 Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
 

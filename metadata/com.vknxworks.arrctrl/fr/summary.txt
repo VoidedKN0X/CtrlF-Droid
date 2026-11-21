@@ -1,0 +1,1 @@
+Une app pour vos Radarr, Sonarr, qBittorrent et le reste, auto-hébergés

@@ -1,20 +1,28 @@
-Scan paper into your self-hosted Paperless-ngx server and browse your documents.
+An app for self-hosted Paperless-ngx servers: a document scanner that gets paper into Paperless in a few taps, and a fast document browser made for your phone.
 
-* Document scanner with edge detection, auto-capture, multi-page and filters, or add from gallery
-* Title, tags, correspondent and ASN before uploading, with ASN label scanning
-* Upload queue that works offline, and Share to PaperCtrl from any app
-* Inbox with swipes and Paperless suggestions
-* Documents with full-text search, filters, saved views and bulk editing
-* Document viewer with notes, history and share links
+* Scanner with edge detection, auto-capture, multi-page documents, draggable corners and four filters, saved as one PDF to upload or keep on the phone; or add photos from your gallery. All on-device, with PaperCtrl's own code
+* Details before uploading: title, correspondent, document type, storage path, tags and archive serial number (ASN), with ASN labels read by the camera
+* Upload queue that works offline and uploads when your server is reachable
+* Share to PaperCtrl from any app
+* Inbox to sort new documents with swipes and Paperless' own suggestions
+* Documents with full-text search, global search, filters, saved views and bulk editing
+* Keep documents on the phone to read them without a connection, stored encrypted
+* Live updates while the Inbox, Documents or a document are on screen
+* Document viewer for the original and the OCR'd version, with notes, history and share links
+* Versions of a document's file, Remove password from a PDF, and share-link bundles (Paperless-ngx 3)
+* E-mail a document from your server's mail account, and see failed imports
 * Page manager: delete, reorder, rotate and split pages on your server
-* Organise tags, correspondents, types, storage paths, custom fields and trash
-* Notifications, daily inbox reminder and push from Paperless through ntfy
-* Widget, quick settings tile and shortcuts to scan
-* Several servers, two-factor sign-in, app lock and screenshot blocking
+* Organise tags, correspondents, document types, storage paths, custom fields and saved views, and restore documents from the trash
+* Notifications when uploads finish or fail, a daily inbox reminder, and push from Paperless through ntfy
+* App shortcuts to start a scan in one tap
+* Several servers and accounts, two-factor sign-in, self-signed certificates confirmed by fingerprint, and an optional home-network address
+* Your password is never saved (only an API token, encrypted); app lock with its own PIN and fingerprint, Hide in screenshots and Hide in recent apps
+* Back up and restore the app's settings to a file (never servers, logins or tokens)
+* English and Dutch, following your phone's language
 
-Needs a recent Paperless-ngx server, and Android 15 or newer on a 64-bit ARM phone. Unofficial app, not affiliated with Paperless-ngx.
+PaperCtrl only talks to your own Paperless-ngx server. Needs a recent Paperless-ngx server, and Android 15 or newer on a 64-bit ARM phone.
 
-Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
+Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps). No ML Kit: the scanner is fully on-device and open source.
 
 Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind.
 

@@ -1,0 +1,29 @@
+Eine App für Crafty Controller 4, das selbst gehostete Panel für Minecraft-Server. Starte, stoppe und beobachte deine Server, nutze die Konsole und verwalte Backups, ohne einen Browser zu öffnen.
+
+* Serverliste mit Status, CPU, Speicher, Spielern und Laufzeit, live von Crafty geschickt, und eine Nachricht an alle laufenden Server
+* Starten, neu starten, stoppen und beenden erzwingen, vorher mit Prüfung per Fingerabdruck oder Displaysperre und einem optionalen Countdown im Spiel
+* Live-Konsole mit Suche, Filtern, Schnellbefehlen und Vervollständigung von Spielernamen
+* Logs und Verlaufsdiagramme für CPU, Speicher und Spieler
+* Servereinstellungen: jede Option aus server.properties, Whitelist, Operatoren und Banns
+* Spieler: Nachricht, kicken, bannen, zum Operator machen, Spielmodus ändern oder Inventar leeren
+* Plugins und Mods: ein- oder ausschalten, Jars hinzufügen oder entfernen
+* Dateibrowser mit Texteditor, Hochladen, Entpacken und Herunterladen aufs Handy
+* Backups und geplante Aufgaben: ausführen, bearbeiten, wiederherstellen, planen und herunterladen
+* Fortschrittsbenachrichtigungen, während ein Server startet oder stoppt oder ein Backup läuft
+* Java- und Bedrock-Server erstellen, klonen, aktualisieren und löschen
+* Benutzer, Rollen und das Audit-Log des Panels
+* Mehrere Panels, auf der Seite Du umschaltbar
+* Warnungen, wenn ein Server stoppt oder abstürzt, auch bei geschlossener App, und Meldungen, wenn Spieler kommen oder gehen
+* Push von Crafty über ntfy (UnifiedPush), mit einem Tipp eingerichtet
+* Standardmäßig HTTPS; einfaches HTTP nur für dein eigenes Panel nach einer Warnung
+* Backup und Wiederherstellung der App-Einstellungen in einer Datei (nie Login, Adresse oder PIN)
+* App-Sperre mit eigener PIN und Fingerabdruck, dein Login verschlüsselt, solange die App gesperrt ist, In Screenshots ausblenden und In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+CraftyCtrl spricht nur mit deinem Crafty-Panel, dazu Mojang, um einen Spielernamen für Whitelist, Operatoren oder einen Bann nachzuschlagen, und dem Download-Katalog von Crafty auf dem Bildschirm Server erstellen. Benötigt Crafty Controller 4.x (4.4 oder neuer für Push) und Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art.
+
+Open Source und öffentlich gebaut: CraftyCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

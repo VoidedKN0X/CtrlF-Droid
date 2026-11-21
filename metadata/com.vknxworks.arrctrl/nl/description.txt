@@ -1,18 +1,22 @@
-Eén app voor je hele zelfgehoste downloadstack: Radarr, Sonarr, Lidarr, Prowlarr, Bazarr, qBittorrent, autobrr en Cleanuparr.
+Eén app voor je hele zelfgehoste downloadomgeving: Radarr, Sonarr, Lidarr, Prowlarr, Bazarr, qBittorrent, autobrr en Cleanuparr.
 
-* Films in Radarr, series in Sonarr en muziek in Lidarr, met zoeken, monitoren, hernoemen en bulkbewerkingen
-* Gezocht: lijsten van ontbrekende items en items onder de cutoff, met zoeken
-* Kalender met komende films, afleveringen en albums
-* Activiteit: wachtrijen met handmatig importeren, qBittorrent-torrents met alle bediening, en geschiedenis
-* Torrents toevoegen via magnetlinks en .torrent-bestanden
-* Bazarr-ondertitels in elke taal voor elke film en aflevering
-* Hulpmiddelen voor Prowlarr, autobrr en Cleanuparr, en systeemstatus met waarschuwingen over schijfruimte
-* Meldingen via ntfy, met de eigen achtergrondcontroles van de app als terugval
-* Widgets voor Binnenkort en Downloads, en een tegel voor de alternatieve snelheidslimieten van qBittorrent
-* Meerdere servers van elk type, elke dienst optioneel, toe te voegen door te plakken of met een QR-code
-* App-vergrendeling met eigen pincode en vingerafdruk, versleutelde API-sleutels, en zelfondertekende certificaten die je vertrouwt op vingerafdruk
+* Films in Radarr, series in Sonarr en muziek in Lidarr met automatisch en interactief zoeken, monitoren, kwaliteitsprofielen, hernoemen en bulkbewerkingen
+* Gezocht: ontbrekende items en items onder de cutoff, met zoeken naar één item, een selectie of alles
+* Kalender met komende afleveringen, films en albumreleases, als agenda of maandoverzicht, met filters
+* Activiteit: live wachtrijen met handmatig importeren, qBittorrent-torrents met volledige bediening (bestanden verplaatsen, deellimieten, snelheidslimieten) en geschiedenis
+* Torrents toevoegen via magnetlinks en .torrent-bestanden, rechtstreeks vanuit het deelmenu
+* Ondertitels via Bazarr in elke taal voor elke film en aflevering
+* Prowlarr-indexers en zoeken, autobrr-filters en -releases, Cleanuparr-statistieken en -taken
+* Systeemstatus voor elke server met waarschuwingen bij weinig schijfruimte, statistieken, en back-ups, updates en logs van je Radarr-, Sonarr-, Lidarr- en Prowlarr-servers
+* Kwaliteitsprofielen en custom formats bewerken
+* Meldingen van controles op de achtergrond, plus directe push via ntfy en je eigen ntfy-server
+* Meerdere servers van elk type, elke dienst optioneel, in één keer geïmporteerd door te plakken of met een QR-code
+* Versleutelde back-up van de eigen configuratie van de app (API-sleutels en wachtwoorden zitten er nooit in)
+* Knoppen Afspelen in JellyCtrl en Openen in SeerrCtrl als die apps geïnstalleerd zijn
+* App-vergrendeling met eigen pincode en vingerafdruk, API-sleutels en wachtwoorden versleuteld met de Android Keystore, zelfondertekende certificaten vertrouwd op vingerafdruk, Verbergen in screenshots en Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan een van deze projecten.
+ArrCtrl maakt alleen verbinding met de servers die je toevoegt; posters en hoezen komen van je eigen servers. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan een van deze projecten.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 

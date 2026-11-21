@@ -1,18 +1,26 @@
-Beheer je Minecraft-servers op een zelfgehost Crafty Controller 4-paneel.
+Een app voor Crafty Controller 4, het zelfgehoste paneel voor Minecraft-servers. Start, stop en volg je servers, gebruik de console en beheer back-ups zonder een browser te openen.
 
-* Serverlijst met live status, CPU, geheugen, spelers en uptime, en een omroepbericht naar elke draaiende server
-* Starten, herstarten, stoppen en geforceerd afsluiten met een vingerafdrukcontrole en optioneel een aftelling in het spel
-* Live console met zoeken, filters, snelle commando's en naamaanvulling
-* Grafieken met de geschiedenis van CPU, geheugen en spelers
-* server.properties, whitelist, operators, bans en spelersacties
-* Plugins en mods aan- of uitzetten, jars toevoegen of verwijderen
-* Bestandsbrowser met teksteditor, uploaden en uitpakken
-* Back-ups en geplande taken
+* Serverlijst met live status, CPU, geheugen, spelers en uptime, live doorgestuurd door Crafty, en een bericht naar alle draaiende servers
+* Starten, herstarten, stoppen en killen, met eerst een controle met vingerafdruk of schermvergrendeling en een optionele aftelling in het spel
+* Live console met zoeken, filters, snelle commando's en aanvullen van spelersnamen
+* Logs, en grafieken met de geschiedenis van CPU, geheugen en spelers
+* Serverinstellingen: elke optie van server.properties, whitelist, operators en bans
+* Spelers: bericht sturen, kicken, bannen, operator maken, spelmodus wijzigen of inventaris leegmaken
+* Plugins en mods: aan- of uitzetten, jars toevoegen of verwijderen
+* Bestandsbrowser met teksteditor, uploaden, uitpakken en downloaden naar de telefoon
+* Back-ups en geplande taken: uitvoeren, bewerken, terugzetten, plannen en downloaden
+* Voortgangsmeldingen terwijl een server start of stopt of een back-up loopt
 * Java- en Bedrock-servers aanmaken, klonen, bijwerken en verwijderen
-* Waarschuwingen bij crashen, stoppen en spelers die binnenkomen of vertrekken, met optioneel directe push vanuit Crafty via ntfy
-* App-vergrendeling met eigen pincode en vingerafdruk, en schakelaars om de app te verbergen in screenshots en recente apps
+* Gebruikers, rollen en het auditlog van het paneel
+* Meerdere panelen, te wisselen vanaf de pagina Jij
+* Meldingen als een server stopt of crasht, ook met de app dicht, en meldingen als spelers binnenkomen of vertrekken
+* Push van Crafty via ntfy (UnifiedPush), met één tik ingesteld
+* Standaard HTTPS; gewone HTTP alleen voor je eigen paneel na een waarschuwing
+* Back-up en herstel van de instellingen van de app in een bestand (nooit een login, adres of pincode)
+* App-vergrendeling met eigen pincode en vingerafdruk, je login versleuteld zolang de app vergrendeld is, Verbergen in screenshots en Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Vereist Crafty Controller 4.x via HTTPS met een certificaat dat Android vertrouwt (gewone HTTP alleen voor je eigen paneel, na een waarschuwing), en Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan het Crafty Controller-team.
+CraftyCtrl praat alleen met je Crafty-paneel, plus Mojang om een spelersnaam op te zoeken voor een whitelist, operator of ban, en de downloadcatalogus van Crafty op het scherm Server aanmaken. Vereist Crafty Controller 4.x (4.4 of nieuwer voor push), en Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 

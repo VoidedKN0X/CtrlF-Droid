@@ -1,0 +1,27 @@
+Une application pour les serveurs Memos auto-hébergés : notez idées, liens et tâches comme si vous vous envoyiez des tweets.
+
+* Fil de vos mémos, les épinglés d'abord, avec tirer pour synchroniser
+* Fonctionne hors ligne : les mémos sont gardés sur le téléphone et les changements se synchronisent dès que votre serveur est joignable, sans rien perdre quand les deux côtés ont changé
+* Synchronisation en arrière-plan selon le rythme choisi (ou désactivée), en option seulement en Wi-Fi ou en charge
+* Utilisation sans serveur : un mode local uniquement, et transfert de vos mémos vers un compte serveur quand vous en ajoutez un
+* Éditeur avec mise en forme, tâches, étiquettes, images, appareil photo, pièces jointes, position, mémos vocaux et visibilité du mémo
+* Markdown comme Memos l'affiche, avec tâches cochables et #étiquettes, et brouillons ou enregistrement automatique
+* Épingler, modifier, partager, copier, archiver et supprimer des mémos
+* Étiquettes avec carte de chaleur et statistiques ; renommer ou supprimer une étiquette dans tous les mémos
+* Explorer ce que d'autres ont partagé sur votre serveur, avec commentaires et réactions, mémos liés et mises à jour en direct (Memos 0.27 ou plus récent)
+* Aperçus de liens récupérés par votre serveur, pour que votre téléphone ne contacte jamais ces sites (Memos 0.29 ou plus récent)
+* Recherche hors ligne, calendrier avec le nombre de mémos par jour, et Lieux avec les mémos sur une carte (images de carte seulement après activation)
+* Vues enregistrées : vos raccourcis Memos (Memos 0.27 ou plus récent)
+* Export et import des mémos en fichier ZIP au format d'export de Memos, et des réglages de l'application dans un fichier (jamais d'identifiant, de jeton ni de code PIN)
+* Pages Archives et Pièces jointes, Partager vers MemoCtrl depuis n'importe quelle application et un raccourci Nouveau mémo
+* Connexion avec votre mot de passe (jamais conservé) ou un jeton d'accès, certificats client, et plusieurs serveurs et comptes
+* Verrouillage avec son propre code PIN et empreinte digitale, Masquer dans les captures d'écran et Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+MemoCtrl ne communique qu'avec votre propre serveur Memos, plus openstreetmap.org pour la carte de Lieux si vous l'activez. Votre position n'est lue que quand vous touchez Utiliser la position actuelle sur un mémo. Nécessite Memos 0.21 ou 0.27 à 0.31 (ou aucun serveur), et Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte.
+
+Open source et développé en public : MemoCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

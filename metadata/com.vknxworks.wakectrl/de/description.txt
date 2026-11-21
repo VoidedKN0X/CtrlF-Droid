@@ -1,0 +1,29 @@
+Verhindert, dass dein Bildschirm ausgeht, während du liest, kochst, einer Karte folgst oder präsentierst. Schalte es selbst ein, mit optionalem Timer, oder lass es in den Situationen, die du wählst, von selbst angehen. Keine Werbung, kein Konto und keine In-App-Käufe. Funktioniert komplett offline.
+
+* Halte den Bildschirm mit einem Tipp an, bis du es ausschaltest oder für eine feste Zeit (5 Minuten bis 2 Stunden, oder eine selbst eingegebene Dauer bis 24 Stunden), mit Live-Countdown
+* AppWake: solange Apps deiner Wahl auf dem Bildschirm sind, jede optional nur beim Laden und mit eigenem Zeitlimit
+* ChargeWake: solange das Handy lädt
+* BTWake: solange ein gekoppeltes Bluetooth-Gerät deiner Wahl verbunden ist (dein Auto, ein Lautsprecher)
+* ScheduleWake: zu festen Zeiten, auch über Mitternacht hinaus
+* DevWake: solange ein Debug-Build einer App auf dem Bildschirm ist
+* MediaWake: solange Musik, ein Podcast oder ein Video läuft
+* DockWake: solange das Handy in einem Dock steht
+* HeadsetWake: solange Kopfhörer oder ein Headset verbunden sind
+* Bildschirmhelligkeit, solange er an bleibt (danach zurückgesetzt), oder Dimmen bei Inaktivität
+* Taschenschutz: lässt den Bildschirm schlafen, solange der Näherungssensor abgedeckt ist
+* Akkuschutz: Stopp bei niedrigem Akkustand oder wenn der Akku heiß wird, und eine Erinnerung nach 3 Stunden im Akkubetrieb
+* Läuft nach einem Neustart weiter, wenn es an war
+* Eine Schnelleinstellungs-Kachel (mit Timer durchschalten), eine Verknüpfung und ein Ein/Aus-Button in der Benachrichtigung
+* Funktioniert mit Tasker, Home Assistant, MacroDroid und anderen, nur wenn du es erlaubst
+* Export und Import deiner Einstellungen und Automatisierungen, und ein Aktivitätsprotokoll, verschlüsselt auf dem Handy
+* Funktioniert auf strengen Handys wie ColorOS, ohne Overlay und ohne die Berechtigung „Über anderen Apps einblenden“
+* App-Sperre mit eigener PIN und Fingerabdruck sowie In Screenshots ausblenden / In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+Berechtigungen: wach halten und ein Vordergrunddienst (um den Bildschirm anzulassen), Benachrichtigungen, Systemeinstellungen ändern (optional, für die Helligkeit), Nutzungszugriff (optional, für AppWake und DevWake: nur welche App vorne ist), Bluetooth (optional, für BTWake), beim Start ausführen, Wecker und Erinnerungen (optional), Ausnahme von der Akku-Optimierung (optional), Biometrie (nur für den Fingerabdruck) und schwebende Fenster über dem PIN-Bildschirm ausblenden. Kein Internet und kein „Über anderen Apps einblenden“. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. WakeCtrl hat überhaupt keine Internetberechtigung und verbindet sich daher nie mit irgendetwas.
+
+Open Source und öffentlich gebaut: WakeCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

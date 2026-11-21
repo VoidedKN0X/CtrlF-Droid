@@ -1,0 +1,24 @@
+Un agenda privé et hors ligne qui affiche et modifie les événements de l'agenda de votre téléphone : les agendas du téléphone lui-même et de vos comptes (DAVx⁵, Exchange et d'autres qui se synchronisent via leurs propres applications). Il ne garde aucune copie de vos événements. Fonctionne entièrement hors ligne.
+
+* Vue mensuelle avec un point par événement, balayage d'un mois à l'autre, Aujourd'hui, numéros de semaine facultatifs et les événements du jour choisi en dessous
+* Planning des événements à venir jour par jour, et recherche dans tous les événements, passés et futurs, par titre, lieu ou description
+* Ajout rapide : tapez « dentist friday 14:00 » (en anglais ou en néerlandais), vérifiez ce qui a été compris et terminez dans l'éditeur ; analysé sur le téléphone, jamais envoyé nulle part
+* Événements sur toute la journée ou avec heure de début et de fin, répétitions (y compris personnalisées), leur propre fuseau horaire, lieu, description et jusqu'à cinq rappels, avec un avertissement quand ils en chevauchent un autre
+* Modification ou suppression d'une occurrence d'un événement répété ou de toute la série
+* Détails de l'événement avec le lieu (s'ouvre dans votre application de cartes) et la liste des invités avec leurs réponses
+* Rappels sous forme de notifications avec Répéter et Ignorer
+* Agendas : afficher ou masquer chacun, regroupés par compte ; ajouter, renommer, changer la couleur et supprimer des agendas sur ce téléphone
+* Les boutons « Ajouter à l'agenda » et les liens d'événements d'autres applications ouvrent DateCtrl
+* Import et export de fichiers .ics, ou partage d'un événement
+* Export et import des réglages de l'application (jamais les événements, les agendas ni le verrouillage)
+* Verrouillage avec son propre code PIN et empreinte digitale, et Masquer dans les captures d'écran / Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+* Fonctionne sur toute ROM Android comme application normale, sans root
+
+Autorisations : agenda (lire, ajouter et modifier des événements), notifications (rappels), biométrie (uniquement pour le déverrouillage par empreinte) et masquage des fenêtres flottantes d'autres applications sur l'écran du code PIN. Aucune autorisation Internet. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte. DateCtrl n'a aucune autorisation d'accès à Internet et ne se connecte donc jamais à rien.
+
+Open source et développé en public : DateCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

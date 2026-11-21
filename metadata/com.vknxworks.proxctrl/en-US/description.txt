@@ -1,19 +1,25 @@
-Manage your Proxmox VE 8 or 9 server from your phone: a fast, touch-first alternative to the web UI.
+An app for Proxmox VE 8 and 9: a fast, touch-first alternative to the web UI for monitoring your node and managing your containers and VMs day to day.
 
-* Overview with live node graphs and a needs-attention list
-* All containers and VMs with usage, tags, search, sorting and bulk power actions, and creating new ones
-* Guest pages with graphs, power controls, IP addresses, notes, resources, options and firewall
-* Edit cores, memory and tags, grow and move disks, clone guests and make templates
-* Consoles for containers and VMs, and a node shell
-* Snapshots, backups and restore
-* Storage: content, ISO upload, container templates, disks with SMART health, ZFS, LVM and backup jobs
-* Tasks with live logs, history filters and Stop
-* Node: services, updates with changelogs, network and SDN, reboot and shutdown, Wake-on-LAN
-* Notifications through ntfy with background checks as a fallback, home screen widgets and a Quick Settings tile
-* Several servers, API token or password with two-factor; the last state stays on screen when offline
-* Read-only mode, typed confirmations for dangerous actions, app lock with its own PIN and optional fingerprint, certificate pinning and screenshot protection
+* Overview with live CPU, memory and network graphs and an attention list for full disks, high memory, failed backups and more
+* Guests: all containers and VMs with CPU, memory and disk use, tags, search, sorting and bulk start/stop
+* Create containers and VMs, or a full or linked clone of a template
+* Guest pages with live status, graphs, power controls, IP addresses, notes, console, snapshots, backups and restore
+* Guest firewall rules, guest agent actions, cloud-init settings, moving disks to another storage, and deleting a guest
+* Console text you can select, copy or share, and a node shell
+* Storage: content, backups, ISO upload, container templates, OCI images (Proxmox VE 9.1+), disks with SMART health, ZFS pools, LVM and backup jobs
+* Tasks with live logs, filters and Stop
+* Node: status, services, updates with changelogs, network and SDN, GPU and PCI passthrough, reboot and shutdown, Wake-on-LAN
+* Clusters (when there's more than one node): members and quorum, high availability, replication, Ceph status and Migrate
+* Notifications from background checks, plus instant push from Proxmox through ntfy
+* Several servers, signed in with an API token or a password (two-factor codes work), with what each sign-in may do
+* Works offline: the last state stays on screen, marked as out of date
+* Open a guest from other apps with a proxctrl:// link (TrueCtrl uses it); a link never changes anything
+* Safe by design: read-only mode, confirmations and typed-in IDs before risky actions, certificate pinning, and HTTPS by default
+* Export and import of the app's settings (never logins, certificates or the app lock)
+* App lock with its own PIN and fingerprint, on opening and before changes
+* English and Dutch, following your phone's language
 
-Needs Android 15 or newer on a 64-bit ARM phone. Unofficial app, not affiliated with Proxmox Server Solutions.
+ProxCtrl only talks to your own Proxmox servers. Needs Proxmox VE 8 or 9, and Android 15 or newer on a 64-bit ARM phone.
 
 Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 

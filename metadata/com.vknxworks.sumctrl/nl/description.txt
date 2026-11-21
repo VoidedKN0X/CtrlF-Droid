@@ -1,19 +1,24 @@
-Een rekenmachine die die van je telefoon vervangt, met exact decimaal rekenen, een wetenschappelijk toetsenblok, geschiedenis, een eenhedenomzetter en tools voor dagelijkse berekeningen in de winkel.
+Een rekenmachine die die van je telefoon vervangt, met exact decimaal rekenen, een wetenschappelijk toetsenbord, geschiedenis, een eenhedenomzetter en tools voor alledaagse winkelsommen: btw, kortingen, marges, afbetalingen en percentages. Werkt volledig offline.
 
-* Exact decimaal rekenen: 0,1 + 0,2 is 0,3, en geldbedragen krijgen nooit afrondingsruis
-* Live resultaat terwijl je typt, de juiste volgorde van bewerkingen, haakjes die vanzelf sluiten en vermenigvuldigen zonder teken (2π, 3(4+1))
+* Exact decimaal rekenen: 0,1 + 0,2 is 0,3, en geldsommen krijgen nooit afrondingsruis
+* Live resultaat terwijl je typt, de juiste volgorde van bewerkingen, en vermenigvuldigen zonder teken (2π, 3(4+1))
 * Percentages zoals in de winkel: 200 + 21% is 242, 200 − 10% is 180
-* Wetenschappelijke toetsen: sin, cos, tan en hun inversen in graden of radialen, ln, log, eˣ, 10ˣ, √, machten, faculteit, π, e en Ans
-* Geschiedenis van afgewerkte berekeningen, alleen op je telefoon bewaard; tik op een berekening om het resultaat opnieuw te gebruiken, of zet de geschiedenis uit
-* Een resultaat kopiëren door lang te drukken
-* Eenhedenomzetter met 13 categorieën: lengte, gewicht, volume, temperatuur, oppervlakte, snelheid, data, tijd, druk, energie, vermogen, brandstofverbruik en hoeken
-* Tools voor het werk: btw (21 %, 12 %, 6 % of je eigen tarief), kortingen met een extra korting bovenop, marge en opslag, afbetalingen met rente, en percentages
-* Decimale komma of punt, duizendtallen groeperen en je eigen munteenheid voor de tools
-* App-vergrendeling met pincode en vingerafdruk, en Verbergen in screenshots / Verbergen in recente apps
+* Wetenschappelijke toetsen, weggevouwen tot je ze nodig hebt
+* Geschiedenis van afgewerkte sommen, versleuteld bewaard op de telefoon, met notities en CSV-export
+* Overal in de som bewerken met de cursor
+* Geheugentoetsen en benoemde waarden die je in latere sommen gebruikt
+* "Berekenen" in andere apps: selecteer een som in eender welke app en kopieer het antwoord of zet het in de plaats
+* Eenhedenomzetter met 13 categorieën, waaronder data, druk, vermogen en verbruik
+* Werktools: btw, kortingen, marge en opslag, afbetalingen met rente, percentages, fooi en verdelen, verschil tussen datums, een aflossingstabel, en munten omrekenen met een koers die je zelf ingeeft
+* Programmeursmodus: 64-bit gehele getallen in hex, decimaal, octaal en binair
+* Getallen zoals jij wilt: decimale komma of punt, groepering van duizendtallen en je munteenheid
+* Je instellingen exporteren en importeren (nooit de geschiedenis, het geheugen of de app-vergrendeling)
+* App-vergrendeling met eigen pincode en vingerafdruk, en Verbergen in screenshots / Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
 
-Rechten: biometrie (alleen om te ontgrendelen met je vingerafdruk). Geen internet of andere toestemming. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+Toestemmingen: biometrie (alleen voor ontgrendelen met vingerafdruk) en zwevende vensters van andere apps verbergen boven het pincodescherm. Geen internettoestemming. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
-Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-bibliotheken, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 
 Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. SumCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met iets.
 

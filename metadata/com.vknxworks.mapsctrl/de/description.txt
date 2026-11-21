@@ -1,0 +1,25 @@
+OpenStreetMap-Karten, die du einmal herunterlädst und dann ohne Verbindung nutzt: suche Orte, Adressen und Koordinaten auf dem Handy, plane Routen mit Auto, Mofa, Fahrrad und zu Fuß, und navigiere Abbiegung für Abbiegung mit Sprachansagen, die die Straßen nennen. Kein Konto, kein Tracking und keine Kartenkacheln, die von einem Server gestreamt werden.
+
+* Offline-Vektorkarten jedes Landes oder jeder Region, im eigenen Stil von MapsCtrl mit Tag- und Nachtfarben; herunterladen, aktualisieren, löschen oder eine Mapsforge-.map-Datei importieren
+* Offline-Suche nach Name, Adresse, Kategorie und Koordinaten, mit Schnellbuttons für Essen, Tanken, Laden, Parken und mehr, und ein Filter Jetzt geöffnet
+* Zuhause und Arbeit für Routen mit einem Tipp, und letzte Suchen verschlüsselt gespeichert
+* Ortsblatt mit Adresse, Öffnungszeiten, Telefon, Website und weiteren OpenStreetMap-Angaben
+* Routen mit Auto, Mofa (belgische Klasse A, 25 km/h), Fahrrad und zu Fuß mit BRouter, auf dem Handy berechnet, mit Optionen, um Maut, Autobahnen, unbefestigte Straßen und Fähren zu meiden
+* Bis zu fünf Zwischenstopps, und bis zu zwei weitere Routen zum Vergleichen
+* Navigation mit Abbiegehinweisen, Tempolimit, Blitzerwarnungen, Sprachansagen über die Sprachausgabe deines Handys (Offline-Stimmen funktionieren) und Neuberechnung
+* Optionale Warnung bei zu hoher Geschwindigkeit
+* Öffentlicher Verkehr mit Transitous (online, nur wenn du ÖPNV wählst)
+* Reliefschattierung, mit Höhendaten pro Karte heruntergeladen
+* Gespeicherte Orte und Tracks (verschlüsselt abgelegt), Track-Aufzeichnung, GPX-Import und -Export, Höhenprofile und einem GPX-Track folgen
+* Optional deine Ankunftszeit über ntfy teilen, während du navigierst (nie deine Position)
+* Backup und Wiederherstellung der Einstellungen in einer Datei
+* Öffnet geo:-Links aus anderen Apps
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+Berechtigungen: Standort (nur auf dem Handy genutzt), Internet (nur zum Herunterladen der Karten, Routing- und Höhendaten, die du auswählst, für ÖPNV-Routen, wenn du sie wählst, und für ntfy, wenn du es einschaltest), und ein Standort-Vordergrunddienst für Navigation und Track-Aufzeichnung. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine Google-Standortbibliothek, und die App kontaktiert Google nie. Deine Position kommt vom eigenen Standortdienst von Android. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. Suche, Routen mit Auto, Mofa, Fahrrad und zu Fuß und Navigation laufen auf dem Handy; nur eine ÖPNV-Suche schickt Start, Ziel und Uhrzeit an Transitous.
+
+Open Source und öffentlich gebaut: MapsCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

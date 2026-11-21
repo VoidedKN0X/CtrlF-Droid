@@ -1,0 +1,25 @@
+Une calculatrice qui remplace celle de votre téléphone, avec calcul décimal exact, clavier scientifique, historique, convertisseur d'unités et outils pour les calculs de magasin du quotidien : TVA, remises, marges, paiements échelonnés et pourcentages. Fonctionne entièrement hors ligne.
+
+* Calcul décimal exact : 0,1 + 0,2 font 0,3, et les calculs d'argent ne prennent jamais d'erreurs d'arrondi
+* Résultat en direct pendant la saisie, bon ordre des opérations, et multiplication sans signe (2π, 3(4+1))
+* Pourcentages comme en magasin : 200 + 21% font 242, 200 − 10% font 180
+* Touches scientifiques, repliées jusqu'à ce que vous en ayez besoin
+* Historique des calculs terminés, stocké chiffré sur le téléphone, avec notes et export CSV
+* Édition au curseur n'importe où dans le calcul
+* Touches mémoire et valeurs nommées utilisables dans les calculs suivants
+* « Calculer » dans d'autres applications : sélectionnez un calcul dans n'importe quelle application et copiez le résultat ou remplacez la sélection
+* Convertisseur d'unités avec 13 catégories, dont données, pression, puissance et consommation
+* Outils de travail : TVA, remises, marge et coefficient, paiements échelonnés avec intérêts, pourcentages, pourboire et partage, écart entre dates, tableau d'emprunt, et conversion de devises avec un taux que vous saisissez
+* Mode programmeur : entiers 64 bits en hexadécimal, décimal, octal et binaire
+* Nombres à votre façon : virgule ou point décimal, séparateur de milliers et votre devise
+* Export et import de vos réglages (jamais l'historique, la mémoire ni le verrouillage)
+* Verrouillage avec son propre code PIN et empreinte digitale, et Masquer dans les captures d'écran / Masquer dans les applications récentes
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+Autorisations : biométrie (uniquement pour le déverrouillage par empreinte) et masquage des fenêtres flottantes d'autres applications sur l'écran du code PIN. Aucune autorisation Internet. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte. SumCtrl n'a aucune autorisation d'accès à Internet et ne se connecte donc jamais à rien.
+
+Open source et développé en public : SumCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

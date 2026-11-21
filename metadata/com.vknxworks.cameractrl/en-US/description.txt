@@ -1,16 +1,27 @@
-A camera for people who want the sensor's own data. CameraCtrl asks your phone which camera modes it offers, lens by lens, and lets you shoot RAW (DNG) on every lens that has it.
+A camera app for people who want the real sensor data. It asks your phone which camera modes it offers, lens by lens, and lets you shoot RAW (DNG) on every lens that has it, alongside or instead of JPEG. No internet and no location access, so nothing leaves your phone and no photo ever carries your position.
 
-* RAW16, RAW12 and RAW10 saved as DNG; RAW + JPEG, RAW only or JPEG
-* Maximum resolution mode where Android offers it
-* Every lens: the multi-camera with pinch zoom and each physical lens
-* Camera modes page listing everything each lens offers
-* Pro controls: ISO, shutter, focus, white balance, exposure compensation
-* Tap to focus, grid, timer, torch; 4K or 1080p video in HEVC or H.264
+* RAW from the sensor: every RAW profile your phone offers (RAW16, RAW12, RAW10) saved as DNG, nothing hard-coded per phone model
+* Maximum resolution mode on lenses that offer it, for the sensor's full pixel count
+* Every lens: the AUTO multi-camera with pinch zoom, plus each physical lens on its own where the phone allows it, and automatic lens switching for close-ups
+* A camera modes page with everything your phone reports for each lens
+* Pro controls: manual ISO, shutter speed, focus, white balance presets and exposure compensation
+* Exposure bracketing, a live histogram, focus peaking and a level
+* Tap to focus, grid, self-timer, torch, flash, and the volume keys as the shutter
+* Zero shutter lag and Ultra HDR photos on lenses that offer them
+* Night mode: a burst of photos lined up and merged into one JPEG with much less noise
+* Interval shooting and timelapse videos made on the phone
+* QR code and barcode scanner, decoded on the phone; links only open when you tap Open
+* Video in 4K or 1080p, HEVC or H.264, at 24, 30 or 60 fps, with stabilisation and 10-bit HDR where the lens offers them
+* Takes a photo for other apps that ask for one, without saving it in your library
+* Opens from the lock screen with only the viewfinder and the photos you take then
+* RAW + JPEG, RAW only or JPEG only, and export and import of your camera settings
+* App lock with its own PIN and fingerprint, Hide in screenshots and Hide in recent apps
+* English and Dutch, following your phone's language
 
-Permissions: camera, microphone (optional, for video sound), biometrics (app lock). No internet and no location: no photo ever carries your position. Needs Android 15 or newer on a 64-bit ARM phone.
+Permissions: camera, microphone (optional, for video sound), biometrics (only for fingerprint unlock), hiding other apps' floating windows over the PIN screen, and a camera foreground service (only during an interval run you start). No internet and no location permission. Needs Android 15 or newer on a 64-bit ARM phone.
 
 Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 
-Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind. CameraCtrl has no internet permission at all.
+Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind. CameraCtrl has no internet permission at all, so it never connects to anything.
 
 Open source and built in the open: CameraCtrl is a one-person project by VoidedKN0X, much of it written with the help of AI (Claude). Every release is built from the public code by GitHub Actions and signed with the same key.

@@ -1,0 +1,24 @@
+Une application d'administration pour Synapse, le serveur d'accueil Matrix. Elle utilise l'API d'administration de Synapse pour gérer utilisateurs, invitations, salons, médias, signalements et santé du serveur. C'est un outil d'administration, pas une messagerie : pour discuter, utilisez ChatCtrl ou une autre application Matrix.
+
+* Vue d'ensemble : version, utilisateurs, salons, taille des médias et signalements ouverts, une liste de points d'attention et des contrôles de santé pour la découverte, la fédération et plus
+* Utilisateurs : recherche, filtres et tri, création d'utilisateurs avec mot de passe généré, recherche d'un compte par adresse e-mail, modification des adresses e-mail et numéros de téléphone, appareils et sessions, et actions d'administration
+* Invitations : jetons d'inscription avec nombre d'utilisations et expiration, et partage d'une invitation toute prête via le menu de partage d'Android
+* Salons : recherche, filtres et tri, réglages, état et membres, navigateur de messages, purge de l'ancien historique, blocage, mise en quarantaine des médias et plus
+* Médias : stockage par utilisateur, quarantaine et suppression, purge des médias distants en cache, et suppression des médias locaux anciens ou volumineux
+* Signalements : messages et utilisateurs signalés, avec accès direct au compte de l'expéditeur
+* Fédération : chaque serveur avec lequel le vôtre communique, ceux en échec d'abord, avec réinitialisation de la connexion
+* Avis du serveur à un utilisateur ou à tous les utilisateurs locaux actifs
+* Notifications issues de vérifications en arrière-plan : nouveaux signalements, contrôles de santé en échec, serveurs injoignables, nouveaux utilisateurs et médias au-delà d'une limite, avec push facultatif via ntfy
+* Raccourcis : Nouvelle invitation, Utilisateurs, Signalements
+* Sûr par conception : mode lecture seule par serveur, confirmation pour chaque modification, identifiants à saisir pour les actions risquées, verrouillage avec Confirmer les modifications, épinglage de certificat, Masquer dans les captures d'écran et Masquer dans les applications récentes, et jetons d'accès chiffrés avec l'Android Keystore
+* Plusieurs serveurs, connexion avec un mot de passe administrateur (jamais conservé) ou un jeton d'accès
+* Sauvegarde et restauration des réglages dans un fichier (jamais les serveurs, jetons, code PIN ni certificats)
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+SynapseCtrl ne communique qu'avec les serveurs Synapse que vous ajoutez, plus les points de découverte publics de votre serveur pour les contrôles de santé. Nécessite un serveur Synapse et un compte administrateur du serveur, et Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte.
+
+Open source et développé en public : SynapseCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

@@ -1,0 +1,21 @@
+Eine schnelle, für Touch gemachte App für deinen eigenen AdGuard Home-Server: sieh, was blockiert wird, entsperre eine Seite, die nicht mehr geht, pausiere den Schutz und behalte die Geräte in deinem Netzwerk im Blick, in der App oder über ihre App-Verknüpfungen, mit Benachrichtigungen, wenn der Schutz aus bleibt oder ein Server ausfällt.
+
+* Übersicht mit Schutzschalter, Pause mit Countdown, Pause zu einer festen Uhrzeit (einmal oder täglich), Statistiken, Top-Domains, Clients und Upstreams
+* Live-Abfrageprotokoll mit Suche und Filtern, der passenden Regel zu jeder Antwort und Blockieren oder Erlauben jeder Domain (auch nur für einen Client), mit vorher angezeigter Regel und Rückgängig
+* Blocklisten und Erlaubnislisten (45 bekannte Listen zur Auswahl), ein Editor für eigene Regeln, blockierte Dienste mit Pausenplan, DNS-Umschreibungen, sicheres Surfen, Jugendschutz und sichere Suche
+* Upstream-DNS-Server mit Upstreams testen, und Einstellungen für Abfrageprotokoll und Statistiken
+* DHCP (wenn der eigene DHCP-Server von AdGuard Home an ist) mit Leases und statischen Leases, und der Verschlüsselungsstatus mit den verbleibenden Tagen des Zertifikats
+* Clients mit eigenen Einstellungen, ein Gerät komplett blockieren und eine vorübergehende Pause für ein einzelnes Gerät
+* App-Verknüpfungen: Schutz pausieren, Abfrageprotokoll, Abfrageprotokoll durchsuchen, Blockierte Abfragen
+* Benachrichtigungen aus Hintergrundprüfungen: Schutz aus oder zu lange pausiert, nicht erreichbare Server, Filterlisten, die nicht mehr aktualisiert werden, AdGuard Home-Updates, mit optionalem Push über ntfy
+* Mehrere Server, mit „auf alle Server anwenden“ und Einstellungen auf einen anderen Server kopieren
+* Export und Import der App-Einstellungen und deiner Serverliste (nie Passwörter)
+* App-Sperre mit eigener PIN und Fingerabdruck, Nur-Lesen-Modus, Bestätigung vor Änderungen, Zertifikat-Pinning, In Screenshots ausblenden und In letzten Apps ausblenden
+
+AdCtrl verbindet sich nur mit deinen eigenen AdGuard Home-Servern. Benötigt AdGuard Home v0.107.37 oder neuer und Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art.
+
+Open Source und öffentlich gebaut: AdCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

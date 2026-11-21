@@ -1,0 +1,21 @@
+Une application rapide, pensée pour le tactile, pour votre propre serveur AdGuard Home : voyez ce qui est bloqué, débloquez un site qui ne fonctionne plus, mettez la protection en pause et gardez un œil sur les appareils de votre réseau, depuis l'application ou ses raccourcis, avec des notifications quand la protection reste désactivée ou qu'un serveur ne répond plus.
+
+* Vue d'ensemble avec un interrupteur de protection, une pause avec compte à rebours, une pause à heure fixe (une fois ou tous les jours), des statistiques, les domaines, clients et serveurs upstream les plus actifs
+* Journal des requêtes en direct avec recherche et filtres, la règle appliquée à chaque réponse, et bloquer ou autoriser n'importe quel domaine (aussi pour un seul client), avec la règle exacte affichée d'abord et Annuler
+* Listes de blocage et listes d'autorisation (45 listes connues au choix), un éditeur de règles personnalisées, services bloqués avec un calendrier de pause, réécritures DNS, navigation sécurisée, contrôle parental et recherche sécurisée
+* Serveurs DNS upstream avec Tester les upstreams, et réglages du journal des requêtes et des statistiques
+* DHCP (quand le serveur DHCP d'AdGuard Home est activé) avec les baux et les baux statiques, et l'état du chiffrement avec le nombre de jours de validité restants du certificat
+* Clients avec leurs propres réglages, blocage complet d'un appareil et pause temporaire pour un seul appareil
+* Raccourcis : Mettre la protection en pause, Journal des requêtes, Rechercher dans le journal, Requêtes bloquées
+* Notifications issues de vérifications en arrière-plan : protection désactivée ou en pause trop longtemps, serveurs injoignables, listes de filtres qui ne se mettent plus à jour, mises à jour d'AdGuard Home, avec push facultatif via ntfy
+* Plusieurs serveurs, avec « appliquer à tous les serveurs » et Copier les réglages vers un autre serveur
+* Export et import des réglages de l'application et de la liste des serveurs (jamais les mots de passe)
+* Verrouillage de l'application avec son propre code PIN et empreinte digitale, mode lecture seule, confirmation avant les modifications, épinglage de certificat, Masquer dans les captures d'écran et Masquer dans les applications récentes
+
+AdCtrl ne se connecte qu'à vos propres serveurs AdGuard Home. Nécessite AdGuard Home v0.107.37 ou plus récent, et Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte.
+
+Open source et développé en public : AdCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

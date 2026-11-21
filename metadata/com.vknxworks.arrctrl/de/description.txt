@@ -1,0 +1,25 @@
+Eine App für deinen ganzen selbst gehosteten Download-Stack: Radarr, Sonarr, Lidarr, Prowlarr, Bazarr, qBittorrent, autobrr und Cleanuparr.
+
+* Radarr-Filme, Sonarr-Serien und Lidarr-Musik mit automatischer und interaktiver Suche, Überwachung, Qualitätsprofilen, Umbenennen und Massenbearbeitung
+* Gesucht: fehlende Einträge und Einträge unter dem Cutoff, mit Suche nach einem Eintrag, einer Auswahl oder allem
+* Kalender mit kommenden Folgen, Filmen und Album-Veröffentlichungen, als Agenda oder Monatsansicht, mit Filtern
+* Aktivität: Live-Warteschlangen mit manuellem Import, qBittorrent-Torrents mit voller Steuerung (Dateien verschieben, Share-Limits, Geschwindigkeitslimits) und Verlauf
+* Torrents aus Magnet-Links und .torrent-Dateien hinzufügen, direkt aus dem Teilen-Menü
+* Bazarr-Untertitel in jeder Sprache für jeden Film und jede Folge
+* Prowlarr-Indexer und Suche, autobrr-Filter und Releases, Cleanuparr-Statistiken und Jobs
+* Systemzustand jedes Servers mit Warnungen bei wenig Speicherplatz, Statistiken sowie Backups, Updates und Logs deiner Radarr-, Sonarr-, Lidarr- und Prowlarr-Server
+* Qualitätsprofile und Custom Formats bearbeiten
+* Benachrichtigungen aus Hintergrundprüfungen, plus sofortiger Push über ntfy und deinen eigenen ntfy-Server
+* Mehrere Server jedes Typs, jeder Dienst optional, auf einmal per Einfügen oder QR-Code importiert
+* Verschlüsseltes Backup der App-eigenen Konfiguration (API-Schlüssel und Passwörter sind nie darin)
+* Buttons In JellyCtrl abspielen und In SeerrCtrl öffnen, wenn diese Apps installiert sind
+* App-Sperre mit eigener PIN und Fingerabdruck, API-Schlüssel und Passwörter mit dem Android Keystore verschlüsselt, selbst signierte Zertifikate per Fingerabdruck vertraut, In Screenshots ausblenden und In letzten Apps ausblenden
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+ArrCtrl verbindet sich nur mit den Servern, die du hinzufügst; Poster und Cover kommen von deinen eigenen Servern. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy. Inoffizielle App, nicht mit diesen Projekten verbunden.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art.
+
+Open Source und öffentlich gebaut: ArrCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

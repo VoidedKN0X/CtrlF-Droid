@@ -1,0 +1,26 @@
+Eine Fernbedienungs-App für Android-Handys mit Infrarotsender (IR-Blaster). Finde dein Gerät in der eingebauten Code-Bibliothek, wähle deine TV-Marke oder importiere eine Flipper Zero-Datei, und steuere es vom Handy aus. Funktioniert komplett offline.
+
+* Code-Bibliothek mit über 8.500 Fernbedienungen für Fernseher, Soundbars, Beamer, Klimaanlagen, Ventilatoren, Lampen und mehr, direkt in der App
+* Probiere jede Taste aus, bevor du eine Fernbedienung speicherst
+* Jeden Fernseher ausschalten: sendet alle TV-Ein/Aus-Codes nacheinander, bis der Fernseher ausgeht
+* Fertige Fernbedienungen für Fernseher von Samsung, LG, Sony, Philips und Vizio, und Meinen TV finden, um herauszufinden, welche deiner nutzt
+* Import von Flipper Zero-.ir-Dateien, LIRC-Definitionen und irplus-Dateien, oder eine Fernbedienung Taste für Taste bauen
+* Volles TV-Layout mit Ein/Aus, Eingang, Steuerkreuz, Lautstärke, Kanälen, Wiedergabetasten und Ziffernblock; Gedrückthalten zum Wiederholen, und die Lautstärketasten des Handys bedienen die Lautstärke der Fernbedienung
+* Makros: mehrere Tasten auf einer oder mehreren Fernbedienungen mit einem Tipp, mit einer Pause deiner Wahl nach jedem Schritt
+* Klimaanlagen-Fernbedienungen merken sich Modus, Temperatur und Lüfter
+* Räume, um deine Fernbedienungen zu gruppieren, und ein eigenes Layout mit 2 bis 4 Tasten pro Reihe in deiner Reihenfolge
+* Sleep-Timer: drückt nach 15 Minuten bis 2 Stunden einmal Ein/Aus (oder eine andere Taste), auch bei ausgeschaltetem Bildschirm
+* Jede Fernbedienung bearbeiten oder als Flipper Zero-Datei exportieren
+* Gängige IR-Codes: NEC, Samsung, Sony SIRC, Philips RC5/RC6, Panasonic, JVC, Denon, Sharp, Pronto hex und Roh-Timings
+* Alle Fernbedienungen und Einstellungen in einer Datei sichern und wiederherstellen, auch auf einem anderen Handy
+* Gespeicherte Fernbedienungen werden verschlüsselt auf dem Handy abgelegt
+* App-Sperre mit eigener PIN und Fingerabdruck
+* Englisch und Niederländisch, je nach Sprache deines Handys
+
+Berechtigungen: der IR-Sender, Biometrie (nur zum Entsperren per Fingerabdruck), schwebende Fenster anderer Apps über dem PIN-Bildschirm ausblenden, und exakte Wecker für den Sleep-Timer (nur wenn du es erlaubst). Keine Internetberechtigung. Benötigt ein Handy mit eingebautem IR-Sender und Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. BeamCtrl hat überhaupt keine Internetberechtigung und verbindet sich daher nie mit irgendetwas.
+
+Open Source und öffentlich gebaut: BeamCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

@@ -1,0 +1,28 @@
+Une application pour Proxmox VE 8 et 9 : une alternative rapide et tactile à l'interface web pour surveiller votre nœud et gérer vos conteneurs et VM au quotidien.
+
+* Vue d'ensemble avec graphiques en direct du CPU, de la mémoire et du réseau, et une liste de points d'attention : disques pleins, mémoire élevée, sauvegardes échouées et plus
+* Invités : tous les conteneurs et VM avec l'utilisation du CPU, de la mémoire et du disque, étiquettes, recherche, tri et démarrage/arrêt groupés
+* Création de conteneurs et de VM, ou d'un clone complet ou lié d'un modèle
+* Pages d'invité avec état en direct, graphiques, commandes d'alimentation, adresses IP, notes, console, instantanés, sauvegardes et restauration
+* Règles de pare-feu des invités, actions de l'agent invité, réglages cloud-init, déplacement de disques vers un autre stockage, et suppression d'un invité
+* Texte de console à sélectionner, copier ou partager, et un shell du nœud
+* Stockage : contenu, sauvegardes, envoi d'ISO, modèles de conteneur, images OCI (Proxmox VE 9.1+), disques avec état SMART, pools ZFS, LVM et tâches de sauvegarde
+* Tâches avec journaux en direct, filtres et Arrêter
+* Nœud : état, services, mises à jour avec journaux des modifications, réseau et SDN, passthrough GPU et PCI, redémarrage et arrêt, Wake-on-LAN
+* Clusters (quand il y a plus d'un nœud) : membres et quorum, haute disponibilité, réplication, état de Ceph et Migrer
+* Notifications issues de vérifications en arrière-plan, plus push instantané de Proxmox via ntfy
+* Plusieurs serveurs, connexion par jeton API ou mot de passe (codes à deux facteurs pris en charge), avec ce que chaque connexion peut faire
+* Fonctionne hors ligne : le dernier état reste affiché, marqué comme périmé
+* Ouverture d'un invité depuis d'autres applications avec un lien proxctrl:// (TrueCtrl l'utilise) ; un lien ne modifie jamais rien
+* Sûr par conception : mode lecture seule, confirmations et identifiants à saisir avant les actions risquées, épinglage de certificat, et HTTPS par défaut
+* Export et import des réglages de l'application (jamais les identifiants, certificats ni le verrouillage)
+* Verrouillage avec son propre code PIN et empreinte digitale, à l'ouverture et avant les modifications
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+ProxCtrl ne communique qu'avec vos propres serveurs Proxmox. Nécessite Proxmox VE 8 ou 9, et Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte.
+
+Open source et développé en public : ProxCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.

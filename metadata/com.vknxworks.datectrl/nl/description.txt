@@ -1,18 +1,23 @@
-Een agenda-app voor de afspraken in de agendaopslag van je telefoon: agenda's op de telefoon zelf en uit je accounts (DAVx⁵, Exchange en andere die via hun eigen apps synchroniseren). Hij houdt zelf geen kopie van je afspraken bij, dus je accounts blijven synchroniseren zoals voordien.
+Een privé, offline agenda die de afspraken in de agendaopslag van je telefoon toont en bewerkt: agenda's op de telefoon zelf en van je accounts (DAVx⁵, Exchange en andere die via hun eigen apps synchroniseren). Hij bewaart zelf geen kopie van je afspraken. Werkt volledig offline.
 
-* Maandweergave met een stip per afspraak onder elke dag, vegen tussen maanden, Vandaag, optioneel weeknummers, en de afspraken van de gekozen dag eronder
-* Agenda met komende afspraken dag per dag en zoeken op titel of plaats, drie maanden vooruit en meer op aanvraag
-* Afspraken met titel, hele dag of begin- en eindtijd, herhaling (dagelijks, wekelijks, maandelijks, jaarlijks; andere herhalingen uit andere apps blijven behouden), agenda, plaats, beschrijving en meerdere herinneringen
+* Maandoverzicht met een stip per afspraak, vegen tussen maanden, Vandaag, optionele weeknummers en de afspraken van de gekozen dag eronder
+* Agenda met komende afspraken dag per dag, en zoeken in alle afspraken, voorbij en toekomstig, op titel, plaats of beschrijving
+* Snel toevoegen: typ "tandarts vrijdag om 14u" (Nederlands of Engels), controleer wat hij begrepen heeft en werk af in de editor; gelezen op de telefoon, nooit ergens naartoe gestuurd
+* Afspraken met hele dag of begin- en eindtijd, herhalingen (ook eigen herhalingen), een eigen tijdzone, plaats, beschrijving en tot vijf herinneringen, met een waarschuwing als ze overlappen met een andere afspraak
 * Eén keer van een herhalende afspraak of de hele reeks wijzigen of verwijderen
-* Details van een afspraak met tijd, agenda, herhaling, plaats (opent in je kaarten-app), beschrijving, herinneringen en de gastenlijst met antwoorden
-* Herinneringen als meldingen met Sluimeren (10 minuten) en Sluiten
-* Elke agenda tonen of verbergen, gegroepeerd per account; agenda's op deze telefoon toevoegen, hernoemen, een andere kleur geven en verwijderen
-* Knoppen "Aan agenda toevoegen", afspraaklinks en "deze dag openen" vanuit widgets en andere apps openen DateCtrl
-* App-vergrendeling met pincode en vingerafdruk, en Verbergen in screenshots / Verbergen in recente apps
+* Details van een afspraak met de plaats (opent in je kaarten-app) en de gastenlijst met antwoorden
+* Herinneringen als meldingen met Snooze en Sluiten
+* Agenda's: elke agenda tonen of verbergen, gegroepeerd per account; agenda's op deze telefoon toevoegen, hernoemen, een andere kleur geven en verwijderen
+* Knoppen "Toevoegen aan agenda" en afspraaklinks uit andere apps openen DateCtrl
+* .ics-bestanden importeren en exporteren, of één afspraak delen
+* De instellingen van de app exporteren en importeren (nooit afspraken, agenda's of de app-vergrendeling)
+* App-vergrendeling met eigen pincode en vingerafdruk, en Verbergen in screenshots / Verbergen in recente apps
+* Engels en Nederlands, volgens de taal van je telefoon
+* Werkt op elke Android-ROM als gewone app, zonder root
 
-Rechten: agenda (lezen, en de wijzigingen die jij maakt opslaan), meldingen (herinneringen) en biometrie (alleen om te ontgrendelen met je vingerafdruk). Geen toestemming voor internet, locatie, contacten, opslag, microfoon of camera. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+Toestemmingen: agenda (afspraken lezen, toevoegen en wijzigen), meldingen (herinneringen), biometrie (alleen voor ontgrendelen met vingerafdruk) en zwevende vensters van andere apps verbergen boven het pincodescherm. Geen internettoestemming. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
-Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-bibliotheken, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 
 Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. DateCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met iets.
 

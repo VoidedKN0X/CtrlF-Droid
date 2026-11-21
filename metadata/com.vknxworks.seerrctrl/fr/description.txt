@@ -1,0 +1,27 @@
+Une application pour Seerr (et les anciens Jellyseerr et Overseerr) : découvrez, demandez et gérez films et séries sur votre serveur auto-hébergé, avec tout ce que permet l'interface web.
+
+* Connexion avec Jellyfin/Emby (y compris Quick Connect), Plex, ou un compte Seerr
+* Découvrir avec les mêmes rangées et filtres que l'interface web, affiché dès l'ouverture de l'application, et recherche de titres, personnes, mots-clés et studios
+* Partagez un lien TMDB ou IMDb vers SeerrCtrl et le titre s'ouvre, prêt à être demandé
+* Pages de titre avec notes, distribution et équipe, collections, recommandations, titres similaires et un bouton Lire pour votre serveur multimédia
+* Demande de films et de séries, en 4K aussi, avec choix des saisons et options avancées, ou de tous les films manquants d'une collection en une fois
+* Liste des demandes : balayer pour approuver ou refuser, ou en sélectionner plusieurs à la fois
+* Notifications quand vos demandes sont approuvées, refusées, en échec ou disponibles et quand vos signalements reçoivent une réponse ; les gestionnaires reçoivent aussi les nouvelles demandes avec les boutons Approuver/Refuser
+* Notifications instantanées avec ntfy (UnifiedPush), avec des vérifications en arrière-plan en secours
+* Calendrier à venir, liste de suivi et profil avec vos demandes, quota et statistiques
+* Signalements : signaler, commenter et résoudre
+* Préférences de notification par utilisateur, et administration complète : utilisateurs, permissions, quotas, liste de blocage, Radarr/Sonarr, agents de notification, tâches, journaux et tous les réglages du serveur
+* Ouvrir dans ArrCtrl depuis les pages de films et de séries
+* Sauvegarde et restauration des réglages dans un fichier (jamais votre serveur, connexion, code PIN ou certificat)
+* Privé par défaut : pas de titres ni de noms sur l'écran de verrouillage, et photos de profil de Gravatar et Plex désactivées sauf si vous les activez
+* Verrouillage avec son propre code PIN et empreinte digitale, Masquer dans les captures d'écran et Masquer dans les applications récentes
+* Affichage pour tablettes et appareils pliables
+* Anglais et néerlandais, selon la langue de votre téléphone
+
+SeerrCtrl ne communique qu'avec votre serveur Seerr, plus le serveur d'images de TMDB pour les affiches (sauf si votre serveur met les images en cache), plex.tv pendant la connexion avec Plex, et Gravatar et Plex pour les photos de profil si vous les activez. Nécessite Seerr, Jellyseerr ou Overseerr, et Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
+
+Sans télémétrie : pas de statistiques d'audience, de rapports de plantage, de statistiques d'utilisation ni de pistage d'aucune sorte.
+
+Open source et développé en public : SeerrCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.
