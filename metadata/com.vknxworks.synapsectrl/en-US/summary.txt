@@ -1,0 +1,1 @@
+Administer your Matrix Synapse server from your phone

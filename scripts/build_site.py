@@ -14,6 +14,8 @@ import qrcode
 import qrcode.image.svg
 import yaml
 
+from listing import DEFAULT_LOCALE, read_text
+
 ROOT = Path(__file__).resolve().parent.parent
 REPO = ROOT / "repo"
 SITE = ROOT / "_site"
@@ -70,7 +72,7 @@ for meta_file in sorted((ROOT / "metadata").glob("*.yml")):
         {icon_html}
         <div>
           <h3>{html.escape(meta['Name'])} <span>{html.escape(latest.get('versionName', ''))}</span></h3>
-          <p>{html.escape(meta['Summary'])}</p>
+          <p>{html.escape(read_text(ROOT, pkg, DEFAULT_LOCALE, 'summary') or '')}</p>
         </div>
       </a>""")
 

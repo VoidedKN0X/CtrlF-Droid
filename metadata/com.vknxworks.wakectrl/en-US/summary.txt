@@ -1,0 +1,1 @@
+Keep the screen awake per app, while charging or with a Bluetooth device

@@ -1,0 +1,1 @@
+Private, offline gallery with an encrypted vault and no trash bin

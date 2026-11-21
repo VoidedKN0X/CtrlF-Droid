@@ -1,0 +1,1 @@
+Control your AdGuard Home DNS server from your phone
