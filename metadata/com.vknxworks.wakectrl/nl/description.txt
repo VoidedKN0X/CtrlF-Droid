@@ -1,0 +1,18 @@
+Houdt het scherm van je telefoon aan wanneer jij dat wilt: met de hand, voor een bepaalde tijd, of automatisch terwijl gekozen apps open zijn, tijdens het laden of terwijl een Bluetooth-toestel verbonden is.
+
+* Met de hand wakker houden, met een optionele timer, vanuit de app, een snelle-instellingentegel, een startschermwidget of een snelkoppeling
+* AppWake: blijft aan terwijl de apps die je kiest op de voorgrond staan
+* ChargeWake: blijft aan tijdens het laden, optioneel alleen bij een bepaald type lader
+* BTWake: blijft aan terwijl een gekozen Bluetooth-toestel verbonden is
+* Optionele helderheid zolang het scherm aan gehouden wordt, en "Dimmen toestaan"
+* Stopt vanzelf bij een lage batterij (met een uitzondering), en herinnert je na 3 uur
+* Andere apps (Tasker, Home Assistant) kunnen het aan- of uitzetten, alleen als jij dat toestaat
+* App-vergrendeling met eigen pincode en vingerafdruk, Verbergen in screenshots en Verbergen in recente apps
+
+Rechten: wakelock en een voorgronddienst (om het scherm aan te houden), meldingen, systeeminstellingen wijzigen (optioneel, voor de helderheid), gebruikstoegang (optioneel, voor AppWake: alleen welke app op de voorgrond staat), Bluetooth verbinden (optioneel, voor BTWake), starten bij opstarten, uitzondering op batterijoptimalisatie (optioneel), biometrie (app-vergrendeling). Geen internet en geen "Weergeven over andere apps". Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. WakeCtrl heeft helemaal geen internettoestemming.
+
+Open source en openlijk gebouwd: WakeCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

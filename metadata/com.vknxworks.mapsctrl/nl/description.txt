@@ -1,0 +1,16 @@
+Kaarten en navigatie die offline werken: download één keer de kaarten die je nodig hebt, en zoeken, routes en navigatie draaien op je telefoon. MapsCtrl heeft een eigen kaartstijl en gebruikt gegevens van OpenStreetMap, getekend met Mapsforge en routes berekend met BRouter.
+
+* Offline vectorkaarten van elk land of elke regio, in de eigen dag- en nachtstijl van MapsCtrl
+* Offline zoeken op naam, adres, categorie en coördinaten
+* Routes met de auto, de fiets en te voet, berekend op de telefoon
+* Navigatie met gesproken aanwijzingen, snelheidslimieten, waarschuwingen voor flitspalen en een nieuwe route als je afwijkt
+* Bewaarde plaatsen, ritten opnemen, GPX importeren en exporteren
+* Optioneel je aankomsttijd delen via je eigen ntfy-server (standaard uit; nooit je positie)
+
+Rechten: locatie (alleen op de telefoon, nergens naartoe gestuurd), internet (alleen om de kaarten, zoekgegevens en routegegevens te downloaden die jij kiest, en voor ntfy als je dat aanzet), en een voorgronddienst voor locatie tijdens navigatie en het opnemen van ritten. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of de locatiebibliotheek van Google, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. Je locatie, zoekopdrachten en routes verlaten nooit de telefoon.
+
+Open source en openlijk gebouwd: MapsCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

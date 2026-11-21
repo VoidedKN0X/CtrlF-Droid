@@ -1,0 +1,17 @@
+Een spraakrecorder voor spraaknotities, gesprekken en muziek, met een live niveaumeter. Hij blijft opnemen met het scherm uit, en bewaart elke opname in zijn eigen privéopslag tot je ze deelt of een kopie bewaart.
+
+* Opnemen met een timer en live niveaumeter, Pauzeren en Hervatten, Stoppen en bewaren, en Weggooien, ook met het scherm uit of in een andere app, met Pauzeren en Stoppen in de melding
+* Kwaliteit: Standaard en Hoog (AAC .m4a) of Klein (Opus .ogg), mono of stereo, en de microfoon afgestemd op normaal geluid, spraak (minder ruis en echo) of onbewerkt voor muziek
+* Lijst met opnames met naam, datum, lengte en grootte, zoeken, en een speler met spoelen en snelheid van 0,75× tot 2×
+* Standaard privé: opnames staan in de eigen opslag van RecorderCtrl, die andere apps niet kunnen lezen. Deel er een, of bewaar een kopie in de map Recordings van je telefoon, wanneer je wilt
+* Herstelt afgebroken opnames als de telefoon uitviel of de app tijdens het opnemen gestopt werd, zolang het bestand nog leesbaar is
+* Apps die om een spraakopname vragen, krijgen die van RecorderCtrl, met toegang tot alleen dat ene bestand
+* App-vergrendeling met pincode en vingerafdruk, en Verbergen in screenshots / Verbergen in recente apps
+
+Rechten: microfoon (alleen terwijl je opneemt), voorgronddienst voor de microfoon (opnemen met het scherm uit of in een andere app), meldingen (de melding Opname) en biometrie (alleen om te ontgrendelen met je vingerafdruk). Geen internet of andere toestemming. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-bibliotheken, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. RecorderCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met iets.
+
+Open source en openlijk gebouwd: RecorderCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

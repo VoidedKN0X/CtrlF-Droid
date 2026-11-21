@@ -1,0 +1,18 @@
+Beheer je OpenWrt-router vanaf je telefoon: een snel alternatief voor LuCI, gemaakt voor aanraking, via dezelfde ubus-API die LuCI gebruikt.
+
+* Overzicht met live WAN-doorvoer, CPU, geheugen, opslag, WAN- en IPv6-status, wifi-radio's en een lijst van wat aandacht vraagt
+* Elk toestel op je netwerk met fabrikant, verbinding, signaal en lease, en acties: vaste lease, loskoppelen van wifi, internet blokkeren, Wake-on-LAN, notities
+* Wifi en gastenwifi, DHCP en vaste leases, port forwards en interfaces
+* Diensten, pakketupdates (apk of opkg), het systeemlogboek, back-ups van de configuratie en herstarten
+* Elke riskante wijziging toegepast met de rollback van OpenWrt: als een wijziging je buitensluit, maakt de router ze zelf ongedaan
+* Meldingen als de router of WAN uitvalt of terugkomt, bij nieuwe toestellen en pakketupdates, gewekt door je zelfgehoste ntfy
+* Startschermwidget, een snelle-instellingentegel voor gastenwifi en app-snelkoppelingen
+* Meerdere routers, een aparte login met zo weinig mogelijk rechten (zie de README), alleen-lezenmodus, app-vergrendeling met eigen pincode en optioneel vingerafdruk, certificaat-pinning en bescherming tegen screenshots
+
+Vereist OpenWrt met LuCI (uhttpd, rpcd en luci-base), en Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan het OpenWrt-project.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
+
+Open source en openlijk gebouwd: WrtCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

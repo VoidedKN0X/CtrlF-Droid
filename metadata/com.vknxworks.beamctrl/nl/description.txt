@@ -1,0 +1,20 @@
+Maak van de infrarood-blaster (IR) van je telefoon een tv-afstandsbediening.
+
+* Codebibliotheek met meer dan 8.500 afstandsbedieningen, ingebouwd en offline
+* Probeer elke knop uit voor je een afstandsbediening bewaart
+* Zet elke tv uit door alle aan/uit-codes voor tv's af te gaan
+* Kant-en-klare afstandsbedieningen voor Samsung, LG, Sony, Philips en Vizio, plus Zoek mijn tv
+* Flipper Zero .ir-bestanden importeren en exporteren, elke afstandsbediening bewerken of er knop per knop een maken
+* Volledige tv-indeling met volume-, kanaal- en pijltjestoetsen die herhalen als je ze ingedrukt houdt
+* NEC, Samsung, Sony SIRC, RC5/RC6, Pronto en ruwe codes
+* Back-up en herstel van alle afstandsbedieningen in één bestand
+* App-vergrendeling met eigen pincode en optioneel ontgrendelen met vingerafdruk
+* Donkere en lichte thema's die je telefoon volgen, en een indeling voor tablets en vouwtelefoons
+
+Vereist een telefoon met een ingebouwde IR-blaster, met Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. BeamCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met iets.
+
+Open source en openlijk gebouwd: BeamCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

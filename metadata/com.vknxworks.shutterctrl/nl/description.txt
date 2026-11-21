@@ -1,0 +1,14 @@
+Maakt verbinding met Canon-camera's via wifi (PTP/IP), op het eigen netwerk van de camera of je wifi thuis, zonder Canon-account.
+
+* Door de kaart bladeren met miniaturen en JPEG en RAW downloaden
+* Ontspanner op afstand en live beeld met diafragma, sluitertijd, ISO en belichtingscorrectie
+* Intervalometer
+* Camerafirmware overzetten vanaf een .FIR-bestand dat je bij Canon downloadt
+
+Rechten: internet en netwerkstatus (alleen naar de camera op je lokale netwerk), wifi-multicast (om de camera te vinden), een voorgronddienst en meldingen (intervalometer), biometrie (app-vergrendeling). Geen locatie en geen Bluetooth. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. ShutterCtrl neemt nooit contact op met Canon.
+
+Open source en openlijk gebouwd: ShutterCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

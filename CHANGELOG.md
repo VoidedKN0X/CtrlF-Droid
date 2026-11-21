@@ -2,6 +2,19 @@
 
 Changes to the CtrlF-Droid repo itself: how it checks, signs and publishes the Ctrl apps. Each app's own changes are in that app's changelog and show up as "What's new" in your F-Droid client.
 
+## 2026-11-21
+
+### New
+
+- **Every listing in Dutch.** All 37 apps now have a Dutch summary and description next to the English one. F-Droid, Droid-ify and Neo Store show the listing in your phone's language: Dutch on a phone set to Dutch, English on every other phone. "What's new" stays in English, because it comes from each app's English release notes.
+- **Room for screenshots.** A listing can now show screenshots: real screenshots of an app go in `metadata/<package>/en-US/phoneScreenshots/` (01.png, 02.png …) and F-Droid publishes them with the app. None are added yet; they will be taken from the apps themselves.
+
+### Changed
+
+- **The listing text moved out of the `.yml` files.** Each app's summary and description now live in `metadata/<package>/en-US/summary.txt` and `description.txt`, with the Dutch ones in `metadata/<package>/nl/`. This is the layout F-Droid documents for translated listings: a `Summary` or `Description` in the `.yml` would be shown on every phone and hide the translations. The English text is unchanged, except LumenCtrl's summary, which was 83 characters and is now 80 ("…AI masks, AI Denoise, HDR"), because F-Droid cuts summaries off after 80.
+- **The listing check covers the new files.** `scripts/check_metadata.py` (the first step of every run, with the rules in the new `scripts/listing.py`) now also stops the run when an app has no English summary or description, when a summary is more than one line or longer than 80 characters or a description longer than 4000, when a `.yml` still has `Summary` or `Description`, when a language folder isn't a language code F-Droid understands (like `nl_BE`), when a listing folder holds a file F-Droid wouldn't use, or when a screenshot isn't a real PNG or JPEG, is over 4 MB or one of more than 12. An app without a Dutch listing is only a warning.
+- The README explains where the listing text, the translations and the screenshots go.
+
 ## 2026-11-20
 
 ### Fixed

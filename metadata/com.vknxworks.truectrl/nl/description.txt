@@ -1,0 +1,22 @@
+Volg en beheer je TrueNAS-server (25.04 of nieuwer) vanaf je telefoon: een snel alternatief voor de webinterface, gemaakt voor aanraking.
+
+* Overzicht met een lijst van wat aandacht vraagt, een systeemkaart, live grafieken en je pools
+* Live waarschuwingen met wegklikken en terugzetten
+* Pools met status, ruimte en indeling, en scrubs met live voortgang
+* Datasets: aanmaken, quota, versleuteling vergrendelen en ontgrendelen, en verwijderen met een voorbeeld
+* Schijven met temperaturen, grafieken en SMART-status
+* Taken voor snapshots, replicatie, cloudsynchronisatie en rsync; snapshots maken, terugzetten en klonen
+* SMB- en NFS-shares, wie verbonden is, en de diensten erachter
+* Apps en de app-catalogus, jobs, updates, netwerk, de TrueNAS-shell, herstarten en afsluiten
+* Meldingen van controles op de achtergrond, en TrueNAS-waarschuwingen gepusht via ntfy
+* Widgets en een snelle-instellingentegel
+* Meerdere servers, API-sleutel of wachtwoord met tweestapsverificatie; de laatste toestand blijft op het scherm als je offline bent
+* Alleen-lezenmodus, getypte bevestigingen, app-vergrendeling met eigen pincode en vingerafdruk, certificaat-pinning en blokkeren van screenshots
+
+HTTPS op je TrueNAS is aangeraden (een zelfondertekend certificaat is prima); gewone HTTP alleen voor je eigen server, na een waarschuwing, met aanmelden via wachtwoord. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan iXsystems.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
+
+Open source en openlijk gebouwd: TrueCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

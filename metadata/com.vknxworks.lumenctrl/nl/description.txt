@@ -1,0 +1,21 @@
+Een foto- en video-editor die werkt zoals raw-editors op de computer: elke wijziging is niet-destructief, het origineel wordt nooit aangeraakt, en de hele look wordt live op de GPU van de telefoon gerenderd. AI-maskers, AI Denoise en HDR draaien allemaal op de telefoon zelf.
+
+* Bewerkingstools: licht, curven, kleur met een pipet voor de witbalans, een kleurenmixer, kleurgradering, effecten (textuur, helderheid, ontnevelen, vignet, korrel, gloed), detail, lenscorrecties en lensvervaging, met een live histogram
+* Maskers: lineair, radiaal, luminantie- en kleurbereik, elk met eigen lokale schuifregelaars
+* Offline AI-maskers: selecteer met één tik het onderwerp, de achtergrond, personen, de huid van gezicht of lichaam, haar, kleren of de lucht
+* Offline AI Denoise (Kwaliteit of Snel), live ingemengd met een schuifregelaar Hoeveelheid
+* Herstellen en klonen, bijsnijden met vaste verhoudingen, draaien, spiegelen, automatisch rechtzetten en perspectief
+* Voorinstellingen, een bewerking kopiëren en plakken op andere foto's, ongedaan maken en opnieuw, een geschiedenis met namen en bewaarde versies
+* HDR: bewerken en bekijken in HDR, Ultra HDR-JPEG's exporteren die er ook op SDR-schermen goed uitzien, en 2 tot 7 bracketingopnames samenvoegen tot één HDR-foto
+* Video: dezelfde looks op video's, plus inkorten, dempen, snelheid en reels uit meerdere clips
+* Bibliotheek met zoeken, beoordelingen, vlaggen, albums, diavoorstelling en collage; importeren via de fotokiezer, de camera, elke app, of rechtstreeks van een camera via USB
+* Exporteren naar JPEG, PNG of WebP, met je locatie standaard uit de metadata verwijderd, een optioneel watermerk, en exporteren in bulk
+* App-vergrendeling met vingerafdruk, gezicht of je schermvergrendeling, en Verbergen in screenshots / Verbergen in recente apps
+
+Rechten: biometrie (alleen voor de app-vergrendeling). Geen toestemming voor internet, opslag, camera, locatie of fotobibliotheek: importeren gaat via de fotokiezer van Android of de app waaruit je deelt, en exports worden opgeslagen via de mediaopslag van Android. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon met OpenGL ES 3.0.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of Google-SDK's, en de app neemt nooit contact op met Google. De AI-modellen draaien op LiteRT, de opensource-engine (Apache 2.0) voor op het toestel, die geen Google-software op de telefoon nodig heeft. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. LumenCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met iets. De AI-modellen zitten in de app, en geen enkele foto verlaat ooit de telefoon.
+
+Open source en openlijk gebouwd: LumenCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

@@ -1,0 +1,16 @@
+Een camera voor wie de eigen gegevens van de sensor wil. CameraCtrl vraagt je telefoon welke cameramodi hij aanbiedt, lens per lens, en laat je in RAW (DNG) fotograferen op elke lens die het heeft.
+
+* RAW16, RAW12 en RAW10 opgeslagen als DNG; RAW + JPEG, alleen RAW of JPEG
+* Modus voor maximale resolutie waar Android die aanbiedt
+* Elke lens: de multicamera met knijpzoom en elke fysieke lens apart
+* Pagina met cameramodi die alles toont wat elke lens aanbiedt
+* Pro-bediening: ISO, sluitertijd, scherpstelling, witbalans, belichtingscorrectie
+* Tikken om scherp te stellen, raster, timer, zaklamp; video in 4K of 1080p in HEVC of H.264
+
+Rechten: camera, microfoon (optioneel, voor geluid bij video), biometrie (app-vergrendeling). Geen internet en geen locatie: geen enkele foto draagt ooit je positie. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. CameraCtrl heeft helemaal geen internettoestemming.
+
+Open source en openlijk gebouwd: CameraCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

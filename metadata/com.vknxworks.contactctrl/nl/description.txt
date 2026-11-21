@@ -1,0 +1,21 @@
+Een contacten-app die de contacten op je telefoon en in je accounts (de telefoon zelf, DAVx⁵, Exchange en andere) toont, doorzoekt, toevoegt en bewerkt, .vcf-bestanden importeert en exporteert, en andere apps de contactkiezers geeft die ze verwachten. Hij houdt zelf geen kopie van je contacten bij.
+
+* Snel zoeken op namen, bijnamen, telefoonnummers (elk deel, met of zonder landcode) en e-mailadressen; accenten maken niet uit
+* Alfabetische lijst met letterkoppen en favorieten bovenaan; voornaam of achternaam eerst, gesorteerd op voornaam of achternaam
+* Contactpagina met bellen, berichten en e-mailen in één tik, elk nummer, e-mailadres, adres, website, datum en notitie; houd iets ingedrukt om het te kopiëren
+* Namen, telefoonnummers, e-mailadressen en adressen met hun labels toevoegen en bewerken, bedrijf en functie, verjaardagen en andere datums, websites, notities en een foto
+* Veilig met elk account: alleen wat veranderd is wordt weggeschreven, en alleen naar accounts die wijzigingen terug synchroniseren. Contacten van messengers zoals WhatsApp of Signal worden getoond maar nooit gewijzigd
+* Kies waar nieuwe contacten terechtkomen: alleen op deze telefoon, of in een sync-account zoals DAVx⁵
+* Tabblad Favorieten, een beltoon per contact, en een contact delen als .vcf-bestand
+* Selecteer meerdere contacten om ze in één keer te delen, als favoriet te markeren of te verwijderen
+* .vcf-bestanden importeren en exporteren (vCard 2.1, 3.0 en 4.0, met foto's), waarbij dubbels bij het importeren worden overgeslagen
+* "Aan contacten toevoegen", "contact bewerken" en de kiezers voor contacten, telefoonnummers, e-mailadressen en adressen voor andere apps; de app die het vroeg, krijgt alleen waar jij op tikt
+* App-vergrendeling met pincode en vingerafdruk, en Verbergen in screenshots / Verbergen in recente apps
+
+Rechten: contacten (lezen, en ze wijzigen als jij dat vraagt), rechtstreeks telefoonnummers bellen (optioneel, zodat tikken op een nummer het belt) en biometrie (alleen om te ontgrendelen met je vingerafdruk). Geen toestemming voor internet, locatie, opslag, microfoon of camera. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-bibliotheken, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. ContactCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met iets.
+
+Open source en openlijk gebouwd: ContactCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

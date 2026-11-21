@@ -1,0 +1,22 @@
+Een bestandsbeheerder met netwerkopslag ingebouwd.
+
+* Interne opslag, SD-kaarten en USB-sticks
+* NFS v3/v4, SMB 2/3, SFTP, FTP/FTPS en WebDAV vanuit één knop Netwerk toevoegen
+* Netwerkbestanden streamen en openen in elke app, en je servers in de bestandskiezer van Android
+* Kopiëren, verplaatsen, hernoemen en verwijderen op de achtergrond, tussen telefoon en servers
+* ZIP, 7z, RAR, TAR en meer openen als mappen, en comprimeren naar ZIP, 7z of TAR met optioneel AES-256-wachtwoorden
+* Tabbladen, en twee mappen naast elkaar op tablets, vouwtelefoons en in liggende stand
+* Fotoweergave, ook voor foto's op servers en in archieven
+* Opslaan in FilesCtrl vanuit het deelmenu van elke app
+* Controlesommen, meerdere items selecteren, zoeken, bladwijzers en snelkoppelingen op je startscherm
+* Ingebouwde teksteditor
+* Alleen-lezen-servers en verbindingen die op vingerafdruk gecontroleerd worden
+* Versleutelde wachtwoorden en app-vergrendeling met pincode en vingerafdruk; donkere en lichte thema's die je telefoon volgen
+
+Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon. Geen root nodig; toegang tot alle bestanden is alleen voor de eigen opslag van je telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
+
+Open source en openlijk gebouwd: FilesCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

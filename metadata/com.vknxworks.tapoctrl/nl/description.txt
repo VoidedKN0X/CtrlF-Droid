@@ -1,0 +1,16 @@
+Bedient TP-Link Tapo-stekkers en -lampen rechtstreeks op je thuisnetwerk (KLAP), zonder de cloud of app van TP-Link.
+
+* Toestellen vinden op je wifi of toevoegen via IP-adres
+* Aan/uit, helderheid, kleurtemperatuur en kleur
+* Energieverbruik en kosten voor stekkers die energie meten
+* Hernoemen, toestelinfo, en firmware-updates die het toestel zelf downloadt
+* Wijzigt een toestel alleen als je op de bediening tikt: verversen en zoeken lezen alleen
+* Je Tapo-login wordt alleen bewaard als de twee hashes die de toestellen controleren, versleuteld op de telefoon
+
+Rechten: internet en netwerkstatus, alleen voor je thuisnetwerk (TapoCtrl weigert elk adres daarbuiten), biometrie (app-vergrendeling). Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. TapoCtrl neemt nooit contact op met TP-Link.
+
+Open source en openlijk gebouwd: TapoCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

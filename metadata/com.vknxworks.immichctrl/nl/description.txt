@@ -1,0 +1,22 @@
+Een native Android-app voor zelfgehoste Immich-fotoservers (2.x en 3.x).
+
+* Snelle tijdlijn gegroepeerd per dag of maand, met de foto's van je telefoon ertussen
+* Automatische back-up met opties voor alleen wifi en alleen tijdens het laden, albumsynchronisatie en ruimte vrijmaken
+* Herinneringen, diavoorstellingen en live updates van andere toestellen
+* Weergave met bewerken, tekst uit foto's, gezichten, stapels en datum/locatie wijzigen
+* Albums, gedeelde albums, offline albums en dubbels nakijken
+* Personen, plaatsen, kaart, tags, mappen, archief, prullenbak en vergrendelde map
+* Slim zoeken met filters
+* Gedeelde links en delen met partners
+* App-vergrendeling, alleen-lezenmodus, locatie verwijderen bij delen, schakelaar Kaarten tonen
+* Startschermwidgets en een snelle-instellingentegel voor back-up
+* Thuis- en openbaar adres: jij kiest welk adres de app gebruikt; hij wisselt nooit vanzelf
+* Beheertools: gebruikers, taken, opslag en serverwaarschuwingen
+
+Vereist een Immich 2.x- of 3.x-server, en Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
+
+Open source en openlijk gebouwd: ImmichCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

@@ -1,0 +1,21 @@
+Een Matrix-chatclient in de geest van Element X, gebouwd op de Matrix Rust SDK.
+
+* Werkt met matrix.org, openbare servers of je eigen homeserver
+* Aanmelden met OAuth, wachtwoord, single sign-on of een QR-code, en een nieuw toestel koppelen met een QR-code
+* End-to-end-versleuteling met toestelverificatie en sleutelback-up
+* Antwoorden, threads, reacties, bewerkingen, peilingen, spraakberichten, bestanden en locaties op een OpenStreetMap-kaart
+* Zoeken in chats, ook versleutelde, en een pagina met media en bestanden per chat
+* Pushmeldingen via ntfy, met een controle op de achtergrond als terugval
+* Spraak- en videogesprekken via je eigen server (MatrixRTC/Element Call, werkt met Element X en Element Web)
+* Linkvoorbeelden, concepten en zes stijlen voor chatballonnen
+* Ruimtes en privéchats aanmaken, openbare ruimtes verkennen, moderatie
+* Lijst van toestellen, en app-vergrendeling met eigen pincode en optioneel vingerafdruk
+* Indeling met twee panelen op tablets en vouwtelefoons
+
+Vereist een server met Simplified Sliding Sync (Synapse 1.114 of nieuwer, Conduit, Conduwuit of Tuwunel), en Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
+
+Open source en openlijk gebouwd: ChatCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

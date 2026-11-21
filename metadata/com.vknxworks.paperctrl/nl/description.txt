@@ -1,0 +1,21 @@
+Scan papier naar je zelfgehoste Paperless-ngx-server en blader door je documenten.
+
+* Documentscanner met randdetectie, automatisch vastleggen, meerdere pagina's en filters, of toevoegen uit je galerij
+* Titel, tags, correspondent en ASN vóór het uploaden, met het scannen van ASN-labels
+* Uploadwachtrij die offline werkt, en Delen met PaperCtrl vanuit elke app
+* Inbox met vegen en suggesties van Paperless
+* Documenten met zoeken in de volledige tekst, filters, bewaarde weergaven en bulkbewerkingen
+* Documentweergave met notities, geschiedenis en deellinks
+* Paginabeheer: pagina's op je server verwijderen, herschikken, draaien en splitsen
+* Tags, correspondenten, types, opslagpaden, aangepaste velden en prullenbak beheren
+* Meldingen, een dagelijkse herinnering voor je inbox en push vanuit Paperless via ntfy
+* Widget, snelle-instellingentegel en snelkoppelingen om te scannen
+* Meerdere servers, aanmelden in twee stappen, app-vergrendeling en blokkeren van screenshots
+
+Vereist een recente Paperless-ngx-server, en Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan Paperless-ngx.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
+
+Open source en openlijk gebouwd: PaperCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

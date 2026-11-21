@@ -1,0 +1,22 @@
+Beheer je Proxmox VE 8- of 9-server vanaf je telefoon: een snel alternatief voor de webinterface, gemaakt voor aanraking.
+
+* Overzicht met live grafieken van de node en een lijst van wat aandacht vraagt
+* Alle containers en VM's met gebruik, tags, zoeken, sorteren en aan/uit-acties in bulk, en nieuwe aanmaken
+* Gastpagina's met grafieken, aan/uit-bediening, IP-adressen, notities, resources, opties en firewall
+* Cores, geheugen en tags aanpassen, schijven vergroten en verplaatsen, gasten klonen en sjablonen maken
+* Consoles voor containers en VM's, en een shell op de node
+* Snapshots, back-ups en herstellen
+* Opslag: inhoud, ISO uploaden, containersjablonen, schijven met SMART-status, ZFS, LVM en back-uptaken
+* Taken met live logs, filters op geschiedenis en Stoppen
+* Node: diensten, updates met changelogs, netwerk en SDN, herstarten en afsluiten, Wake-on-LAN
+* Meldingen via ntfy met controles op de achtergrond als terugval, startschermwidgets en een snelle-instellingentegel
+* Meerdere servers, API-token of wachtwoord met tweestapsverificatie; de laatste toestand blijft op het scherm als je offline bent
+* Alleen-lezenmodus, getypte bevestigingen voor gevaarlijke acties, app-vergrendeling met eigen pincode en optioneel vingerafdruk, certificaat-pinning en bescherming tegen screenshots
+
+Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon. Onofficiële app, niet verbonden aan Proxmox Server Solutions.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
+
+Open source en openlijk gebouwd: ProxCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

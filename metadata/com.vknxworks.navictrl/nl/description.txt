@@ -1,0 +1,22 @@
+Een volledige muziekspeler voor zelfgehoste Navidrome-servers.
+
+* Tabblad Nummers met je hele bibliotheek, van A tot Z of op datum toegevoegd
+* Alles shufflen (een eindeloze willekeurige wachtrij) en een tabblad Favorieten voor nummers, albums en artiesten
+* Tabblad Afspeellijsten: je Navidrome-afspeellijsten afspelen, shufflen, downloaden, aanmaken, hernoemen, verwijderen en bewerken
+* Afspelen op de achtergrond met bediening op het vergrendelscherm en via Bluetooth
+* Naadloos afspelen, crossfade, ReplayGain en een equalizer
+* Gesynchroniseerde songteksten, slaaptimer en mixen van gelijkaardige nummers
+* Wachtrij Hierna die je kunt herschikken en die een herstart overleeft, en een wachtrij van een ander toestel verderzetten
+* Downloads om offline te luisteren en een cache van afgespeelde nummers
+* Scrobbelen naar Last.fm en ListenBrainz via Navidrome
+* Album- en artiestpagina's, zoeken en Aan afspeellijst toevoegen
+* Meerdere servers en accounts; aparte kwaliteit voor wifi en mobiele data
+* App-vergrendeling met eigen pincode en optioneel ontgrendelen met vingerafdruk
+
+Vereist een Navidrome-server, en Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook.
+
+Open source en openlijk gebouwd: NaviCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

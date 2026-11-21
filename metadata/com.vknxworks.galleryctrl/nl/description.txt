@@ -1,0 +1,18 @@
+Een galerij voor de foto's en video's op je telefoon, waar ze al staan. Geen cloud, geen account en geen AI-dienst; privéfoto's gaan in een versleutelde kluis, en wat je verwijdert is definitief weg.
+
+* Foto's gegroepeerd per dag, Op deze dag, albums voor elke map, Favorieten en Video's
+* Weergave met zoom (scherper naarmate je inzoomt op grote foto's), Ultra HDR, video afspelen en diavoorstellingen
+* Info met camera, lens, belichting en locatie; zoeken op naam, map of datum
+* Delen zonder je locatie (standaard aan)
+* Dubbels zoeken, waarbij de beste foto bewaard blijft
+* Versleutelde kluis (AES-256-GCM, sleutel in de beveiligde hardware van de telefoon), optioneel achter je pincode
+* Verwijderen is verwijderen: geen prullenbak
+* Bewerken in LumenCtrl of elke andere editor
+
+Rechten: foto's en video's (alle, of alleen degene die jij kiest), medialocatie (alleen op de telefoon getoond, en verwijderd uit gedeelde kopieën), biometrie (app-vergrendeling). Geen internet en geen toegang tot "alle bestanden". Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. GalleryCtrl heeft helemaal geen internettoestemming.
+
+Open source en openlijk gebouwd: GalleryCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.
