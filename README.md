@@ -72,11 +72,15 @@ F-Droid is an app store for free and open-source Android apps. You don't need a 
 Every 3 hours (and on every push), a GitHub Actions workflow:
 
 1. Reads [`apps.txt`](apps.txt) and every listing in `metadata/`, and stops straight away if one of them has a mistake in it.
-2. Downloads the latest release APK of each app listed in `apps.txt`, and turns its release notes into the app's "What's new". If GitHub doesn't answer or a download breaks off, it tries again a few times and then stops; an app is only skipped when it has no release, or no APK in its latest release.
-3. Checks every APK before it goes in: its package must belong to the repo it came from, and its signature must verify with Google's `apksigner` and come from that app's own release key (pinned in `AllowedAPKSigningKeys`). A built-in self-test checks that forged APKs are rejected. If any check fails, nothing is published and the current repo stays live.
+2. Downloads the latest release APK of each app listed in `apps.txt`, plus the APKs of the two releases before it, so each app can be rolled back a version or two. Each version's release notes become its "What's new". If GitHub doesn't answer or a download breaks off, it tries again a few times and then stops; an app is only skipped when it has no release, or no APK in its latest release. If the APKs together would get near GitHub Pages' 1 GB limit, the oldest rollback copies are left out first; the latest version of an app never is.
+3. Checks every APK before it goes in, the rollback copies included: it must match the SHA-256 GitHub lists for the release file, its package must belong to the repo it came from, a rollback copy must be an older version than the latest, and its signature must verify with Google's `apksigner` and come from that app's own release key (pinned in `AllowedAPKSigningKeys`). A built-in self-test checks that forged APKs are rejected. If any check fails, nothing is published and the current repo stays live.
 4. Compares the apps it has with the repo that is live right now, once before signing and once on the finished index. If an app that is live and still in `apps.txt` would be missing, nothing is published and the current repo stays live.
 5. Runs `fdroid update` from the official [F-Droid tools](https://gitlab.com/fdroid/fdroidserver) to build and sign the repo index.
-6. Publishes the repo and the landing page to GitHub Pages. The landing page lists every app in the signed index, with the number of apps next to the Apps heading.
+6. Publishes the repo and the website to GitHub Pages, all built from the signed index:
+   - the [landing page](https://voidedkn0x.github.io/CtrlF-Droid/) with every app and when the repo was last updated,
+   - a page per app with its description, screenshots (once added), a plain-language summary of its permissions and every version in the repo,
+   - a [verification page](https://voidedkn0x.github.io/CtrlF-Droid/verify.html) with each APK's SHA-256, signing certificate, GitHub release and build attestation, and how to check them yourself,
+   - an [Atom feed](https://voidedkn0x.github.io/CtrlF-Droid/feed.xml) of new versions, for any feed reader.
 
 The APKs are the same signed builds as on each app's Releases page.
 
