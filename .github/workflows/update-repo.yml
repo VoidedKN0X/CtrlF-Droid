@@ -19,6 +19,11 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      # For the check after publishing: what this run signed (all public information).
+      fingerprint: ${{ steps.published.outputs.fingerprint }}
+      timestamp: ${{ steps.published.outputs.timestamp }}
+      packages: ${{ steps.published.outputs.packages }}
     permissions:
       contents: read   # check out the repo; app releases are fetched from public repos
     steps:
@@ -302,6 +307,22 @@ jobs:
         # live now and still in apps.txt must be in it, or nothing is published.
         run: python scripts/check_published.py index "$RUNNER_TEMP/published-index-v1.json" repo/index-v1.json
 
+      - name: Note what is being published
+        id: published
+        run: |
+          set -euo pipefail
+          python - >> "$GITHUB_OUTPUT" <<'PY'
+          import json, os, re, zipfile
+          entry = json.loads(zipfile.ZipFile("repo/entry.jar").read("entry.json"))
+          index = json.load(open("repo/index-v1.json", encoding="utf-8"))
+          packages = sorted(p for p, v in index["packages"].items() if v)
+          assert all(re.fullmatch(r"[A-Za-z0-9_.]+", p) for p in packages)
+          assert re.fullmatch(r"[0-9A-F]{64}", os.environ["FINGERPRINT"])
+          print(f"fingerprint={os.environ['FINGERPRINT']}")
+          print(f"timestamp={int(entry['timestamp'])}")
+          print(f"packages={','.join(packages)}")
+          PY
+
       - name: Build the website
         run: python scripts/build_site.py "$FINGERPRINT" "$RUNNER_TEMP/releases.jsonl"
 
@@ -321,3 +342,49 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  check-live:
+    # After publishing: download the live repo the way a store app does (signature and
+    # fingerprint checked by fdroidserver), wait until it is the index just signed, and
+    # check that every app is in it and every file it lists is served with the right size.
+    # Then the same for each mirror in config/mirrors.yml, as a warning only (a mirror
+    # syncs on its own schedule, so it may still be behind).
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read   # check out the repo for the check script and config/mirrors.yml
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+
+      - name: Install F-Droid tools
+        run: pip install --require-hashes -r .github/fdroid-requirements.txt
+
+      - name: Check that the live repo serves every app
+        env:
+          FINGERPRINT: ${{ needs.build.outputs.fingerprint }}
+          TIMESTAMP: ${{ needs.build.outputs.timestamp }}
+          PACKAGES: ${{ needs.build.outputs.packages }}
+        run: |
+          set -euo pipefail
+          python scripts/mirror_sync.py --check \
+            "https://voidedkn0x.github.io/CtrlF-Droid/repo?fingerprint=$FINGERPRINT" \
+            --timestamp "$TIMESTAMP" --packages "$PACKAGES"
+
+      - name: Check the mirrors
+        if: hashFiles('config/mirrors.yml') != ''
+        env:
+          FINGERPRINT: ${{ needs.build.outputs.fingerprint }}
+        run: |
+          set -uo pipefail
+          python -c 'import yaml; [print((m["url"] if isinstance(m, dict) else m).rstrip("/")) for m in yaml.safe_load(open("config/mirrors.yml"))]' |
+          while read -r mirror; do
+            if ! python scripts/mirror_sync.py --check "$mirror/repo?fingerprint=$FINGERPRINT"; then
+              echo "::warning::The mirror $mirror doesn't serve the repo correctly (or hasn't synced yet)"
+            fi
+          done

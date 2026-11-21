@@ -17,7 +17,9 @@ F-Droid tools). It exits non-zero unless all of these hold:
     real language code, and every screenshot is a real PNG or JPEG of a sane
     size (see listing.py for the layout),
   * no two listings point at the same SourceCode repo,
-  * every app in apps.txt has a listing.
+  * every app in apps.txt has a listing,
+  * config/mirrors.yml, if there is one, lists https:// mirror addresses ending
+    in /fdroid, the form `fdroid update` accepts.
 A listing whose app is not in apps.txt is only a warning: that is how an app is
 taken out of the repo.
 add_apk.py and `fdroid update` still do the real checks on every APK afterwards.
@@ -101,6 +103,43 @@ def check_listing(meta_file: Path, errors: list):
     return match.group(1)
 
 
+MIRROR_RE = re.compile(r"^https://[A-Za-z0-9.-]+(:[0-9]+)?(/[A-Za-z0-9._~-]+)*/fdroid/?$")
+
+
+def check_mirrors(root: Path, errors: list) -> None:
+    """config/mirrors.yml (optional): extra addresses that serve a copy of this repo.
+
+    `fdroid update` lists them in the signed index, and F-Droid clients use them
+    when the main address can't be reached. Each must be an https:// address whose
+    path ends in /fdroid (the repo is then served at <address>/repo), and mirrors
+    may not also be set in config.yml (fdroid refuses that).
+    """
+    config = yaml.safe_load((root / "config.yml").read_text(encoding="utf-8")) or {}
+    mirrors_file = root / "config" / "mirrors.yml"
+    if "mirrors" in config:
+        errors.append("config.yml: put mirrors in config/mirrors.yml, not in config.yml")
+    if not mirrors_file.is_file():
+        return
+    try:
+        mirrors = yaml.safe_load(mirrors_file.read_text(encoding="utf-8"))
+    except yaml.YAMLError as e:
+        errors.append(f"config/mirrors.yml: not valid YAML ({' '.join(str(e).split())})")
+        return
+    if not isinstance(mirrors, list) or not mirrors:
+        errors.append("config/mirrors.yml: must be a list of addresses (or delete the file)")
+        return
+    canonical = str(config.get("repo_url", "")).rstrip("/").rsplit("/", 1)[0]
+    seen = set()
+    for item in mirrors:
+        url = item.get("url") if isinstance(item, dict) else item
+        if not isinstance(url, str) or not MIRROR_RE.match(url):
+            errors.append(f"config/mirrors.yml: {url!r} must be https://<host>/.../fdroid")
+        elif url.rstrip("/") == canonical or url.rstrip("/") in seen:
+            errors.append(f"config/mirrors.yml: {url} is listed twice or is the main address")
+        else:
+            seen.add(url.rstrip("/"))
+
+
 def main() -> int:
     root = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent
     errors, warnings = [], []
@@ -133,6 +172,8 @@ def main() -> int:
                 f"apps.txt: {app} has no listing (no valid metadata/<package>.yml "
                 f"with SourceCode https://github.com/{app})"
             )
+
+    check_mirrors(root, errors)
 
     for message in warnings:
         print(f"::warning::{annotate(message)}")
