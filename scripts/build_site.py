@@ -426,7 +426,7 @@ landing = f"""
       <li><strong>Built in the open.</strong> Each release is built from that public code by GitHub Actions, not on a personal computer, with a signed build attestation.</li>
       <li><strong>Checked before it's published.</strong> Every app is pinned to its own release signing key. An APK signed by any other key is refused, and nothing is published. Android also refuses updates signed with a different key. <a href="verify.html">Check the hashes and attestations yourself</a>.</li>
       <li><strong>Signed repo.</strong> This repo's index is signed. Your store app checks it against this fingerprint:<br><code>{e(fingerprint)}</code></li>
-      <li><strong>Google-free and telemetry-free.</strong> No Google services, no analytics, no crash reporting, no tracking. The server apps only talk to the servers you add (LijnCtrl to De Lijn's API), and the offline apps have no internet permission at all. Each app's page lists its permissions.</li>
+      <li><strong>Google-free and telemetry-free.</strong> No Google services, no analytics, no crash reporting, no tracking. The apps for your own servers only talk to the servers you add (LijnCtrl talks to De Lijn's API with your own key). The offline apps have no internet permission at all. The apps for your own devices (Tapo plugs, Canon cameras, Cardo intercoms, JBL audio) only talk to those devices, on your network or over Bluetooth, apart from one anonymous firmware check where an app's page says so. MapsCtrl only goes online for the map, routing and elevation downloads you choose and, when you pick Transit, for public transport routes from Transitous. Apps with push notifications use your own ntfy server. Each app's page lists its permissions.</li>
       <li><strong>Honest about how they're made.</strong> The Ctrl series is a one-person project by VoidedKN0X. Much of the code is written with the help of AI (Claude, by Anthropic); I decide what each app does, review the changes and use the apps myself. Found a security problem? Each app's repo has a <em>Security</em> tab to report it privately.</li>
     </ul>
   </section>
@@ -533,7 +533,25 @@ feed = f"""<?xml version="1.0" encoding="utf-8"?>
 
 # --- Write ------------------------------------------------------------------
 
-shutil.copytree(REPO, SITE / "repo")
+# Not published from repo/: `fdroid update` writes status/*.json (its command line, the runner's OS and
+# paths, and the checkout's changed and untracked files) and its own unbranded landing page (index.html with
+# index.png and index.css). Store apps only read entry.jar, index-v1.jar/json, index-v2.json, diff/, the
+# icons, screenshots and APKs, so none of these is needed. Only the top level of repo/ is filtered.
+REPO_NOT_PUBLISHED = {"status", "index.html", "index.png", "index.css"}
+
+
+def _skip_repo_extras(directory, names):
+    return [n for n in names if n in REPO_NOT_PUBLISHED] if Path(directory).resolve() == REPO.resolve() else []
+
+
+shutil.copytree(REPO, SITE / "repo", ignore=_skip_repo_extras)
+# Someone opening the repo address in a browser gets a short branded page instead of a 404.
+repo_page = """
+  <h1>CtrlF-Droid repo</h1>
+  <p>This is the address your F-Droid store app reads the Ctrl apps from. To add the repo, open the
+  <a href="../index.html">CtrlF-Droid page</a> and tap <strong>Add to F-Droid</strong>, or scan its QR code.</p>
+"""
+(SITE / "repo" / "index.html").write_text(page("CtrlF-Droid repo", repo_page, depth=1), encoding="utf-8")
 shutil.copy(ROOT / "assets" / "icon.png", SITE / "ctrlf-droid.png")
 (SITE / "style.css").write_text(STYLE.lstrip(), encoding="utf-8")
 (SITE / "index.html").write_text(page("CtrlF-Droid", landing, description="The VKNXWorks Ctrl series in one F-Droid repo."), encoding="utf-8")

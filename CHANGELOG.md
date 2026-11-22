@@ -2,6 +2,22 @@
 
 Changes to the CtrlF-Droid repo itself: how it checks, signs and publishes the Ctrl apps. Each app's own changes are in that app's changelog and show up as "What's new" in your F-Droid client.
 
+## Unreleased
+
+### Security
+
+- **The repo signing key is meant for `main` only.** The update run's build job (the one that signs the index for all 37 apps) now runs in a GitHub environment called `repo-signing`. Once the signing secrets are moved into that environment and its deployment branches are limited to `main` (a settings change in GitHub, see the README), a workflow run from any other branch, for example a pushed branch with an edited workflow, can no longer read the key. Until the secrets are moved, the run keeps working exactly as before with the repository secrets.
+- **A missing live index no longer switches off the check for disappearing apps.** Before every publish the run compares the apps about to be published with the live repo, so an app can't quietly vanish. If GitHub Pages answered "not found" for the live index, the run took that as a first publish and skipped the check with only a warning, so a misconfigured or briefly missing Pages site could let a run that lost an app publish without the guard. Now a "not found" stops the run like any other error, unless the run was started by hand with the new **First publish** switch on.
+- **Build-runner details are no longer published.** The F-Droid tools write status files next to the repo (`repo/status/running.json` and `update.json`: their command line, the runner's operating system, tool paths and the list of changed and untracked files in the checkout) and their own generic `repo/index.html` page with `index.png`, which linked to fdroid.link. These were copied onto the website. They are now left out; store apps never used them. Opening the repo address in a browser now shows a short CtrlF-Droid page pointing to the main page instead of the generic F-Droid one.
+
+### Fixed
+
+- **The website no longer promises more than the apps do.** "Why you can trust these apps" said the server apps only talk to the servers you add. It now says what each kind of app talks to, like the README: the server apps only your servers (LijnCtrl De Lijn's API with your own key), the offline apps nothing, the device apps only your devices apart from one anonymous firmware check where an app's page says so, MapsCtrl only for the map, routing and elevation downloads you choose and Transitous when you pick Transit, and push notifications through your own ntfy server. The README now names MapsCtrl's routing, elevation and Transitous use too.
+
+### Changed
+
+- **Tests for the publish check.** `tests/test_check_published.py` checks that a "not found" only counts as a first publish when it is allowed, and the update run runs these tests before anything is signed.
+
 ## 2026-11-21
 
 ### Listings

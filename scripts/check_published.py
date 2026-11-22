@@ -7,8 +7,11 @@
 `fetch` downloads the index-v1.json that is live right now (repo_url in
 config.yml) to <published.json>. It tries a few times and exits non-zero if it
 still can't get a readable index, so the run stops and the current repo stays
-live. Only a plain "not found" (HTTP 404: nothing was ever published) is
-accepted; the checks below are then skipped with a warning.
+live. A plain "not found" (HTTP 404) is only accepted as "nothing was ever
+published" when ALLOW_FIRST_PUBLISH=1 is set (the "First publish" switch of a
+manual run); the checks below are then skipped with a warning. Without it a 404
+stops the run like any other error: a misconfigured or briefly missing Pages
+site must never switch off the check for disappearing apps.
 
 `apks` (before the signing key is touched) and `index` (on the index that
 `fdroid update` wrote) compare the apps about to be published with the live
@@ -22,6 +25,7 @@ here, and a wrong or tampered copy can only stop a run, never add or change
 what gets published.
 """
 import json
+import os
 import re
 import sys
 import time
@@ -62,6 +66,11 @@ def packages_of(index, what: str) -> set:
     return names
 
 
+def first_publish_allowed() -> bool:
+    """True only when the run was explicitly started as a first publish (ALLOW_FIRST_PUBLISH=1)."""
+    return os.environ.get("ALLOW_FIRST_PUBLISH", "") == "1"
+
+
 def fetch(out_path: str, url: str = "") -> None:
     if not url:
         config = yaml.safe_load((ROOT / "config.yml").read_text(encoding="utf-8")) or {}
@@ -80,14 +89,19 @@ def fetch(out_path: str, url: str = "") -> None:
             print(f"Published index: {len(published)} apps ({url})")
             return
         except urllib.error.HTTPError as e:
-            if e.code == 404:
+            if e.code == 404 and first_publish_allowed():
                 Path(out_path).write_text(json.dumps(NOTHING_PUBLISHED), encoding="utf-8")
                 print(
-                    f"::warning::No published index at {annotate(url)} (HTTP 404). Treating this "
-                    "as a first publish: the check for disappearing apps is skipped."
+                    f"::warning::No published index at {annotate(url)} (HTTP 404) and this run was "
+                    "started as a first publish: the check for disappearing apps is skipped."
                 )
                 return
             problem = f"HTTP {e.code}"
+            if e.code == 404:
+                problem += (
+                    " - if nothing has ever been published, start the workflow by hand with "
+                    "'First publish' switched on"
+                )
         except (OSError, ValueError) as e:  # network errors, timeouts, bad JSON
             problem = " ".join(str(e).split()) or type(e).__name__
         if attempt < TRIES:
