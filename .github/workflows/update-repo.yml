@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      first_publish:
+        description: "First publish: nothing is live yet, so a missing published index (HTTP 404) is allowed. Leave off otherwise."
+        type: boolean
+        default: false
   schedule:
     # Every 3 hours, so new app releases show up without any manual step
     - cron: "23 */3 * * *"
@@ -19,6 +24,10 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    # The repo signing secrets live in this environment, which only the main branch may use
+    # (Settings > Environments > repo-signing > Deployment branches: main). A workflow run from any
+    # other branch can't read the key that signs the index for every app.
+    environment: repo-signing
     outputs:
       # For the check after publishing: what this run signed (all public information).
       fingerprint: ${{ steps.published.outputs.fingerprint }}
@@ -44,6 +53,9 @@ jobs:
         # A quick read of apps.txt and every metadata/*.yml, so a typo in a listing
         # is named in the first seconds of the run instead of surfacing later.
         run: python scripts/check_metadata.py
+
+      - name: Test the repo scripts
+        run: python -m unittest discover -s tests -v
 
       - name: Find apksigner
         # add_apk.py and `fdroid update` both verify APK signatures with this
@@ -246,6 +258,9 @@ jobs:
       - name: Check that no published app would go missing
         # Compares the checked APKs with the index that is live right now, before the
         # signing key is touched. An app only leaves the repo when it is taken out of apps.txt.
+        # A 404 for the live index stops the run, unless a manual run was started as a first publish.
+        env:
+          ALLOW_FIRST_PUBLISH: ${{ github.event_name == 'workflow_dispatch' && inputs.first_publish && '1' || '' }}
         run: |
           set -euo pipefail
           python scripts/check_published.py fetch "$RUNNER_TEMP/published-index-v1.json"
