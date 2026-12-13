@@ -4,6 +4,10 @@ Changes to the CtrlF-Droid repo itself: how it checks, signs and publishes the C
 
 ## Unreleased
 
+### New
+
+- **DiagCtrl joins the repo.** DiagCtrl, the new offline phone test app (22 tests for the screen, sound, cameras, sensors, buttons, wireless, battery, charging, storage and memory, with PDF reports for repairs and resale), is added to `apps.txt` with a store listing in `metadata/com.vknxworks.diagctrl.yml`: English, Dutch, French and German summary and description written from DiagCtrl's README, category System, and its release signing key pinned in `AllowedAPKSigningKeys` (SHA-256 `9c91e86e9be76781898e34ed44ab24d906f703a91fee35be9427551b92687ced`, read from the v0.1.3 release APK and matching the fingerprint in DiagCtrl's README, SECURITY.md and build workflow). Its store icon is rendered by the *Render app icons* run like the others. The README's app table and its list of offline apps name DiagCtrl too.
+
 ### Security
 
 - **The repo signing key is meant for `main` only.** The update run's build job (the one that signs the index for all 37 apps) now runs in a GitHub environment called `repo-signing`. Once the signing secrets are moved into that environment and its deployment branches are limited to `main` (a settings change in GitHub, see the README), a workflow run from any other branch, for example a pushed branch with an edited workflow, can no longer read the key. Until the secrets are moved, the run keeps working exactly as before with the repository secrets.
