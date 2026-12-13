@@ -16,6 +16,14 @@ on:
 # Nothing by default; each job asks only for what it needs.
 permissions: {}
 
+env:
+  # SHA-256 of the CtrlF-Droid repo signing certificate, the fingerprint every store app
+  # pins in the repo address. The run stops before signing if the key in the secrets has
+  # any other fingerprint, and checks the live repo against this value. It must never
+  # change (users would have to re-add the repo); README.md and SECURITY.md show the same
+  # value, which the run checks.
+  EXPECTED_REPO_FINGERPRINT: CC7C475EAC66B2B0A1214A3F8CA534F85A3CFC49CC2A148B151D6A7BD1A36F29
+
 # Never build or publish two repo indexes at the same time.
 concurrency:
   group: pages
@@ -53,6 +61,17 @@ jobs:
         # A quick read of apps.txt and every metadata/*.yml, so a typo in a listing
         # is named in the first seconds of the run instead of surfacing later.
         run: python scripts/check_metadata.py
+
+      - name: Check the pinned repo fingerprint is documented
+        run: |
+          set -euo pipefail
+          [[ "$EXPECTED_REPO_FINGERPRINT" =~ ^[0-9A-F]{64}$ ]] || { echo "::error::EXPECTED_REPO_FINGERPRINT isn't 64 hex digits"; exit 1; }
+          for f in README.md SECURITY.md; do
+            if ! grep -qF "$EXPECTED_REPO_FINGERPRINT" "$f"; then
+              echo "::error file=$f::$f doesn't show the pinned repo fingerprint $EXPECTED_REPO_FINGERPRINT"
+              exit 1
+            fi
+          done
 
       - name: Test the repo scripts
         run: python -m unittest discover -s tests -v
@@ -296,8 +315,13 @@ jobs:
           FP=$(keytool -exportcert -alias "$REPO_KEY_ALIAS" -keystore keystore.p12 \
                  -storetype PKCS12 -storepass:env REPO_KEYSTORE_PASSWORD \
                | sha256sum | cut -d' ' -f1 | tr 'a-f' 'A-F')
-          echo "FINGERPRINT=$FP" >> "$GITHUB_ENV"
           echo "Repo fingerprint: $FP"
+          if [ "$FP" != "$EXPECTED_REPO_FINGERPRINT" ]; then
+            rm -f keystore.p12
+            echo "::error::The repo signing key in the secrets has fingerprint $FP, not the pinned $EXPECTED_REPO_FINGERPRINT. Nothing was signed or published; the current repo stays live. Store apps would refuse an index signed by another key."
+            exit 1
+          fi
+          echo "FINGERPRINT=$FP" >> "$GITHUB_ENV"
 
       - name: Build and sign the repo index
         # config.yml reads the password and alias from these variables.
@@ -387,8 +411,10 @@ jobs:
           PACKAGES: ${{ needs.build.outputs.packages }}
         run: |
           set -euo pipefail
+          # The live index must be signed by the pinned key (the build job already refused any other).
+          [ "$FINGERPRINT" = "$EXPECTED_REPO_FINGERPRINT" ] || { echo "::error::Signed fingerprint $FINGERPRINT isn't the pinned one"; exit 1; }
           python scripts/mirror_sync.py --check \
-            "https://voidedkn0x.github.io/CtrlF-Droid/repo?fingerprint=$FINGERPRINT" \
+            "https://voidedkn0x.github.io/CtrlF-Droid/repo?fingerprint=$EXPECTED_REPO_FINGERPRINT" \
             --timestamp "$TIMESTAMP" --packages "$PACKAGES"
 
       - name: Check the mirrors
