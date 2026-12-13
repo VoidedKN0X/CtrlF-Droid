@@ -1,0 +1,24 @@
+Een offline testapp voor telefoons: controleer elk onderdeel van een telefoon in een paar minuten en geef een net rapport mee. DiagCtrl heeft 22 tests voor het scherm, aanraken, luidsprekers, microfoons, camera's, sensoren, knoppen, draadloos, batterij, opladen, opslag en geheugen. Veel tests lopen vanzelf; de rest vraagt een paar tikken. Bewaar de resultaten als rapport en deel het als pdf, voor een herstelling, een verkoop of je eigen archief. Werkt volledig offline.
+
+* Snelle controle: elke test die niemand nodig heeft, loopt in ongeveer twee minuten. Volledige test: elke test na elkaar, dan het rapport
+* Scherm: schermvullende kleuren voor dode pixels, lijnen, verkleuring en inbranden; een aanraakraster voor dode plekken; multitouch
+* Geluid: de luidspreker en de oorspeaker spelen een toon waar de microfoon naar luistert, zodat niemand hoeft te luisteren; elke microfoon wordt gecontroleerd, en je kunt je stem opnemen en terugbeluisteren
+* Camera's: opent elke camera, controleert het beeld en toont wat elke camera zag; elke flits
+* Sensoren: versnellingsmeter, gyroscoop, kompas, barometer, nabijheid en licht; vingerafdruk- en gezichtsontgrendeling
+* Knoppen en trillen: volumeknoppen en aan/uit; de trilmotor, gevoeld door de versnellingsmeter
+* Draadloos: wifi-banden, standaard en een scan; bluetoothscan; NFC met een optionele kaartlezing; gps-satellieten en tijd tot een fix; simkaart en mobiel signaal
+* Batterij en opladen: gezondheid, temperatuur, spanning, laadcycli (als de telefoon ze meldt), geschatte capaciteit, en laadstroom en -vermogen
+* Opslag en geheugen: schrijft een testbestand, leest het terug en controleert elke byte; een snelle geheugencontrole
+* Toestelpagina: model, Android-versie, chipset, geheugen, opslag, scherm, camera's en sensoren
+* Rapporten: bewaar de resultaten met een naam (een klant, een opdrachtnummer) en een notitie, en deel ze als pdf of tekst. Je bedrijfsnaam, technicus en contactregel komen op elk rapport als je ze instelt. Bewaarde rapporten worden versleuteld op de telefoon opgeslagen
+* Niets persoonlijks in een rapport: geen serienummer, IMEI, account, netwerk- of toestelnamen, locatie of foto's. Opnames en camerabeelden blijven in het geheugen en worden nooit opgeslagen
+* App-vergrendeling met eigen pincode en vingerafdruk, en Verbergen in screenshots / Verbergen in recente apps
+* Engels, Nederlands, Frans en Duits, volgens de taal van je telefoon
+
+Toestemmingen, elk pas gevraagd wanneer een test ze nodig heeft: microfoon, camera, locatie (voor gps-satellieten en de wifiscan; je positie wordt nooit getoond of bewaard), apparaten in de buurt (wifi- en bluetoothscans, die alleen tellen wat ze vinden), wifistatus, NFC, trillen, audio-instellingen wijzigen (het volume voor de luidsprekertest), biometrie (de vingerafdruktest en ontgrendelen met vingerafdruk) en zwevende vensters van andere apps verbergen boven het pincodescherm. Geen toestemming voor internet, opslag, contacten of telefoon. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. DiagCtrl heeft helemaal geen internettoestemming, dus maakt nooit verbinding met iets.
+
+Open source en openlijk gebouwd: DiagCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

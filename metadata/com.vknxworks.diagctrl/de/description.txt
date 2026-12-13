@@ -1,0 +1,24 @@
+Eine Offline-Test-App für Handys: prüfe jedes Teil eines Handys in wenigen Minuten und gib einen sauberen Bericht mit. DiagCtrl hat 22 Tests für Bildschirm, Touch, Lautsprecher, Mikrofone, Kameras, Sensoren, Tasten, Drahtlos, Akku, Laden, Speicher und Arbeitsspeicher. Viele laufen von selbst; der Rest braucht ein paar Tipper. Speichere die Ergebnisse als Bericht und teile ihn als PDF, für eine Reparatur, einen Weiterverkauf oder deine eigenen Unterlagen. Funktioniert komplett offline.
+
+* Schnellcheck: jeder Test, der niemanden braucht, läuft in etwa zwei Minuten durch. Volltest: jeder Test nacheinander, dann der Bericht
+* Bildschirm: Vollbildfarben für tote Pixel, Linien, Farbstiche und Einbrennen; ein Touch-Raster für tote Stellen; Multitouch
+* Ton: Lautsprecher und Hörmuschel spielen einen Ton, auf den das Mikrofon hört, sodass niemand zuhören muss; jedes Mikrofon wird geprüft, und du kannst deine Stimme aufnehmen und anhören
+* Kameras: öffnet jede Kamera, prüft das Bild und zeigt, was jede gesehen hat; jeder Blitz
+* Sensoren: Beschleunigungssensor, Gyroskop, Kompass, Barometer, Näherung und Licht; Entsperren per Fingerabdruck und Gesicht
+* Tasten und Vibration: Lautstärketasten und Ein/Aus; der Vibrationsmotor, gespürt vom Beschleunigungssensor
+* Drahtlos: WLAN-Bänder, Standard und ein Scan; Bluetooth-Scan; NFC mit optionalem Kartenlesen; GPS-Satelliten und Zeit bis zum Fix; SIM und Mobilfunksignal
+* Akku und Laden: Zustand, Temperatur, Spannung, Ladezyklen (wenn das Handy sie meldet), geschätzte Kapazität sowie Ladestrom und -leistung
+* Speicher und Arbeitsspeicher: schreibt eine Testdatei, liest sie zurück und prüft jedes Byte; ein schneller Arbeitsspeicher-Check
+* Geräteseite: Modell, Android-Version, Chipsatz, Arbeitsspeicher, Speicher, Display, Kameras und Sensoren
+* Berichte: speichere die Ergebnisse mit einem Namen (ein Kunde, eine Auftragsnummer) und einer Notiz und teile sie als PDF oder Text. Dein Firmenname, Techniker und eine Kontaktzeile stehen auf jedem Bericht, wenn du sie einstellst. Gespeicherte Berichte werden verschlüsselt auf dem Handy abgelegt
+* Nichts Persönliches in einem Bericht: keine Seriennummer, IMEI, Konten, Netzwerk- oder Gerätenamen, kein Standort und keine Fotos. Aufnahmen und Kamerabilder bleiben im Arbeitsspeicher und werden nie gespeichert
+* App-Sperre mit eigener PIN und Fingerabdruck sowie In Screenshots ausblenden / In letzten Apps ausblenden
+* Englisch, Niederländisch, Französisch und Deutsch, je nach Sprache deines Handys
+
+Berechtigungen, jede erst gefragt, wenn ein Test sie braucht: Mikrofon, Kamera, Standort (für GPS-Satelliten und den WLAN-Scan; deine Position wird nie angezeigt oder gespeichert), Geräte in der Nähe (WLAN- und Bluetooth-Scans, die nur zählen, was sie finden), WLAN-Status, NFC, Vibration, Audioeinstellungen ändern (die Lautstärke für den Lautsprechertest), Biometrie (der Fingerabdrucktest und das Entsperren per Fingerabdruck) und schwebende Fenster anderer Apps über dem PIN-Bildschirm ausblenden. Keine Berechtigung für Internet, Speicher, Kontakte oder Telefon. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. DiagCtrl hat überhaupt keine Internetberechtigung und verbindet sich daher nie mit irgendetwas.
+
+Open Source und öffentlich gebaut: DiagCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

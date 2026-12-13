@@ -9,6 +9,7 @@ VoidedKN0X/ClockCtrl
 VoidedKN0X/ContactCtrl
 VoidedKN0X/CraftyCtrl
 VoidedKN0X/DateCtrl
+VoidedKN0X/DiagCtrl
 VoidedKN0X/FilesCtrl
 VoidedKN0X/FrigateCtrl
 VoidedKN0X/GalleryCtrl

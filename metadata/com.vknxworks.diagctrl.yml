@@ -1,0 +1,15 @@
+Categories:
+- System
+License: GPL-3.0-only
+AuthorName: VKNXWorks
+WebSite: https://github.com/VoidedKN0X/DiagCtrl
+SourceCode: https://github.com/VoidedKN0X/DiagCtrl
+IssueTracker: https://github.com/VoidedKN0X/DiagCtrl/issues
+Changelog: https://github.com/VoidedKN0X/DiagCtrl/releases
+Donate: https://github.com/sponsors/VoidedKN0X
+Name: DiagCtrl
+
+# SHA-256 of the release signing certificate. APKs signed by any other key are
+# rejected and nothing is published (scripts/add_apk.py and fdroid update).
+AllowedAPKSigningKeys:
+- 9c91e86e9be76781898e34ed44ab24d906f703a91fee35be9427551b92687ced

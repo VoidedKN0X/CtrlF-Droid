@@ -1,0 +1,24 @@
+Une application de test hors ligne : vérifiez chaque partie d'un téléphone en quelques minutes et remettez un rapport propre. DiagCtrl propose 22 tests pour l'écran, le tactile, les haut-parleurs, les microphones, les caméras, les capteurs, les boutons, le sans-fil, la batterie, la charge, le stockage et la mémoire. Beaucoup se lancent seuls ; les autres demandent quelques touches. Partagez les résultats en rapport PDF, pour une réparation, une revente ou vos archives. Fonctionne entièrement hors ligne.
+
+* Contrôle rapide : chaque test qui ne demande personne s'exécute en deux minutes environ. Test complet : chaque test à la suite, puis le rapport
+* Écran : couleurs plein écran pour les pixels morts, lignes, teintes et marquages ; grille tactile pour les zones mortes ; multitouch
+* Son : le haut-parleur et l'écouteur jouent un son que le microphone écoute, sans que personne doive écouter ; chaque microphone est vérifié, et vous pouvez enregistrer votre voix
+* Caméras : ouvre chaque caméra, vérifie l'image et montre ce que chacune a vu ; chaque flash
+* Capteurs : accéléromètre, gyroscope, boussole, baromètre, proximité et luminosité ; déverrouillage par empreinte et par visage
+* Boutons et vibration : touches de volume et marche/arrêt ; le moteur de vibration, ressenti par l'accéléromètre
+* Sans-fil : bandes Wi-Fi, norme et scan ; scan Bluetooth ; NFC avec lecture de carte facultative ; satellites GPS et temps jusqu'au fix ; carte SIM et signal mobile
+* Batterie et charge : santé, température, tension, cycles de charge (si le téléphone les indique), capacité estimée, et courant et puissance de charge
+* Stockage et mémoire : écrit un fichier de test, le relit et vérifie chaque octet ; contrôle rapide de la mémoire
+* Page de l'appareil : modèle, Android, puce, mémoire, stockage, écran, caméras et capteurs
+* Rapports : enregistrez les résultats avec un nom (un client, un numéro de dossier) et une note, et partagez-les en PDF ou en texte. Votre entreprise, le technicien et un contact figurent sur chaque rapport si vous les définissez. Les rapports enregistrés sont stockés chiffrés sur le téléphone
+* Rien de personnel dans un rapport : pas de numéro de série, d'IMEI, de compte, de noms de réseaux ou d'appareils, de position ni de photos. Enregistrements et images restent en mémoire, jamais sauvegardés
+* Verrouillage avec son propre code PIN et empreinte digitale, et Masquer dans les captures d'écran / Masquer dans les applications récentes
+* Anglais, néerlandais, français et allemand, selon la langue de votre téléphone
+
+Autorisations, chacune demandée seulement quand un test en a besoin : microphone, caméra, position (satellites GPS et scan Wi-Fi ; votre position n'est jamais affichée ni conservée), appareils à proximité (scans Wi-Fi et Bluetooth, qui ne font que compter), état du Wi-Fi, NFC, vibration, modification des réglages audio (volume du test), biométrie (test d'empreinte et déverrouillage par empreinte) et masquage des fenêtres flottantes sur l'écran du code PIN. Aucune autorisation Internet, stockage, contacts ou téléphone. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans Google).
+
+Sans télémétrie : pas de statistiques, de rapports de plantage ni de pistage d'aucune sorte. DiagCtrl n'a aucune autorisation d'accès à Internet et ne se connecte donc jamais à rien.
+
+Open source et développé en public : DiagCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions et signée avec la même clé.
