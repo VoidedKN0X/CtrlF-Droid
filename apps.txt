@@ -1,6 +1,7 @@
 # One app repo per line (owner/repo). The latest release's .apk is added to the F-Droid repo.
 VoidedKN0X/AdCtrl
 VoidedKN0X/ArrCtrl
+VoidedKN0X/AuthCtrl
 VoidedKN0X/BeamCtrl
 VoidedKN0X/CallCtrl
 VoidedKN0X/CameraCtrl

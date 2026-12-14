@@ -1,0 +1,1 @@
+Offline authenticator voor tweestapsverificatie met een versleutelde kluis

@@ -1,0 +1,15 @@
+Categories:
+- Security
+License: GPL-3.0-only
+AuthorName: VKNXWorks
+WebSite: https://github.com/VoidedKN0X/AuthCtrl
+SourceCode: https://github.com/VoidedKN0X/AuthCtrl
+IssueTracker: https://github.com/VoidedKN0X/AuthCtrl/issues
+Changelog: https://github.com/VoidedKN0X/AuthCtrl/releases
+Donate: https://github.com/sponsors/VoidedKN0X
+Name: AuthCtrl
+
+# SHA-256 of the release signing certificate. APKs signed by any other key are
+# rejected and nothing is published (scripts/add_apk.py and fdroid update).
+AllowedAPKSigningKeys:
+- 95ea1e8bdbeceeffc4881cab379e1b868a44f37871e6167c7b58e1ad73b113f3

@@ -4,7 +4,7 @@
 
 Add this repo to F-Droid, Droid-ify or Neo Store and get every Ctrl app with automatic updates.
 
-Every Ctrl app is **Google-free, de-Googled** and **telemetry-free**: no Google Play services, Firebase or other Google services, no analytics, no crash reporting, no usage stats. They work the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps). The apps for your own servers only talk to the servers you add (LijnCtrl talks to De Lijn's API with your own key), the offline apps (phone, texts, contacts, calendar, clock, recorder, calculator, photo and video editor, camera, gallery, home screen, keep-awake, vehicle log, phone tests and TV remote) have no internet permission at all, the apps for your own devices (Tapo plugs, Canon cameras, Cardo intercoms, JBL audio) only talk to those devices on your network or over Bluetooth, apart from one anonymous firmware check where noted, MapsCtrl only goes online for the map, routing and elevation downloads you choose and, when you pick Transit, for public transport routes from Transitous, and apps with push notifications use your own ntfy server.
+Every Ctrl app is **Google-free, de-Googled** and **telemetry-free**: no Google Play services, Firebase or other Google services, no analytics, no crash reporting, no usage stats. They work the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps). The apps for your own servers only talk to the servers you add (LijnCtrl talks to De Lijn's API with your own key), the offline apps (phone, texts, contacts, calendar, clock, recorder, calculator, photo and video editor, camera, gallery, home screen, keep-awake, vehicle log, phone tests, two-factor codes and TV remote) have no internet permission at all, the apps for your own devices (Tapo plugs, Canon cameras, Cardo intercoms, JBL audio) only talk to those devices on your network or over Bluetooth, apart from one anonymous firmware check where noted, MapsCtrl only goes online for the map, routing and elevation downloads you choose and, when you pick Transit, for public transport routes from Transitous, and apps with push notifications use your own ntfy server.
 
 👉 **[Add the repo](https://voidedkn0x.github.io/CtrlF-Droid/)** (open on your phone, or scan the QR code there)
 
@@ -35,6 +35,7 @@ F-Droid is an app store for free and open-source Android apps. You don't need a 
 | --- | --- |
 | [AdCtrl](https://github.com/VoidedKN0X/AdCtrl) | Control your AdGuard Home DNS server |
 | [ArrCtrl](https://github.com/VoidedKN0X/ArrCtrl) | Radarr, Sonarr, Prowlarr, Bazarr, qBittorrent, autobrr and Cleanuparr in one app |
+| [AuthCtrl](https://github.com/VoidedKN0X/AuthCtrl) | Offline two-factor authenticator with an encrypted, Aegis-compatible vault |
 | [BeamCtrl](https://github.com/VoidedKN0X/BeamCtrl) | TV remote for phones with an IR blaster |
 | [CallCtrl](https://github.com/VoidedKN0X/CallCtrl) | Offline phone app: dialer, call history and call screen |
 | [CameraCtrl](https://github.com/VoidedKN0X/CameraCtrl) | Private camera with RAW (DNG) on every lens |

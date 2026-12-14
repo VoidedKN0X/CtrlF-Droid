@@ -1,0 +1,1 @@
+Authentificateur à deux facteurs hors ligne avec un coffre chiffré
