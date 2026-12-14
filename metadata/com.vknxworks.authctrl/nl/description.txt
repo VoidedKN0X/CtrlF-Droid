@@ -1,0 +1,20 @@
+Een offline authenticator voor tweestapsverificatie: je aanmeldcodes in een versleutelde kluis die je telefoon nooit verlaat. Scan de QR-code die een website toont als je tweestapsverificatie aanzet, en AuthCtrl maakt de codes waar ze om vraagt. Het leest en schrijft hetzelfde kluisformaat als Aegis, dus je kan wanneer je wil tussen de twee wisselen.
+
+* Elk gangbaar codetype: TOTP (SHA-1, SHA-256 of SHA-512, 6 tot 8 cijfers, elke periode), HOTP, Steam Guard, Yandex Key en mOTP
+* Codes met een aftelring; tik om te kopiëren. Gekopieerde codes worden als gevoelig gemarkeerd en na 30 seconden (of de tijd die je kiest) van het klembord gewist
+* Zoeken, groepen, favorieten bovenaan, sorteervolgordes of je eigen volgorde; optioneel tik om te tonen, de volgende code en codes in twee gesplitst
+* Accounts toevoegen door een QR-code te scannen, uit een screenshot of foto, handmatig of via een otpauth://-link; elke account wordt getoond om te controleren voor hij bewaard wordt
+* Importeren uit Aegis (onversleuteld en versleuteld), 2FAS (onversleuteld en versleuteld), andOTP (onversleuteld en versleuteld), de overdracht-QR-codes van Google Authenticator en lijsten otpauth-links
+* Versleutelde kluis: AES-256-GCM, ontgrendeld met je wachtwoord (scrypt, dezelfde parameters als Aegis) en optioneel een sterke vingerafdruk. Vergrendelen wist de sleutel uit het geheugen
+* Vergrendelen na een tijd weg en als het scherm uitgaat, een wachtwoordherinnering, een wachttijd na verkeerde wachtwoorden. Een vergeten wachtwoord kan door niemand teruggehaald worden
+* Automatische versleutelde back-ups naar een map die je kiest, na elke wijziging of één keer per dag, de laatste 10 blijven bewaard. Elke back-up opent in AuthCtrl en in Aegis
+* Een versleuteld bestand exporteren, of na een waarschuwing en je wachtwoord een onversleuteld bestand of otpauth-links; accounts tonen als QR-codes om ze naar een andere telefoon over te zetten
+* Engels, Nederlands, Frans en Duits, volgens de taal van je telefoon
+
+Machtigingen: camera (QR-codes scannen, alleen zolang de scanner open is), biometrie (optioneel ontgrendelen met vingerafdruk) en zwevende vensters van andere apps verbergen boven het vergrendelscherm. Geen machtiging voor internet, netwerk, opslag, contacten of telefoon: bestanden en de back-upmap kies je met de eigen bestandskiezer van Android. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij: geen Google Play-services, Firebase, ML Kit of andere Google-diensten, en de app contacteert Google nooit. QR-codes worden op de telefoon gelezen door de opensource-decoder zxing-cpp. Werkt hetzelfde op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke soort ook. AuthCtrl heeft helemaal geen internetmachtiging en maakt dus nooit verbinding met iets.
+
+Open source en in het openbaar gebouwd: AuthCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke versie wordt door GitHub Actions gebouwd uit de openbare code, de codes, de versleuteling en de importfuncties worden bij elke build door unittests gecontroleerd, en elke versie is met dezelfde sleutel ondertekend.

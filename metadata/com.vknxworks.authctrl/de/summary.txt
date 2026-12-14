@@ -1,0 +1,1 @@
+Offline-Authenticator für Zwei-Faktor-Anmeldung mit verschlüsseltem Tresor

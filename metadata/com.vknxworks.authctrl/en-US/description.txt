@@ -1,0 +1,20 @@
+An offline two-factor authenticator: your sign-in codes in an encrypted vault that never leaves your phone. Scan the QR code a website shows when you turn on two-factor authentication, and AuthCtrl makes the codes it asks for. It reads and writes the same vault format as Aegis, so you can move between the two whenever you like.
+
+* Every common code type: TOTP (SHA-1, SHA-256 or SHA-512, 6 to 8 digits, any period), HOTP, Steam Guard, Yandex Key and mOTP
+* Codes with a countdown ring; tap to copy. Copied codes are marked as sensitive and cleared from the clipboard after 30 seconds (or the time you choose)
+* Search, groups, favourites on top, sort orders or your own order; optional tap to reveal, next code and codes split in two
+* Add accounts by scanning a QR code, from a screenshot or photo, by hand or from an otpauth:// link; each one is shown to check before it's saved
+* Import from Aegis (plain and encrypted), 2FAS (plain and encrypted), andOTP (plain and encrypted), Google Authenticator's transfer QR codes and lists of otpauth links
+* Encrypted vault: AES-256-GCM, unlocked with your password (scrypt, the same parameters as Aegis) and optionally a strong fingerprint. Locking wipes the key from memory
+* Lock after a time away and when the screen turns off, a password reminder, a wait after wrong passwords. A forgotten password can't be recovered by anyone
+* Automatic encrypted backups to a folder you pick, after every change or once a day, keeping the last 10. Each backup opens in AuthCtrl and in Aegis
+* Export an encrypted file, or after a warning and your password a plain file or otpauth links; show accounts as QR codes to move them to another phone
+* English, Dutch, French and German, following your phone's language
+
+Permissions: camera (scanning QR codes, only while the scanner is open), biometrics (optional fingerprint unlock) and hiding other apps' floating windows over the lock screen. No internet, network, storage, contacts or phone permission: files and the backup folder are picked with Android's own file picker. Needs Android 15 or newer on a 64-bit ARM phone.
+
+Google-free and de-Googled: no Google Play services, Firebase, ML Kit or other Google services, and the app never contacts Google. QR codes are read on the phone by the open-source zxing-cpp decoder. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
+
+Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind. AuthCtrl has no internet permission at all, so it never connects to anything.
+
+Open source and built in the open: AuthCtrl is a one-person project by VoidedKN0X, much of it written with the help of AI (Claude). Every release is built from the public code by GitHub Actions, its code generation, encryption and importers are checked by unit tests on every build, and it is signed with the same key.

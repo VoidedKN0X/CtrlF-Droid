@@ -1,0 +1,20 @@
+Ein Offline-Authenticator für die Zwei-Faktor-Anmeldung: deine Anmeldecodes in einem verschlüsselten Tresor, der dein Smartphone nie verlässt. Scanne den QR-Code, den eine Website beim Einschalten der Zwei-Faktor-Anmeldung zeigt, und AuthCtrl erzeugt die verlangten Codes. Die App liest und schreibt dasselbe Tresorformat wie Aegis, du kannst also jederzeit zwischen beiden wechseln.
+
+* Alle gängigen Codetypen: TOTP (SHA-1, SHA-256 oder SHA-512, 6 bis 8 Ziffern, beliebiger Zeitraum), HOTP, Steam Guard, Yandex Key und mOTP
+* Codes mit Countdown-Ring; Tippen kopiert. Kopierte Codes werden als vertraulich markiert und nach 30 Sekunden (oder der gewählten Zeit) aus der Zwischenablage gelöscht
+* Suche, Gruppen, Favoriten oben, Sortierungen oder eigene Reihenfolge; optional zum Anzeigen tippen, nächster Code und zweigeteilte Codes
+* Konten hinzufügen per QR-Code-Scan, aus einem Screenshot oder Foto, von Hand oder über einen otpauth://-Link; jedes Konto wird vor dem Speichern zur Kontrolle gezeigt
+* Import aus Aegis (unverschlüsselt und verschlüsselt), 2FAS (unverschlüsselt und verschlüsselt), andOTP (unverschlüsselt und verschlüsselt), den Übertragungs-QR-Codes von Google Authenticator und Listen von otpauth-Links
+* Verschlüsselter Tresor: AES-256-GCM, entsperrt mit deinem Passwort (scrypt, dieselben Parameter wie Aegis) und optional einem starken Fingerabdruck. Sperren löscht den Schlüssel aus dem Speicher
+* Sperren nach einer Zeit der Abwesenheit und wenn der Bildschirm ausgeht, Passworterinnerung, Wartezeit nach falschen Passwörtern. Ein vergessenes Passwort kann niemand wiederherstellen
+* Automatische verschlüsselte Backups in einen Ordner deiner Wahl, nach jeder Änderung oder einmal am Tag, die letzten 10 bleiben erhalten. Jedes Backup öffnet sich in AuthCtrl und in Aegis
+* Eine verschlüsselte Datei exportieren oder, nach einer Warnung und deinem Passwort, eine unverschlüsselte Datei oder otpauth-Links; Konten als QR-Codes zeigen, um sie auf ein anderes Smartphone zu übertragen
+* Englisch, Niederländisch, Französisch und Deutsch, je nach Sprache deines Smartphones
+
+Berechtigungen: Kamera (QR-Codes scannen, nur solange der Scanner offen ist), Biometrie (optionales Entsperren per Fingerabdruck) und schwebende Fenster anderer Apps über dem Sperrbildschirm ausblenden. Keine Berechtigung für Internet, Netzwerk, Speicher, Kontakte oder Telefon: Dateien und der Backup-Ordner werden mit Androids eigener Dateiauswahl gewählt. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Smartphone.
+
+Google-frei: keine Google Play-Dienste, kein Firebase, kein ML Kit und keine anderen Google-Dienste, und die App kontaktiert Google nie. QR-Codes werden auf dem Smartphone vom Open-Source-Decoder zxing-cpp gelesen. Sie funktioniert genauso auf Smartphones ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. AuthCtrl hat überhaupt keine Internetberechtigung und verbindet sich daher nie mit irgendetwas.
+
+Open Source und öffentlich gebaut: AuthCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut, Codeerzeugung, Verschlüsselung und Importe werden bei jedem Build durch Unit-Tests geprüft, und jede Version ist mit demselben Schlüssel signiert.
