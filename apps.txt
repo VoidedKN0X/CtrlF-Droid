@@ -16,6 +16,7 @@ VoidedKN0X/DateCtrl
 VoidedKN0X/DiagCtrl
 VoidedKN0X/DocCtrl
 VoidedKN0X/FilesCtrl
+VoidedKN0X/FluxCtrl
 VoidedKN0X/FrigateCtrl
 VoidedKN0X/GalleryCtrl
 VoidedKN0X/HomeCtrl

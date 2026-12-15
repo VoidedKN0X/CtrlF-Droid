@@ -1,0 +1,18 @@
+Een native client voor Fluxer, het vrije en open chatplatform: je chats, groepen en community's in een kleine app, met spraak- en video-oproepen, zonder webweergave rond de webapp van Fluxer en zonder Google-diensten. Werkt met fluxer.com en met zelf gehoste Fluxer-servers. Meldingen volgen je eigen meldingsinstellingen op de server en komen van de eigen verbinding van FluxCtrl, dus ze werken ook op telefoons zonder Google.
+
+* Aanmelden op fluxer.com of je eigen Fluxer-server met e-mailadres of gebruikersnaam en wachtwoord; de rekencontrole van Fluxer lost de telefoon zelf op; tweede factor, een nieuwe aanmelding per e-mail goedkeuren, een account maken en wachtwoord herstellen
+* Chats en groepen met het laatste bericht en "typt…", vastgemaakte bovenaan; vrienden, verzoeken en geblokkeerde mensen; nieuwe gesprekken en groepen
+* Community's in de volgorde van je mappen met categorieën, threads, forums, link- en spraakkanalen (wie er is), ongelezen en vermeldingen, uitnodigingslinks
+* Berichten met de opmaak van Fluxer, vermeldingen, eigen emoji, tijdstempels, antwoorden, foto's, video's, audio en bestanden, linkvoorbeelden, stickers, peilingen en reacties
+* Antwoorden, bewerken, verwijderen, kopiëren, vastmaken, een thread starten, als ongelezen markeren en bewaren; bestanden (ook als spoiler); suggesties voor mensen, rollen, kanalen en emoji
+* Ledenlijsten, profielen, vastgemaakte berichten, zoeken met filters, threads en forumposts, en de Inbox met je vermeldingen en bewaarde berichten
+* Spraak- en video-oproepen in privéberichten, groepen en spraakkanalen via de LiveKit van de server, met hetzelfde belscherm als FluxCtrl voor Linux; inkomende oproepen gaan over met Opnemen en Weigeren
+* Meldingen per kanaal met Als gelezen markeren en Antwoorden, volgens je instellingen op de server
+* Op de achtergrond draaien (standaard aan): een verbinding die alleen ongeveer elke 41 seconden wakker wordt voor de hartslag van de Gateway
+* Of push via UnifiedPush (standaard uit): de versleutelde push van Fluxer via een distributor-app zoals ntfy, zonder dat er iets op de achtergrond draait
+* App-vergrendeling met pincode en vingerafdruk, Verbergen in screenshots en recente apps, back-up van de instellingen in hetzelfde formaat als FluxCtrl voor Linux
+* Engels, Nederlands, Frans en Duits, volgens de taal van je telefoon
+
+FluxCtrl is een onafhankelijke client, geschreven aan de hand van de openbare API-documentatie van Fluxer, en is niet gemaakt of goedgekeurd door Fluxer.
+
+Rechten: internet en netwerkstatus (alleen je Fluxer-server en zijn belserver), meldingen, een voorgronddienst voor Op de achtergrond draaien, starten na een herstart, microfoon en camera voor oproepen (gevraagd als een oproep begint), een microfoondienst tijdens oproepen, audio-instellingen voor de luidspreker, biometrie (optioneel ontgrendelen met vingerafdruk) en zwevende vensters van andere apps verbergen boven het vergrendelscherm. Geen locatie, contacten of opslag. Vereist Android 15 of nieuwer op een 64-bits ARM-telefoon.

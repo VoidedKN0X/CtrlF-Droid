@@ -1,0 +1,18 @@
+Un client natif pour Fluxer, la plateforme de discussion libre et ouverte : vos discussions, groupes et communautés dans une petite app, avec appels audio et vidéo, sans vue web autour de l'app web de Fluxer et sans services Google. Il fonctionne avec fluxer.com et avec les serveurs Fluxer auto-hébergés. Les notifications suivent vos propres réglages de notification sur le serveur et viennent de la connexion de FluxCtrl, elles fonctionnent donc aussi sur les téléphones sans Google.
+
+* Connexion sur fluxer.com ou votre propre serveur Fluxer avec adresse e-mail ou nom d'utilisateur et mot de passe ; la vérification par calcul de Fluxer est résolue par le téléphone ; second facteur, approbation d'une nouvelle connexion par e-mail, création de compte et réinitialisation du mot de passe
+* Discussions et groupes avec le dernier message et « écrit… », épinglés en haut ; amis, demandes et personnes bloquées ; nouvelles conversations et nouveaux groupes
+* Communautés dans l'ordre de vos dossiers avec catégories, fils, forums, salons de liens et vocaux (qui est là), non-lus et mentions, liens d'invitation
+* Messages avec la mise en forme de Fluxer, mentions, emoji personnalisés, horodatages, réponses, photos, vidéos, audio et fichiers, aperçus de liens, stickers, sondages et réactions
+* Répondre, modifier, supprimer, copier, épingler, lancer un fil, marquer comme non lu et enregistrer ; fichiers (aussi comme spoiler) ; suggestions de personnes, rôles, salons et emoji
+* Listes de membres, profils, messages épinglés, recherche avec filtres, fils et publications de forum, et la boîte de réception avec vos mentions et messages enregistrés
+* Appels audio et vidéo en messages privés, groupes et salons vocaux via le LiveKit du serveur, avec le même écran d'appel que FluxCtrl pour Linux ; les appels entrants sonnent avec Répondre et Refuser
+* Notifications par salon avec Marquer comme lu et Répondre, selon vos réglages sur le serveur
+* Fonctionner en arrière-plan (activé par défaut) : une connexion qui ne se réveille que pour le battement de cœur de la Gateway, environ toutes les 41 secondes
+* Ou push via UnifiedPush (désactivé par défaut) : le push chiffré de Fluxer via une app de distribution comme ntfy, sans rien qui tourne en arrière-plan
+* Verrouillage de l'app par code PIN et empreinte, Masquer dans les captures et les apps récentes, sauvegarde des réglages au même format que FluxCtrl pour Linux
+* Anglais, néerlandais, français et allemand, selon la langue du téléphone
+
+FluxCtrl est un client indépendant écrit à partir de la documentation publique de l'API de Fluxer ; il n'est ni fait ni approuvé par Fluxer.
+
+Autorisations : internet et état du réseau (uniquement votre serveur Fluxer et son serveur d'appel), notifications, un service de premier plan pour Fonctionner en arrière-plan, démarrage après un redémarrage, micro et caméra pour les appels (demandés au début d'un appel), un service micro pendant les appels, réglages audio pour le haut-parleur, biométrie (déverrouillage par empreinte facultatif) et masquage des fenêtres flottantes des autres apps sur l'écran de verrouillage. Pas de localisation, de contacts ni de stockage. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
