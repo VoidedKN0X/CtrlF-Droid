@@ -12,7 +12,7 @@ Envoyez des fichiers, des dossiers, du texte et des liens aux appareils proches,
 * Verrouillage avec code PIN et empreinte, masquage dans les captures et les apps récentes, sauvegarde des réglages compatible avec SendCtrl pour Linux
 * Anglais, néerlandais, français et allemand, selon la langue de votre téléphone
 
-Autorisations : accès au réseau (uniquement les appareils de votre propre réseau), état du réseau, le verrou multicast Wi-Fi (seulement quand l'onglet Envoyer est ouvert), un service au premier plan et les notifications (seulement avec En arrière-plan, ou pendant un transfert), démarrage au boot (seulement avec En arrière-plan), biométrie (déverrouillage par empreinte facultatif) et masquage des fenêtres flottantes d'autres apps au-dessus de l'écran de verrouillage. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+Autorisations : accès au réseau (uniquement les appareils de votre propre réseau), état du réseau, le verrou multicast Wi-Fi (seulement quand SendCtrl est à l'écoute), un service au premier plan et les notifications (seulement avec En arrière-plan, ou pendant un transfert), démarrage au boot (seulement avec En arrière-plan), biométrie (déverrouillage par empreinte facultatif) et masquage des fenêtres flottantes d'autres apps au-dessus de l'écran de verrouillage. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
 
 Sans Google et dé-Googlé : pas de services Google Play, Firebase ni d'autres services Google, et l'app ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones dé-Googlés (GrapheneOS, CalyxOS, /e/OS, LineageOS sans apps Google).
 

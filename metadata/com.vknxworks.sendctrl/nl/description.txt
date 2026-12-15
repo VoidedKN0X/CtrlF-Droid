@@ -12,7 +12,7 @@ Stuur bestanden, mappen, tekst en links naar apparaten in de buurt, en ontvang z
 * App-vergrendeling met pincode en vingerafdruk, verbergen in schermafbeeldingen en recente apps, een instellingenback-up die werkt met SendCtrl voor Linux
 * Engels, Nederlands, Frans en Duits, volgens de taal van je telefoon
 
-Rechten: netwerktoegang (alleen apparaten op je eigen netwerk), netwerkstatus, de wifi-multicastvergrendeling (alleen terwijl het tabblad Versturen open is), een voorgronddienst en meldingen (alleen met Op de achtergrond, of tijdens een overdracht), starten bij het opstarten (alleen met Op de achtergrond), biometrie (optioneel ontgrendelen met vingerafdruk) en het verbergen van zwevende vensters van andere apps boven het vergrendelscherm. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+Rechten: netwerktoegang (alleen apparaten op je eigen netwerk), netwerkstatus, de wifi-multicastvergrendeling (alleen terwijl SendCtrl luistert), een voorgronddienst en meldingen (alleen met Op de achtergrond, of tijdens een overdracht), starten bij het opstarten (alleen met Op de achtergrond), biometrie (optioneel ontgrendelen met vingerafdruk) en het verbergen van zwevende vensters van andere apps boven het vergrendelscherm. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en ont-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app maakt nooit contact met Google. Hij werkt hetzelfde op ont-Googlede telefoons (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 

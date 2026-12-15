@@ -12,7 +12,7 @@ Sende Dateien, Ordner, Text und Links an Geräte in der Nähe und empfange sie, 
 * App-Sperre mit PIN und Fingerabdruck, Verbergen in Screenshots und zuletzt verwendeten Apps, Einstellungssicherung, die mit SendCtrl für Linux funktioniert
 * Englisch, Niederländisch, Französisch und Deutsch, je nach Sprache deines Handys
 
-Berechtigungen: Netzwerkzugriff (nur Geräte in deinem eigenen Netzwerk), Netzwerkstatus, die WLAN-Multicast-Sperre (nur solange der Tab Senden offen ist), ein Vordergrunddienst und Benachrichtigungen (nur mit Im Hintergrund oder während einer Übertragung), Start beim Hochfahren (nur mit Im Hintergrund), Biometrie (optionales Entsperren per Fingerabdruck) und das Ausblenden schwebender Fenster anderer Apps über dem Sperrbildschirm. Braucht Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+Berechtigungen: Netzwerkzugriff (nur Geräte in deinem eigenen Netzwerk), Netzwerkstatus, die WLAN-Multicast-Sperre (nur solange SendCtrl empfangsbereit ist), ein Vordergrunddienst und Benachrichtigungen (nur mit Im Hintergrund oder während einer Übertragung), Start beim Hochfahren (nur mit Im Hintergrund), Biometrie (optionales Entsperren per Fingerabdruck) und das Ausblenden schwebender Fenster anderer Apps über dem Sperrbildschirm. Braucht Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
 
 Google-frei und ent-googelt: keine Google-Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf ent-googelten Handys (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
 
