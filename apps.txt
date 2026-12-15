@@ -31,6 +31,7 @@ VoidedKN0X/PaperCtrl
 VoidedKN0X/PrintCtrl
 VoidedKN0X/ProxCtrl
 VoidedKN0X/RecorderCtrl
+VoidedKN0X/RedCtrl
 VoidedKN0X/RideCtrl
 VoidedKN0X/SeerrCtrl
 VoidedKN0X/SendCtrl

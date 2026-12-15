@@ -1,0 +1,23 @@
+An unofficial Reddit client through Reddit's official API with a free app id of your own: no ads, no promoted posts, no trackers, no web views. Not affiliated with Reddit Inc.; Reddit is a trademark of Reddit Inc.
+
+* Your own Reddit app id, set up on the first screen in five steps; sign in on Reddit's own page in your browser, or just read without an account
+* Home, Popular and All with every sort, endless scrolling, cards or a compact layout, opened posts dimmed
+* Communities with banner, members, Join, search within, sidebar, rules and flairs; your communities and custom feeds
+* Posts with Reddit markdown and spoilers, a full-screen picture viewer with pinch zoom and galleries, Reddit videos with sound, link previews, polls and crossposts
+* The full comment tree with coloured thread rails, folding, seven sorts, load more and single threads
+* Vote, reply, edit and delete your own, save, hide, share, report, block; post text, links and pictures with flair, NSFW and spoiler
+* Inbox with replies, mentions and messages, and notifications every 15 minutes or more
+* Profiles, search, and a history of the posts you opened, stored encrypted on the phone
+* NSFW, spoiler and word filters, the data saver, muted and looping videos
+* reddit: links and (once allowed) reddit.com links open in the app
+* Respects Reddit's API rules: its User-Agent and rate limits
+* App lock with PIN and fingerprint, hide in screenshots and recent apps, settings backup compatible with RedCtrl for Linux
+* English, Dutch, French and German, following your phone's language
+
+Permissions: network (Reddit's API, pictures and videos), network state (the data saver on mobile data), notifications (the inbox), run at startup (keeps the inbox check scheduled), biometrics (optional fingerprint unlock) and hiding other apps' floating windows over the lock screen. Needs Android 15 or newer on a 64-bit ARM phone.
+
+Google-free and de-Googled: no Google Play services, Firebase or ML Kit, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
+
+Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind. RedCtrl talks only to Reddit, with your own app id.
+
+Open source and built in the open: RedCtrl is a one-person project by VoidedKN0X, much of it written with the help of AI (Claude). Every release is built from the public code by GitHub Actions, its Reddit client is checked by unit tests on every build, and it is signed with the same key.

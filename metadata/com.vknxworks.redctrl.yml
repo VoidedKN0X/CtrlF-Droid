@@ -1,0 +1,19 @@
+Categories:
+- Internet
+- Reading
+License: GPL-3.0-only
+AuthorName: VKNXWorks
+WebSite: https://github.com/VoidedKN0X/RedCtrl
+SourceCode: https://github.com/VoidedKN0X/RedCtrl
+IssueTracker: https://github.com/VoidedKN0X/RedCtrl/issues
+Changelog: https://github.com/VoidedKN0X/RedCtrl/releases
+Donate: https://github.com/sponsors/VoidedKN0X
+Name: RedCtrl
+AntiFeatures:
+  NonFreeNet:
+    en-US: Uses Reddit's API, a non-free network service, with an app id of your own.
+
+# SHA-256 of the release signing certificate. APKs signed by any other key are
+# rejected and nothing is published (scripts/add_apk.py and fdroid update).
+AllowedAPKSigningKeys:
+- b81083470a63a773559282a60b3dcc55c7bff325b8c83125c3fdf9a94cf3021f
