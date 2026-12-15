@@ -1,0 +1,19 @@
+LinkCtrl links your phone with your computer over your own Wi-Fi. It speaks the KDE Connect protocol (version 8), so it pairs with KDE Connect on Linux, Windows and macOS, GSConnect, Valent and the KDE Connect apps. Everything stays on your local network, encrypted, and only goes to devices you paired. LinkCtrl is not made by or affiliated with KDE.
+
+* Finds devices by broadcast and mDNS, or by IP address; pairing with the same key on both screens, and the paired device's certificate pinned
+* Send files, text and links both ways; received files go to Download/LinkCtrl or a folder you choose; Share to LinkCtrl in other apps
+* Clipboard both ways, battery, ping, and find my phone (rings at full volume, also in silent mode)
+* This phone's notifications on the computer, from the apps you allow (dismiss, buttons and replies from there); the computer's notifications on the phone
+* The computer's music with album art, seek and volume; its commands and audio outputs; the phone as touchpad, keyboard and presenter
+* For the computer: this phone's music apps and volume, text messages (read and send), calls with the caller's name, contacts and mobile signal
+* Run in the background (off by default): stays connected with the app closed, waking only for the network
+* App lock with PIN and fingerprint, hide in screenshots and recent apps, settings backup compatible with LinkCtrl for Linux
+* English, Dutch, French and German, following your phone's language
+
+Permissions: network (local network only), notifications, and, only when you turn those plugins on, SMS, phone state and call log, and contacts. Notification access is optional, for sending this phone's notifications and media. Needs Android 15 or newer on a 64-bit ARM phone.
+
+Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google or anything else on the internet.
+
+Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind, no account and no relay server.
+
+Open source and built in the open: LinkCtrl is a one-person project by VoidedKN0X, much of it written with the help of AI (Claude). Every release is built from the public code by GitHub Actions, its KDE Connect protocol is checked by unit tests on every build, and it is signed with the same key.

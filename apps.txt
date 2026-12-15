@@ -20,6 +20,7 @@ VoidedKN0X/GalleryCtrl
 VoidedKN0X/ImmichCtrl
 VoidedKN0X/JellyCtrl
 VoidedKN0X/LijnCtrl
+VoidedKN0X/LinkCtrl
 VoidedKN0X/LumenCtrl
 VoidedKN0X/MailCtrl
 VoidedKN0X/MapsCtrl

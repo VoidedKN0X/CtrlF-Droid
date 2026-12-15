@@ -1,0 +1,15 @@
+Categories:
+- Connectivity
+License: GPL-3.0-only
+AuthorName: VKNXWorks
+WebSite: https://github.com/VoidedKN0X/LinkCtrl
+SourceCode: https://github.com/VoidedKN0X/LinkCtrl
+IssueTracker: https://github.com/VoidedKN0X/LinkCtrl/issues
+Changelog: https://github.com/VoidedKN0X/LinkCtrl/releases
+Donate: https://github.com/sponsors/VoidedKN0X
+Name: LinkCtrl
+
+# SHA-256 of the release signing certificate. APKs signed by any other key are
+# rejected and nothing is published (scripts/add_apk.py and fdroid update).
+AllowedAPKSigningKeys:
+- 06ef9aee917aba8a32f5a2fb81c1bc4e9a0c87884700e7bcb0b058290af72871
