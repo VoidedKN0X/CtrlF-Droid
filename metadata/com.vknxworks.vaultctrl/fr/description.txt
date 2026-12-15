@@ -1,0 +1,20 @@
+Un gestionnaire de mots de passe natif pour votre coffre Bitwarden ou Vaultwarden. VaultCtrl parle lui-même le protocole client de Bitwarden : votre mot de passe principal, votre code PIN et vos clés restent sur le téléphone, et tout y est chiffré et déchiffré, comme le font les apps officielles. Il fonctionne avec le cloud américain et européen de Bitwarden et avec les serveurs auto-hébergés. Ni créé par Bitwarden Inc. ou le projet Vaultwarden, ni affilié à eux.
+
+* Connexion avec votre mot de passe principal (PBKDF2 ou Argon2id) ou une clé d'API ; connexion en deux étapes avec une app d'authentification, l'e-mail, YubiKey OTP ou Duo ; codes de nouvel appareil
+* Le coffre comme dans l'app Bitwarden : recherche, favoris, types, codes de vérification, dossiers, collections et corbeille
+* Tous les types d'éléments : identifiants, cartes, identités, notes, clés SSH ; champs personnalisés, historique des mots de passe, pièces jointes, nouvelle demande du mot de passe principal, éléments d'organisation
+* Saisie automatique dans les apps et les navigateurs, uniquement pour le site ou l'app d'un identifiant
+* Envoi de textes et de fichiers avec Send ; générateur de mots de passe, de phrases de passe et de noms d'utilisateur ; santé du coffre avec Have I Been Pwned (k-anonymat)
+* Déverrouillage avec le mot de passe principal, le déverrouillage par PIN de Bitwarden ou votre empreinte ; délai de verrouillage, verrouillage quand l'écran s'éteint
+* Secrets copiés marqués comme sensibles et effacés après le délai choisi
+* Tout ce qui est sur le téléphone est scellé avec une clé de l'Android Keystore ; une copie hors ligne du coffre
+* Sauvegarde des réglages (le même fichier que VaultCtrl pour Linux), masquage dans les captures d'écran et les apps récentes
+* Anglais, néerlandais, français et allemand, selon la langue de votre téléphone
+
+Autorisations : réseau (votre serveur), biométrie (déverrouillage par empreinte facultatif) et masquage des fenêtres flottantes des autres apps au-dessus de l'écran de verrouillage. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'app ne contacte jamais Google.
+
+Sans télémétrie : aucune analyse, aucun rapport de plantage ni suivi. VaultCtrl ne parle qu'à votre serveur, et à Have I Been Pwned et au service d'icônes quand vous le demandez.
+
+Open source et construit en toute transparence : VaultCtrl est un projet individuel de VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est construite à partir du code public par GitHub Actions, sa cryptographie est vérifiée avec les vecteurs de test du SDK Bitwarden et des RFC à chaque build, et elle est toujours signée avec la même clé.

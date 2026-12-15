@@ -1,0 +1,20 @@
+Een native wachtwoordbeheerder voor je Bitwarden- of Vaultwarden-kluis. VaultCtrl spreekt zelf het Bitwarden-clientprotocol: je hoofdwachtwoord, pincode en sleutels blijven op de telefoon, en alles wordt daar versleuteld en ontsleuteld, zoals de officiële apps dat doen. Het werkt met de Amerikaanse en Europese cloud van Bitwarden en met eigen servers. Niet gemaakt door of verbonden met Bitwarden Inc. of het Vaultwarden-project.
+
+* Inloggen met je hoofdwachtwoord (PBKDF2 of Argon2id) of een API-sleutel; tweestapsaanmelding met een authenticator-app, e-mail, YubiKey OTP of Duo; codes voor nieuwe apparaten
+* De kluis zoals in de Bitwarden-app: zoeken, favorieten, types, verificatiecodes, mappen, collecties en prullenbak
+* Elk itemtype: logins, kaarten, identiteiten, notities, SSH-sleutels; eigen velden, wachtwoordgeschiedenis, bijlagen, opnieuw vragen om het hoofdwachtwoord, items van organisaties
+* Automatisch invullen in apps en browsers, alleen voor de eigen website of app van een login
+* Teksten en bestanden versturen met Send; een generator voor wachtwoorden, wachtwoordzinnen en gebruikersnamen; kluisgezondheid met Have I Been Pwned (k-anonimiteit)
+* Ontgrendelen met het hoofdwachtwoord, de pincode-ontgrendeling van Bitwarden of je vingerafdruk; kluistime-out, vergrendelen als het scherm uitgaat
+* Gekopieerde geheimen als gevoelig gemarkeerd en gewist na de tijd die je kiest
+* Alles op de telefoon verzegeld met een sleutel uit de Android Keystore; een offline kopie van de kluis
+* Back-up van de instellingen (hetzelfde bestand als VaultCtrl voor Linux), verbergen in schermafbeeldingen en recente apps
+* Engels, Nederlands, Frans en Duits, volgens de taal van je telefoon
+
+Machtigingen: netwerk (je server), biometrie (optioneel ontgrendelen met vingerafdruk) en het verbergen van zwevende vensters van andere apps boven het vergrendelscherm. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij: geen Google Play-services, Firebase of andere Google-diensten, en de app maakt nooit contact met Google.
+
+Zonder telemetrie: geen analyses, crashrapporten of tracking. VaultCtrl praat alleen met je server, en met Have I Been Pwned en de icoondienst als je daarom vraagt.
+
+Open source en openlijk gebouwd: VaultCtrl is een eenmansproject van VoidedKN0X, grotendeels geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions uit de openbare code gebouwd, de cryptografie wordt bij elke build gecontroleerd met de testvectoren van de Bitwarden-SDK en de RFC's, en ze is altijd met dezelfde sleutel ondertekend.

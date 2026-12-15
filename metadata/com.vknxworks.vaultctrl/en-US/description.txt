@@ -1,0 +1,20 @@
+A native password manager for your Bitwarden or Vaultwarden vault. VaultCtrl speaks the Bitwarden client protocol itself: your master password, PIN and keys stay on the phone, and everything is encrypted and decrypted there, as the official apps do. It works with Bitwarden's US and EU cloud and with self-hosted servers. Not made by or affiliated with Bitwarden Inc. or the Vaultwarden project.
+
+* Log in with your master password (PBKDF2 or Argon2id) or an API key; two-step login with an authenticator app, e-mail, YubiKey OTP or Duo; new-device codes
+* The vault like the Bitwarden app: search, favourites, types, verification codes, folders, collections and trash
+* Every item type: logins, cards, identities, notes, SSH keys; custom fields, password history, attachments, master password re-prompt, organisation items
+* Autofill for apps and browsers, only for a login's own website or app
+* Send texts and files; a generator for passwords, passphrases and usernames; vault health with Have I Been Pwned (k-anonymity)
+* Unlock with the master password, Bitwarden's PIN unlock or your fingerprint; vault timeout, lock when the screen turns off
+* Copied secrets marked sensitive and cleared after the time you choose
+* Everything on the phone sealed with a key from the Android Keystore; an offline copy of the vault
+* Settings backup (the same file as VaultCtrl for Linux), hide in screenshots and recent apps
+* English, Dutch, French and German, following your phone's language
+
+Permissions: network (your server), biometrics (optional fingerprint unlock) and hiding other apps' floating windows over the lock screen. Needs Android 15 or newer on a 64-bit ARM phone.
+
+Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google.
+
+Telemetry-free: no analytics, crash reporting or tracking. VaultCtrl only talks to your server, and to Have I Been Pwned and the icon service when you ask.
+
+Open source and built in the open: VaultCtrl is a one-person project by VoidedKN0X, much of it written with the help of AI (Claude). Every release is built from the public code by GitHub Actions, its cryptography is checked against the Bitwarden SDK's and the RFCs' test vectors on every build, and it is signed with the same key.

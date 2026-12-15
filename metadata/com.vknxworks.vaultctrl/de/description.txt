@@ -1,0 +1,20 @@
+Ein nativer Passwortmanager für deinen Bitwarden- oder Vaultwarden-Tresor. VaultCtrl spricht das Bitwarden-Client-Protokoll selbst: Dein Master-Passwort, deine PIN und deine Schlüssel bleiben auf dem Telefon, und alles wird dort ver- und entschlüsselt, wie es die offiziellen Apps tun. Es funktioniert mit Bitwardens US- und EU-Cloud und mit selbst gehosteten Servern. Nicht von Bitwarden Inc. oder dem Vaultwarden-Projekt und nicht mit ihnen verbunden.
+
+* Anmeldung mit deinem Master-Passwort (PBKDF2 oder Argon2id) oder einem API-Schlüssel; Zwei-Schritt-Anmeldung mit Authenticator-App, E-Mail, YubiKey OTP oder Duo; Codes für neue Geräte
+* Der Tresor wie in der Bitwarden-App: Suche, Favoriten, Typen, Bestätigungscodes, Ordner, Sammlungen und Papierkorb
+* Alle Eintragstypen: Logins, Karten, Identitäten, Notizen, SSH-Schlüssel; benutzerdefinierte Felder, Passwortverlauf, Anhänge, erneute Abfrage des Master-Passworts, Einträge von Organisationen
+* Autofill in Apps und Browsern, nur für die eigene Website oder App eines Logins
+* Texte und Dateien mit Send teilen; Generator für Passwörter, Passphrasen und Benutzernamen; Tresor-Gesundheit mit Have I Been Pwned (k-Anonymität)
+* Entsperren mit dem Master-Passwort, Bitwardens PIN-Entsperrung oder deinem Fingerabdruck; Tresor-Zeitsperre, Sperren, wenn sich der Bildschirm ausschaltet
+* Kopierte Geheimnisse als vertraulich markiert und nach der gewählten Zeit gelöscht
+* Alles auf dem Telefon mit einem Schlüssel aus dem Android Keystore versiegelt; eine Offline-Kopie des Tresors
+* Sicherung der Einstellungen (dieselbe Datei wie VaultCtrl für Linux), Ausblenden in Screenshots und den letzten Apps
+* Englisch, Niederländisch, Französisch und Deutsch, nach der Sprache deines Telefons
+
+Berechtigungen: Netzwerk (dein Server), Biometrie (optionales Entsperren per Fingerabdruck) und das Ausblenden schwebender Fenster anderer Apps über dem Sperrbildschirm. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Telefon.
+
+Google-frei: keine Google-Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert nie Google.
+
+Ohne Telemetrie: keine Analysen, Absturzberichte oder Tracking. VaultCtrl spricht nur mit deinem Server, und mit Have I Been Pwned und dem Icon-Dienst, wenn du das willst.
+
+Open Source und offen gebaut: VaultCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, großteils mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut, ihre Kryptografie wird bei jedem Build mit den Testvektoren des Bitwarden-SDK und der RFCs geprüft, und sie wird immer mit demselben Schlüssel signiert.
