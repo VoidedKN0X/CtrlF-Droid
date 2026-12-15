@@ -1,0 +1,20 @@
+BinCtrl tells you when your waste is collected and reminds you the evening before. It replaces Fost Plus' Recycle! app: it reads the same public Recycle! data the recycleapp.be web app uses, for every municipality whose waste company publishes its calendar through Recycle!, without an account, ads or tracking.
+
+* Up to 12 addresses, added in three steps (postcode, street, house number) and checked with Recycle!, each with your own name
+* Upcoming: the next collection large with the fractions' own logos and colours, holiday changes in their own card, every collection day of the coming weeks, the waste company's events and "Waste not collected?"
+* A month calendar with a coloured dot for every collection and changed days marked
+* Reminders the evening before and/or the morning of, per address and per fraction, optionally for events. Android's alarm clock wakes BinCtrl at those times; nothing keeps running in between
+* The sorting guide with pictures, and a search that shows where something goes and where it must not go
+* Recycling parks: open now or when they open next, the week's hours, holidays and Open in maps; glass bins, Bebat points and thrift stores around them
+* Add the collections to your calendar app (an .ics file for DateCtrl or another calendar app), or export the file
+* Everything kept on the phone, encrypted, and shown offline
+* Backup and restore of addresses and settings (the same format as BinCtrl for Linux), app lock with PIN and fingerprint, hiding in screenshots and recent apps
+* English, Dutch, French and German, following your phone's language; the collection data comes in the same language
+
+Permissions: network (Recycle!'s API and its pictures, HTTPS only), notifications (the reminders, asked for when you turn one on), run at startup (to set the reminder times again after a restart), biometrics (optional fingerprint unlock) and hiding other apps' floating windows over the lock screen. No location, contacts, calendar or storage permission. Needs Android 15 or newer on a 64-bit ARM phone.
+
+Google-free: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
+
+Telemetry-free: no analytics, crash reports, usage stats or tracking of any kind. BinCtrl sends Recycle! only your addresses' postcodes, streets and house numbers. BinCtrl is not made or endorsed by Fost Plus or any waste company.
+
+Open source and built in the open: BinCtrl is a one-person project by VoidedKN0X, largely written with the help of AI (Claude). Every release is built from the public code by GitHub Actions, checked by unit tests (including hostile server answers) on every build, and signed with the same key.
