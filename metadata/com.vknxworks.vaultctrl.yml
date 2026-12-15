@@ -1,0 +1,15 @@
+Categories:
+- Security
+License: GPL-3.0-only
+AuthorName: VKNXWorks
+WebSite: https://github.com/VoidedKN0X/VaultCtrl
+SourceCode: https://github.com/VoidedKN0X/VaultCtrl
+IssueTracker: https://github.com/VoidedKN0X/VaultCtrl/issues
+Changelog: https://github.com/VoidedKN0X/VaultCtrl/releases
+Donate: https://github.com/sponsors/VoidedKN0X
+Name: VaultCtrl
+
+# SHA-256 of the release signing certificate. APKs signed by any other key are
+# rejected and nothing is published (scripts/add_apk.py and fdroid update).
+AllowedAPKSigningKeys:
+- c846cba1657aaff208f312872ea45d2fb54505d6c31b81264144076d203ec358
