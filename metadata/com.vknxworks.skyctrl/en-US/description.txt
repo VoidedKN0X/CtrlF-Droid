@@ -1,0 +1,23 @@
+A weather app without an account or key: it talks straight to public weather services (Open-Meteo, MET Norway, MeteoAlarm) and sends them only the places you look at.
+
+* Places from search in your language, renamed and reordered, each with its weather now; current location from Android's own location service (approximate only, off until you allow it)
+* Today: warnings, the current weather on an animated sky, the next 2 hours of rain in 15-minute steps, the next 24 hours, the week and detail tiles
+* Hourly charts for 48 hours (temperature, precipitation, wind, UV, humidity, pressure, clouds) and up to 16 days, with a page per day
+* Air quality (European and US index, every pollutant) and pollen for Europe, from CAMS
+* Official weather warnings from Europe's national weather services through MeteoAlarm
+* Sun and moon worked out on the phone: sunrise, sunset, the moon's phase, moonrise and moonset
+* Open-Meteo or MET Norway; your units for temperature, wind, rain, pressure, distance and time
+* Notifications (off until you turn them on): new warnings, rain soon, an always up-to-date current weather notification and a morning forecast
+* The last forecast of each place shows offline; places and forecasts are stored encrypted
+* App lock with PIN and fingerprint, hide in screenshots and recent apps, backup and restore compatible with SkyCtrl for Linux
+* English, Dutch, French and German, following your phone's language
+
+Permissions: internet and network state (the weather services), approximate location (only for current location), notifications, run at startup (the background check after a restart), biometrics (optional fingerprint unlock) and hiding other apps' floating windows over the lock screen. Needs Android 15 or newer on a 64-bit ARM phone.
+
+Google-free and de-Googled: no Google Play services, Firebase or Google location services. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
+
+Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind.
+
+Open source and built in the open: SkyCtrl is a one-person project by VoidedKN0X, much of it written with the help of AI (Claude). Every release is built from the public code by GitHub Actions, its parsers are checked by unit tests on every build, and it is signed with the same key.
+
+Weather data by Open-Meteo.com and MET Norway (CC BY 4.0); air quality and pollen from CAMS; warnings from MeteoAlarm.

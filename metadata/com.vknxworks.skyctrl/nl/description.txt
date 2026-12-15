@@ -1,0 +1,23 @@
+Een weer-app zonder account of sleutel: hij praat rechtstreeks met openbare weerdiensten (Open-Meteo, MET Norway, MeteoAlarm) en stuurt ze alleen de plaatsen die je bekijkt.
+
+* Plaatsen zoeken in je eigen taal, hernoemen en ordenen, elk met het weer van nu; huidige locatie via de eigen locatiedienst van Android (alleen bij benadering, uit tot je het toestaat)
+* Vandaag: waarschuwingen, het weer van nu op een bewegende lucht, de regen in de komende 2 uur per kwartier, de komende 24 uur, de week en detailtegels
+* Uurgrafieken voor 48 uur (temperatuur, neerslag, wind, uv, luchtvochtigheid, luchtdruk, bewolking) en tot 16 dagen, met een pagina per dag
+* Luchtkwaliteit (Europese en Amerikaanse index, elke stof) en pollen voor Europa, van CAMS
+* Officiële weerwaarschuwingen van de nationale weerdiensten van Europa via MeteoAlarm
+* Zon en maan, berekend op de telefoon: zonsopkomst, zonsondergang, de maanfase, maanopkomst en maanondergang
+* Open-Meteo of MET Norway; je eigen eenheden voor temperatuur, wind, regen, luchtdruk, afstand en tijd
+* Meldingen (uit tot je ze aanzet): nieuwe waarschuwingen, binnenkort regen, een altijd actuele melding met het weer van nu en een ochtendverwachting
+* De laatste verwachting van elke plaats is ook offline te zien; plaatsen en verwachtingen worden versleuteld bewaard
+* App-vergrendeling met pincode en vingerafdruk, verbergen in schermafbeeldingen en recente apps, back-up en herstel die werken met SkyCtrl voor Linux
+* Engels, Nederlands, Frans en Duits, volgens de taal van je telefoon
+
+Rechten: internet en netwerkstatus (de weerdiensten), locatie bij benadering (alleen voor de huidige locatie), meldingen, uitvoeren bij opstarten (de controle op de achtergrond na een herstart), biometrie (optioneel ontgrendelen met vingerafdruk) en het verbergen van zwevende vensters van andere apps boven het vergrendelscherm. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij: geen Google Play-services, Firebase of locatiediensten van Google. Werkt hetzelfde op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analyse, crashrapporten, gebruiksstatistieken of tracking.
+
+Open source en openlijk gebouwd: SkyCtrl is een eenmansproject van VoidedKN0X, grotendeels geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code, de verwerking van de weerdata wordt bij elke build getest, en elke release is met dezelfde sleutel ondertekend.
+
+Weerdata van Open-Meteo.com en MET Norway (CC BY 4.0); luchtkwaliteit en pollen van CAMS; waarschuwingen van MeteoAlarm.

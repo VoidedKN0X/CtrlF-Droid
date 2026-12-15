@@ -1,0 +1,23 @@
+Eine Wetter-App ohne Konto oder Schlüssel: Sie spricht direkt mit öffentlichen Wetterdiensten (Open-Meteo, MET Norway, MeteoAlarm) und schickt ihnen nur die Orte, die du dir ansiehst.
+
+* Orte suchen in deiner Sprache, umbenennen und ordnen, jeder mit seinem aktuellen Wetter; der aktuelle Standort über Androids eigenen Standortdienst (nur ungefähr, aus, bis du es erlaubst)
+* Heute: Warnungen, das aktuelle Wetter auf einem bewegten Himmel, der Regen der nächsten 2 Stunden in Viertelstunden, die nächsten 24 Stunden, die Woche und Detailkacheln
+* Stündliche Diagramme für 48 Stunden (Temperatur, Niederschlag, Wind, UV, Luftfeuchtigkeit, Luftdruck, Bewölkung) und bis zu 16 Tage, mit einer Seite pro Tag
+* Luftqualität (europäischer und US-Index, jeder Schadstoff) und Pollen für Europa, von CAMS
+* Offizielle Wetterwarnungen der nationalen Wetterdienste Europas über MeteoAlarm
+* Sonne und Mond, auf dem Handy berechnet: Sonnenauf- und -untergang, Mondphase, Mondauf- und -untergang
+* Open-Meteo oder MET Norway; deine Einheiten für Temperatur, Wind, Regen, Luftdruck, Entfernung und Uhrzeit
+* Benachrichtigungen (aus, bis du sie einschaltest): neue Warnungen, bald Regen, eine immer aktuelle Benachrichtigung mit dem aktuellen Wetter und eine Morgenvorhersage
+* Die letzte Vorhersage jedes Orts ist auch offline zu sehen; Orte und Vorhersagen werden verschlüsselt gespeichert
+* App-Sperre mit PIN und Fingerabdruck, Ausblenden in Screenshots und den letzten Apps, Sicherung und Wiederherstellung kompatibel mit SkyCtrl für Linux
+* Englisch, Niederländisch, Französisch und Deutsch, nach der Sprache deines Handys
+
+Berechtigungen: Internet und Netzwerkstatus (die Wetterdienste), ungefährer Standort (nur für den aktuellen Standort), Benachrichtigungen, Ausführen beim Start (die Prüfung im Hintergrund nach einem Neustart), Biometrie (optionales Entsperren per Fingerabdruck) und das Ausblenden schwebender Fenster anderer Apps über dem Sperrbildschirm. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google Play-Dienste, kein Firebase und keine Standortdienste von Google. Funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking.
+
+Open Source und offen gebaut: SkyCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, großteils mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut, das Einlesen der Wetterdaten wird bei jedem Build getestet, und sie ist immer mit demselben Schlüssel signiert.
+
+Wetterdaten von Open-Meteo.com und MET Norway (CC BY 4.0); Luftqualität und Pollen von CAMS; Warnungen von MeteoAlarm.

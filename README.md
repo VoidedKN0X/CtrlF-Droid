@@ -64,6 +64,7 @@ F-Droid is an app store for free and open-source Android apps. You don't need a 
 | [RideCtrl](https://github.com/VoidedKN0X/RideCtrl) | Offline maintenance, fuel and mod log for your vehicles |
 | [SeerrCtrl](https://github.com/VoidedKN0X/SeerrCtrl) | Request movies and shows on Seerr / Jellyseerr |
 | [ShutterCtrl](https://github.com/VoidedKN0X/ShutterCtrl) | Wi-Fi remote and photo transfer for Canon cameras |
+| [SkyCtrl](https://github.com/VoidedKN0X/SkyCtrl) | Weather, air quality, pollen and warnings for your places |
 | [SoundCtrl](https://github.com/VoidedKN0X/SoundCtrl) | JBL headphones and speakers, without the account |
 | [SumCtrl](https://github.com/VoidedKN0X/SumCtrl) | Offline calculator, unit converter and work tools |
 | [SynapseCtrl](https://github.com/VoidedKN0X/SynapseCtrl) | Administer your Matrix Synapse server |
