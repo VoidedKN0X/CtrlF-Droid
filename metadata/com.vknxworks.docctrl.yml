@@ -1,0 +1,15 @@
+Categories:
+- Reading
+License: GPL-3.0-only
+AuthorName: VKNXWorks
+WebSite: https://github.com/VoidedKN0X/DocCtrl
+SourceCode: https://github.com/VoidedKN0X/DocCtrl
+IssueTracker: https://github.com/VoidedKN0X/DocCtrl/issues
+Changelog: https://github.com/VoidedKN0X/DocCtrl/releases
+Donate: https://github.com/sponsors/VoidedKN0X
+Name: DocCtrl
+
+# SHA-256 of the release signing certificate. APKs signed by any other key are
+# rejected and nothing is published (scripts/add_apk.py and fdroid update).
+AllowedAPKSigningKeys:
+- d81dd19d4d5c7a0eb87cbd265a333ad914199481ac29159091ea4bcc65b18da7

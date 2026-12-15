@@ -45,6 +45,7 @@ F-Droid is an app store for free and open-source Android apps. You don't need a 
 | [CraftyCtrl](https://github.com/VoidedKN0X/CraftyCtrl) | Manage Minecraft servers on Crafty Controller |
 | [DateCtrl](https://github.com/VoidedKN0X/DateCtrl) | Offline calendar for your phone and sync accounts |
 | [DiagCtrl](https://github.com/VoidedKN0X/DiagCtrl) | Offline phone tests and PDF reports for repairs and resale |
+| [DocCtrl](https://github.com/VoidedKN0X/DocCtrl) | Private, offline viewer for PDFs, e-books and comics |
 | [FilesCtrl](https://github.com/VoidedKN0X/FilesCtrl) | File manager with NFS, SMB, SFTP, FTP and WebDAV |
 | [FrigateCtrl](https://github.com/VoidedKN0X/FrigateCtrl) | Watch and review your Frigate NVR cameras |
 | [GalleryCtrl](https://github.com/VoidedKN0X/GalleryCtrl) | Private, offline gallery with an encrypted vault |

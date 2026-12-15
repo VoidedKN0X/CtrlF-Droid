@@ -1,0 +1,21 @@
+Un lecteur privé et hors ligne de PDF, livres numériques EPUB, bandes dessinées et images. Comme le lecteur PDF de GrapheneOS, il ne peut pas aller en ligne et n'exécute jamais les scripts qu'un PDF peut contenir ; contrairement à lui, il lit aussi les livres numériques et les BD, remplit les formulaires PDF et se souvient de l'endroit où vous en étiez.
+
+* Les PDF via le moteur PDF d'Android : défilement continu ou page par page, zoom par pincement et double tapotement, ajusté à la largeur ou à la page, rotation
+* Recherche avec chaque résultat surligné, sélection et copie du texte
+* Le sommaire du document, vos propres signets et les notes laissées dedans, dans un seul panneau ; aller à une page par son numéro ou par sa propre étiquette ; toutes les pages en miniatures
+* Liens internes au document avec Retour ; les liens web demandent d'abord. Les liens qui exécuteraient un script, lanceraient un programme ou ouvriraient un autre fichier sont refusés
+* Remplir des formulaires PDF et en enregistrer une copie ; PDF protégés par mot de passe ; propriétés du document
+* Livres numériques EPUB en texte adaptable dans votre police et votre taille, avec le sommaire, la recherche et les signets
+* BD (CBZ, CBT) et images comme pages
+* Couleurs de page nuit (teintes conservées) et sépia, mode présentation, Ouvrir avec, Partager, Enregistrer une copie et Imprimer
+* Documents récents avec votre position (stockés chiffrés, ou désactivés), et une bibliothèque des dossiers que vous ajoutez
+* Verrouillage de l'app par code PIN et empreinte, masquage dans les captures d'écran et les apps récentes, sauvegarde des réglages
+* Anglais, néerlandais, français et allemand, selon la langue de votre téléphone
+
+Autorisations : biométrie (déverrouillage par empreinte facultatif) et masquage des fenêtres flottantes d'autres apps au-dessus de l'écran de verrouillage. Aucune autorisation Internet ni de stockage : les documents viennent du sélecteur de fichiers d'Android, des dossiers que vous ajoutez et d'Ouvrir avec dans d'autres apps. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'app ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans apps Google).
+
+Sans télémétrie : aucune analyse, aucun rapport de plantage, aucune statistique d'utilisation ni aucun pistage. DocCtrl n'a aucune autorisation Internet et ne se connecte donc jamais à rien.
+
+Open source et développé publiquement : DocCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions, ses lecteurs de documents sont vérifiés par des tests unitaires à chaque compilation, et elle est signée avec la même clé.

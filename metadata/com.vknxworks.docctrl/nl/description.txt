@@ -1,0 +1,21 @@
+Een privé, offline viewer voor pdf's, EPUB-e-books, strips en afbeeldingen. Net als de pdf-viewer van GrapheneOS kan hij niet online en voert hij nooit de scripts uit die een pdf kan bevatten; anders dan die leest hij ook e-books en strips, vult hij pdf-formulieren in en onthoudt hij waar je was.
+
+* Pdf's via Androids eigen pdf-engine: doorlopend scrollen of pagina per pagina, knijpen en dubbeltikken om te zoomen, passend in breedte of pagina, draaien
+* Zoeken met elke treffer gemarkeerd, en tekst selecteren en kopiëren
+* De inhoudsopgave van het document, je eigen bladwijzers en de notities die anderen erin lieten, in één blad; naar een pagina gaan op nummer of op het eigen paginalabel; alle pagina's als kleine afbeeldingen
+* Links binnen het document met Terug; weblinks vragen het eerst. Links die een script zouden uitvoeren, een programma zouden starten of een ander bestand zouden openen, worden geweigerd
+* Pdf-formulieren invullen en een kopie opslaan; pdf's met een wachtwoord; documenteigenschappen
+* EPUB-e-books als doorlopende tekst in je eigen lettertype en grootte, met de inhoudsopgave, zoeken en bladwijzers
+* Strips (CBZ, CBT) en afbeeldingen als pagina's
+* Nacht- (kleuren blijven behouden) en sepiakleuren, presentatiemodus, Openen met, Delen, Kopie opslaan en Afdrukken
+* Recente documenten met waar je was (versleuteld opgeslagen, of uitgeschakeld), en een bibliotheek van de mappen die je toevoegt
+* App-vergrendeling met pincode en vingerafdruk, verbergen in schermafbeeldingen en recente apps, back-up van instellingen
+* Engels, Nederlands, Frans en Duits, volgens de taal van je telefoon
+
+Machtigingen: biometrie (optioneel ontgrendelen met vingerafdruk) en zwevende vensters van andere apps verbergen boven het vergrendelscherm. Geen internet- en geen opslagmachtiging: documenten komen uit Androids bestandskiezer, de mappen die je toevoegt en Openen met in andere apps. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app maakt nooit contact met Google. Hij werkt hetzelfde op de-Googled telefoons (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Telemetrievrij: geen analyse, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. DocCtrl heeft helemaal geen internetmachtiging, dus maakt nooit ergens verbinding mee.
+
+Open source en in het openbaar gebouwd: DocCtrl is een eenmansproject van VoidedKN0X, grotendeels geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code, de documentlezers worden bij elke build door unittests gecontroleerd, en elke release is met dezelfde sleutel ondertekend.

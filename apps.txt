@@ -11,6 +11,7 @@ VoidedKN0X/ContactCtrl
 VoidedKN0X/CraftyCtrl
 VoidedKN0X/DateCtrl
 VoidedKN0X/DiagCtrl
+VoidedKN0X/DocCtrl
 VoidedKN0X/FilesCtrl
 VoidedKN0X/FrigateCtrl
 VoidedKN0X/GalleryCtrl
