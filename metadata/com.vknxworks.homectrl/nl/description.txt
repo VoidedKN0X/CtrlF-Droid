@@ -1,0 +1,21 @@
+Een native app voor je Home Assistant: je eigen dashboards native getekend (geen webview), de bediening van elke entiteit, geschiedenis, Activiteit, Assist, en de meldingen van Home Assistant op je telefoon, zonder Google-diensten.
+
+* Meld je aan bij een of meer servers met een lokaal en een extern adres, via de browser (ook met tweestapscodes) of met een langlevend toegangstoken; zelfondertekende certificaten pas nadat je hun vingerafdruk bevestigt
+* Live statussen via de WebSocket-API van Home Assistant, met ruimtes, verdiepingen en apparaten
+* De indeling van Home Assistant: de lade met je zijbalk, weergavetabbladen, subweergaven en het ⋮-menu
+* Je dashboards: secties in het raster van Home Assistant, masonry- en paneelweergaven, badges, zichtbaarheidsregels, en tegel-, entiteiten-, knop-, overzicht-, kop-, meter-, grafiek-, thermostaat-, lamp-, media-, weer-, alarm-, ruimte-, afbeelding-, markdown-, takenlijst-, agenda-, stapel- en voorwaardelijke kaarten
+* Aangepaste kaarten native getekend: de Bambu Lab-printer- en AMS-kaarten, de afstandsbediening van Chromecast met Google TV, de universele afstandsbediening en de stofzuigerkaartkaart
+* Het Overzicht dat Home Assistant maakt, en HomeCtrls eigen indeling per ruimte met favorieten
+* Details van elke entiteit: de helderheidsschuif, de ronde thermostaat, kleuren, rolluiken, media, sloten (eerst gevraagd), alarmpanelen, stofzuigers, helpers, live camerabeelden, weersverwachtingen, geschiedenis, attributen en logboek
+* Zoeken, Assist, Activiteit, Geschiedenis, Energie, Media, Takenlijsten, Agenda, Kaart en Meldingen
+* Op de achtergrond, per server: de meldingen van Home Assistant, gebeurtenissen, deze telefoon als meldingsdoel via het eigen pushkanaal van Home Assistant, en batterijsensoren
+* App-vergrendeling met pincode en vingerafdruk (je aanmelding ermee versleuteld), privémeldingen, verbergen in screenshots en recente apps, back-up van instellingen
+* Engels, Nederlands, Frans en Duits, volgens de taal van je telefoon
+
+Rechten: netwerk (alleen je eigen servers), meldingen (alleen als je ze aanzet), een voorgronddienst en starten bij het opstarten (alleen voor de achtergrondverbindingen die je aanzet), biometrie (optionele vingerafdruk) en het verbergen van zwevende vensters van andere apps over het vergrendelscherm. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en ont-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app maakt nooit contact met Google. Meldingen komen rechtstreeks van je Home Assistant, dus ze werken net zo op ont-Googlede telefoons (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Telemetrievrij: geen analyses, crashrapporten, gebruiksstatistieken of tracking van welke soort ook. HomeCtrl maakt alleen verbinding met de Home Assistant-servers die je toevoegt.
+
+Open source en openlijk gebouwd: HomeCtrl is een eenmansproject van VoidedKN0X, grotendeels geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions uit de openbare code gebouwd, bij elke build door unittests gecontroleerd en met dezelfde sleutel ondertekend. Niet gemaakt door of verbonden aan Home Assistant.

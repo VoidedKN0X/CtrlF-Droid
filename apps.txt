@@ -17,6 +17,7 @@ VoidedKN0X/DocCtrl
 VoidedKN0X/FilesCtrl
 VoidedKN0X/FrigateCtrl
 VoidedKN0X/GalleryCtrl
+VoidedKN0X/HomeCtrl
 VoidedKN0X/ImmichCtrl
 VoidedKN0X/JellyCtrl
 VoidedKN0X/LijnCtrl

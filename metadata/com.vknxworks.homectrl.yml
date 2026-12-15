@@ -1,0 +1,16 @@
+Categories:
+- Connectivity
+- System
+License: GPL-3.0-only
+AuthorName: VKNXWorks
+WebSite: https://github.com/VoidedKN0X/HomeCtrl
+SourceCode: https://github.com/VoidedKN0X/HomeCtrl
+IssueTracker: https://github.com/VoidedKN0X/HomeCtrl/issues
+Changelog: https://github.com/VoidedKN0X/HomeCtrl/releases
+Donate: https://github.com/sponsors/VoidedKN0X
+Name: HomeCtrl
+
+# SHA-256 of the release signing certificate. APKs signed by any other key are
+# rejected and nothing is published (scripts/add_apk.py and fdroid update).
+AllowedAPKSigningKeys:
+- bbbb45c81a6a294685f78e988e791faf7f07f274fddbc8b521767d13b81a6bcc
