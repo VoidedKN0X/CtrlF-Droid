@@ -43,6 +43,7 @@ VoidedKN0X/TalkCtrl
 VoidedKN0X/TapoCtrl
 VoidedKN0X/TextCtrl
 VoidedKN0X/TrueCtrl
+VoidedKN0X/TubeCtrl
 VoidedKN0X/VaultCtrl
 VoidedKN0X/WakeCtrl
 VoidedKN0X/WrtCtrl

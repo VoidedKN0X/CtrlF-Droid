@@ -1,0 +1,19 @@
+YouTube without ads, with SponsorBlock, Return YouTube Dislike and DeArrow built in. TubeCtrl talks to YouTube's own InnerTube API, the way NewPipe and yt-dlp do, and never requests or plays an advert. No Google account is needed; signing in is optional.
+
+* Watch page like YouTube's app: description with clickable times, chapters, likes and dislikes, comments, the queue and related videos with Autoplay
+* Up to 1080p H.264 or 4K AV1, separate limits on Wi-Fi and mobile data; dubbed audio tracks, speed, captions (also translated), sleep timer, resume
+* Mini player, picture-in-picture, sound only, and background playback with the notification and lock-screen controls
+* SponsorBlock per category with skip notice and Undo, highlight, markers on the seek bar and the time it saved you; DeArrow titles and thumbnails
+* Shorts in a full-screen vertical player; Home with Explore, new from your subscriptions and "Because you watched"; search with suggestions and filters; channels, playlists and comments
+* Your library on the phone, encrypted: subscriptions with new-video notifications, history, playlists, Watch later; import from YouTube Takeout, NewPipe, FreeTube and LibreTube
+* Optional Google sign-in (Google's page or a TV code) for your recommendations, feed, history and playlists
+* App lock with PIN and fingerprint, hide in screenshots and recent apps, settings backup shared with TubeCtrl for Linux
+* English, Dutch, French and German
+
+Permissions: network, media playback in the background (foreground service, wake lock), notifications and start at boot for new-video notifications, biometrics (optional fingerprint unlock) and hiding overlays over the lock screen. Needs Android 15 or newer on a 64-bit ARM phone.
+
+Google-free: no Google Play services, Firebase or ML Kit; it talks to YouTube (and only if you sign in, to Google's sign-in). The player is AndroidX Media3.
+
+Telemetry-free: no analytics, crash reporting or tracking. SponsorBlock and DeArrow only get a four-character hash prefix of a video ID.
+
+Open source and built in the open: a one-person project by VoidedKN0X, much of it written with the help of AI (Claude). Every release is built from the public code by GitHub Actions and signed with the same key.

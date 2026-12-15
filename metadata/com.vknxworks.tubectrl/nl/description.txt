@@ -1,0 +1,19 @@
+YouTube zonder advertenties, met SponsorBlock, Return YouTube Dislike en DeArrow ingebouwd. TubeCtrl praat met YouTube's eigen InnerTube-API, zoals NewPipe en yt-dlp, en vraagt of speelt nooit een advertentie af. Een Google-account is niet nodig; aanmelden kan als je wilt.
+
+* Kijkpagina zoals in de YouTube-app: beschrijving met aanklikbare tijden, hoofdstukken, likes en dislikes, reacties, de wachtrij en gerelateerde video's met Automatisch afspelen
+* Tot 1080p H.264 of 4K AV1, aparte limieten op wifi en mobiele data; nagesynchroniseerde audiosporen, snelheid, ondertitels (ook vertaald), slaaptimer, verder kijken
+* Miniplayer, beeld-in-beeld, alleen geluid, en afspelen op de achtergrond met bediening in de melding en op het vergrendelscherm
+* SponsorBlock per categorie met overslaanmelding en Ongedaan maken, hoogtepunt, markeringen op de tijdbalk en de tijd die het je bespaarde; DeArrow-titels en -miniaturen
+* Shorts in een volledig scherm verticale speler; Start met Verkennen, nieuw van je abonnementen en "Omdat je ... hebt bekeken"; zoeken met suggesties en filters; kanalen, afspeellijsten en reacties
+* Je bibliotheek op de telefoon, versleuteld: abonnementen met meldingen van nieuwe video's, geschiedenis, afspeellijsten, Later bekijken; importeren uit YouTube Takeout, NewPipe, FreeTube en LibreTube
+* Optioneel aanmelden bij Google (Google's pagina of een tv-code) voor je aanbevelingen, feed, geschiedenis en afspeellijsten
+* App-vergrendeling met pincode en vingerafdruk, verbergen in schermafbeeldingen en recente apps, back-up van instellingen gedeeld met TubeCtrl voor Linux
+* Engels, Nederlands, Frans en Duits
+
+Machtigingen: netwerk, afspelen op de achtergrond (voorgrondservice, wakelock), meldingen en starten bij opstarten voor meldingen van nieuwe video's, biometrie (optioneel ontgrendelen met vingerafdruk) en het verbergen van overlays boven het vergrendelscherm. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Zonder Google: geen Google Play-services, Firebase of ML Kit; het praat met YouTube (en alleen als je je aanmeldt, met Google's aanmelding). De speler is AndroidX Media3.
+
+Zonder telemetrie: geen analyses, crashrapporten of tracking. SponsorBlock en DeArrow krijgen alleen een hashvoorvoegsel van vier tekens van een video-ID.
+
+Open source en openlijk gebouwd: een eenmansproject van VoidedKN0X, grotendeels geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions uit de openbare code gebouwd en met dezelfde sleutel ondertekend.

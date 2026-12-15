@@ -1,0 +1,19 @@
+YouTube ohne Werbung, mit SponsorBlock, Return YouTube Dislike und DeArrow eingebaut. TubeCtrl spricht mit YouTubes eigener InnerTube-API, wie NewPipe und yt-dlp, und fordert oder spielt nie Werbung ab. Ein Google-Konto ist nicht nötig; Anmelden ist optional.
+
+* Wiedergabeseite wie in der YouTube-App: Beschreibung mit anklickbaren Zeiten, Kapitel, Likes und Dislikes, Kommentare, Warteschlange und ähnliche Videos mit Autoplay
+* Bis 1080p H.264 oder 4K AV1, getrennte Grenzen für WLAN und mobile Daten; synchronisierte Tonspuren, Geschwindigkeit, Untertitel (auch übersetzt), Sleep-Timer, Weiterschauen
+* Miniplayer, Bild-im-Bild, nur Ton, und Hintergrundwiedergabe mit Steuerung in der Benachrichtigung und auf dem Sperrbildschirm
+* SponsorBlock pro Kategorie mit Überspringen-Hinweis und Rückgängig, Highlight, Markierungen auf der Zeitleiste und der Zeit, die es dir gespart hat; DeArrow-Titel und -Vorschaubilder
+* Shorts in einem vertikalen Vollbild-Player; Start mit Entdecken, Neuem von deinen Abos und „Weil du … angesehen hast“; Suche mit Vorschlägen und Filtern; Kanäle, Playlists und Kommentare
+* Deine Bibliothek auf dem Handy, verschlüsselt: Abos mit Benachrichtigungen über neue Videos, Verlauf, Playlists, Später ansehen; Import aus YouTube Takeout, NewPipe, FreeTube und LibreTube
+* Optionale Google-Anmeldung (Googles Seite oder ein TV-Code) für deine Empfehlungen, deinen Feed, Verlauf und deine Playlists
+* App-Sperre mit PIN und Fingerabdruck, Verbergen in Screenshots und den letzten Apps, Sicherung der Einstellungen gemeinsam mit TubeCtrl für Linux
+* Englisch, Niederländisch, Französisch und Deutsch
+
+Berechtigungen: Netzwerk, Wiedergabe im Hintergrund (Vordergrunddienst, Wakelock), Benachrichtigungen und Start beim Hochfahren für neue Videos, Biometrie (optionale Entsperrung per Fingerabdruck) und das Ausblenden von Overlays über dem Sperrbildschirm. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei: keine Google-Play-Dienste, Firebase oder ML Kit; es spricht mit YouTube (und nur wenn du dich anmeldest, mit Googles Anmeldung). Der Player ist AndroidX Media3.
+
+Ohne Telemetrie: keine Analysen, Absturzberichte oder Tracking. SponsorBlock und DeArrow bekommen nur ein vierstelliges Hash-Präfix einer Video-ID.
+
+Quelloffen und öffentlich gebaut: ein Ein-Personen-Projekt von VoidedKN0X, größtenteils mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.
