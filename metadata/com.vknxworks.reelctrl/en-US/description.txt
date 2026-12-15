@@ -1,0 +1,18 @@
+ReelCtrl plays your videos and music, and network streams, with the gestures, subtitles, equalizer and background playback you know from VLC. No accounts, no analytics; it only goes online for the streams you open.
+
+* Videos as a grid, a list or by folder, with thumbnails, how far you got, Continue watching and resume where you left off
+* Music by artist, album, song or genre with tags and album art; Shuffle all, albums without gaps
+* Background playback with the media notification and lock-screen controls; mini player and Now playing with the queue
+* Player gestures: brightness, volume up to 200 %, seeking, double-tap jumps, pinch to zoom; locked controls and aspect ratios
+* Speed with the pitch kept, A-B repeat, jump to time, chapters, sleep timer, screenshots, Play as audio, picture-in-picture
+* Subtitles (embedded and files) with size, colour and delay; audio tracks and audio delay; preferred languages
+* 10-band equalizer with 18 presets and a preamp
+* Network streams: http, https, HLS, DASH, RTSP, internet radio
+* Browse the phone's folders and folders you add (USB, SD cards, storage apps); open files and M3U/PLS playlists
+* Playlists: make, import, edit, save as M3U; History
+* Hardware decoding with a software fallback and a watchdog
+* App lock with PIN and fingerprint, Hide in screenshots, Hide in recent apps; history and playlists stored encrypted
+* Settings backup in the same format as ReelCtrl for Linux
+* English, Dutch, French and German
+
+Google-free and telemetry-free. Playback by AndroidX Media3.

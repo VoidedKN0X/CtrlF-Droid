@@ -1,0 +1,18 @@
+ReelCtrl lit vos vidéos, votre musique et les flux réseau, avec les gestes, les sous-titres, l'égaliseur et la lecture en arrière-plan que vous connaissez de VLC. Pas de compte, pas de statistiques ; il ne se connecte que pour les flux que vous ouvrez.
+
+* Vidéos en grille, en liste ou par dossier, avec miniatures, progression, Continuer à regarder et reprise là où vous en étiez
+* Musique par artiste, album, titre ou genre avec les tags et les pochettes ; Tout en aléatoire, albums sans blancs
+* Lecture en arrière-plan avec la notification multimédia et les commandes sur l'écran de verrouillage ; mini-lecteur et En cours de lecture avec la file d'attente
+* Gestes dans le lecteur : luminosité, volume jusqu'à 200 %, avance et retour, double appui pour sauter, pincer pour zoomer ; commandes verrouillées et formats d'image
+* Vitesse avec la hauteur conservée, répétition A-B, aller à un moment, chapitres, minuterie de mise en veille, captures d'écran, lecture audio seule, picture-in-picture
+* Sous-titres (intégrés et fichiers) avec taille, couleur et décalage ; pistes audio et décalage audio ; langues préférées
+* Égaliseur 10 bandes avec 18 préréglages et un préampli
+* Flux réseau : http, https, HLS, DASH, RTSP, radio Internet
+* Parcourez les dossiers du téléphone et ceux que vous ajoutez (USB, cartes SD, apps de stockage) ; ouvrez des fichiers et des listes M3U/PLS
+* Listes de lecture : créer, importer, modifier, enregistrer en M3U ; historique
+* Décodage matériel avec repli logiciel et un chien de garde
+* Verrouillage de l'app par code PIN et empreinte, masquage dans les captures et les apps récentes ; historique et listes chiffrés
+* Sauvegarde des réglages au même format que ReelCtrl pour Linux
+* Anglais, néerlandais, français et allemand
+
+Sans Google et sans télémétrie. Lecture par AndroidX Media3.

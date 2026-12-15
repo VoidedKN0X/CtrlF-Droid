@@ -1,0 +1,18 @@
+ReelCtrl spielt deine Videos und Musik ab, dazu Netzwerk-Streams, mit den Gesten, Untertiteln, dem Equalizer und der Hintergrundwiedergabe, die du von VLC kennst. Keine Konten, keine Analysen; es geht nur für die Streams online, die du öffnest.
+
+* Videos als Raster, Liste oder nach Ordnern, mit Vorschaubildern, Fortschritt, Weiterschauen und Fortsetzen, wo du aufgehört hast
+* Musik nach Künstler, Album, Titel oder Genre mit Tags und Albumcovern; Alles zufällig, Alben ohne Lücken
+* Hintergrundwiedergabe mit Medienbenachrichtigung und Steuerung auf dem Sperrbildschirm; Miniplayer und Läuft gerade mit der Warteschlange
+* Gesten im Player: Helligkeit, Lautstärke bis 200 %, Spulen, Doppeltippen zum Springen, Zoomen mit zwei Fingern; gesperrte Steuerung und Seitenverhältnisse
+* Geschwindigkeit mit gleicher Tonhöhe, A-B-Wiederholung, zu einer Zeit springen, Kapitel, Sleep-Timer, Bildschirmfotos, als Audio abspielen, Bild-im-Bild
+* Untertitel (eingebettet und Dateien) mit Größe, Farbe und Verzögerung; Tonspuren und Tonverzögerung; bevorzugte Sprachen
+* 10-Band-Equalizer mit 18 Voreinstellungen und Vorverstärker
+* Netzwerk-Streams: http, https, HLS, DASH, RTSP, Internetradio
+* Durchsuche die Ordner des Telefons und hinzugefügte Ordner (USB, SD-Karten, Speicher-Apps); öffne Dateien und M3U/PLS-Playlists
+* Playlists: erstellen, importieren, bearbeiten, als M3U speichern; Verlauf
+* Hardware-Dekodierung mit Software-Rückfall und einem Watchdog
+* App-Sperre mit PIN und Fingerabdruck, in Bildschirmfotos und zuletzt genutzten Apps ausblenden; Verlauf und Playlists verschlüsselt gespeichert
+* Einstellungssicherung im selben Format wie ReelCtrl für Linux
+* Englisch, Niederländisch, Französisch und Deutsch
+
+Ohne Google und ohne Telemetrie. Wiedergabe mit AndroidX Media3.

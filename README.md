@@ -66,6 +66,7 @@ F-Droid is an app store for free and open-source Android apps. You don't need a 
 | [ProxCtrl](https://github.com/VoidedKN0X/ProxCtrl) | Manage your Proxmox VE server |
 | [RecorderCtrl](https://github.com/VoidedKN0X/RecorderCtrl) | Offline voice recorder with private storage |
 | [RedCtrl](https://github.com/VoidedKN0X/RedCtrl) | Unofficial Reddit client with your own app id: no ads, no trackers |
+| [ReelCtrl](https://github.com/VoidedKN0X/ReelCtrl) | Video and music player for the files on your phone and network streams |
 | [RideCtrl](https://github.com/VoidedKN0X/RideCtrl) | Offline maintenance, fuel and mod log for your vehicles |
 | [SeerrCtrl](https://github.com/VoidedKN0X/SeerrCtrl) | Request movies and shows on Seerr / Jellyseerr |
 | [SendCtrl](https://github.com/VoidedKN0X/SendCtrl) | Send files and text to nearby devices with LocalSend |
