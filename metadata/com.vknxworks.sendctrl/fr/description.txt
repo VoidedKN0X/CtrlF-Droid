@@ -1,0 +1,21 @@
+Envoyez des fichiers, des dossiers, du texte et des liens aux appareils proches, et recevez-les, par votre propre Wi-Fi. SendCtrl parle le protocole LocalSend (v2.2, et v1 pour les anciennes apps) : il fonctionne avec les apps LocalSend officielles sur Android, iOS, Windows, macOS et Linux, et avec SendCtrl sur les téléphones Linux. Pas de compte, pas d'internet, pas de cloud : tout passe directement d'un appareil à l'autre, chiffré. SendCtrl n'est ni fait par le projet LocalSend ni affilié à celui-ci.
+
+* Réception : voyez qui envoie quoi, cochez les fichiers voulus, choisissez un autre dossier, acceptez ou refusez. Enregistrement rapide désactivé, depuis les favoris ou activé
+* Les fichiers vont dans Téléchargements/SendCtrl (sans autorisation de stockage) ou dans un dossier choisi ; les dossiers gardent leur structure
+* Le texte et les liens arrivent comme message : copier, ouvrir le lien ou répondre
+* Envoyez des fichiers, un dossier, un texte ou le presse-papiers, ou partagez depuis n'importe quelle app avec « Envoyer avec SendCtrl »
+* Appareils proches trouvés par multicast, par une recherche sur le réseau à votre demande ou par leur adresse ; des favoris joignables à leur dernière adresse
+* Envoyez à un appareil, à plusieurs à la fois, ou partagez par un lien pour les appareils sans LocalSend
+* HTTPS avec le certificat propre du téléphone, un code PIN de réception, des sommes de contrôle SHA-256 dans les deux sens
+* Progression avec vitesse et temps restant ; annulation des deux côtés. Un historique de réception chiffré
+* En arrière-plan (facultatif) : continuez à recevoir avec SendCtrl fermé, avec Accepter et Refuser dans la notification
+* Verrouillage avec code PIN et empreinte, masquage dans les captures et les apps récentes, sauvegarde des réglages compatible avec SendCtrl pour Linux
+* Anglais, néerlandais, français et allemand, selon la langue de votre téléphone
+
+Autorisations : accès au réseau (uniquement les appareils de votre propre réseau), état du réseau, le verrou multicast Wi-Fi (seulement quand l'onglet Envoyer est ouvert), un service au premier plan et les notifications (seulement avec En arrière-plan, ou pendant un transfert), démarrage au boot (seulement avec En arrière-plan), biométrie (déverrouillage par empreinte facultatif) et masquage des fenêtres flottantes d'autres apps au-dessus de l'écran de verrouillage. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google et dé-Googlé : pas de services Google Play, Firebase ni d'autres services Google, et l'app ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones dé-Googlés (GrapheneOS, CalyxOS, /e/OS, LineageOS sans apps Google).
+
+Sans télémétrie : aucune analyse, aucun rapport de plantage, aucune statistique d'utilisation ni aucun pistage. SendCtrl ne parle qu'aux appareils de votre propre réseau.
+
+Open source et construit au grand jour : SendCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est construite à partir du code public par GitHub Actions, son protocole LocalSend est vérifié par des tests unitaires à chaque build, et elle est toujours signée avec la même clé.

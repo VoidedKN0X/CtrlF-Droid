@@ -65,6 +65,7 @@ F-Droid is an app store for free and open-source Android apps. You don't need a 
 | [RecorderCtrl](https://github.com/VoidedKN0X/RecorderCtrl) | Offline voice recorder with private storage |
 | [RideCtrl](https://github.com/VoidedKN0X/RideCtrl) | Offline maintenance, fuel and mod log for your vehicles |
 | [SeerrCtrl](https://github.com/VoidedKN0X/SeerrCtrl) | Request movies and shows on Seerr / Jellyseerr |
+| [SendCtrl](https://github.com/VoidedKN0X/SendCtrl) | Send files and text to nearby devices with LocalSend |
 | [ShutterCtrl](https://github.com/VoidedKN0X/ShutterCtrl) | Wi-Fi remote and photo transfer for Canon cameras |
 | [SkyCtrl](https://github.com/VoidedKN0X/SkyCtrl) | Weather, air quality, pollen and warnings for your places |
 | [SoundCtrl](https://github.com/VoidedKN0X/SoundCtrl) | JBL headphones and speakers, without the account |

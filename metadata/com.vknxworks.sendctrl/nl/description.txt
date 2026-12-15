@@ -1,0 +1,21 @@
+Stuur bestanden, mappen, tekst en links naar apparaten in de buurt, en ontvang ze, via je eigen wifi. SendCtrl spreekt het LocalSend-protocol (v2.2, en v1 voor oude apps), dus het werkt met de officiële LocalSend-apps op Android, iOS, Windows, macOS en Linux, en met SendCtrl op Linux-telefoons. Geen account, geen internet, geen cloud: alles gaat rechtstreeks van het ene apparaat naar het andere, versleuteld. SendCtrl is niet gemaakt door of verbonden met het LocalSend-project.
+
+* Ontvangen: zie wie wat stuurt, vink de bestanden aan die je wilt, kies een andere map, accepteer of weiger. Snel opslaan uit, van favorieten of aan
+* Bestanden gaan naar Downloads/SendCtrl (geen opslagrechten nodig) of een map die je kiest; mappen houden hun structuur
+* Tekst en links komen binnen als bericht: kopiëren, de link openen of antwoorden
+* Stuur bestanden, een map, een tekst of het klembord, of deel vanuit elke app met "Versturen met SendCtrl"
+* Apparaten in de buurt gevonden via multicast, een netwerkscan als je erom vraagt, of via hun adres; favorieten die je via hun laatste adres bereikt
+* Stuur naar één apparaat, meerdere tegelijk, of deel via een link voor apparaten zonder LocalSend
+* HTTPS met het eigen certificaat van de telefoon, een ontvangstpincode, SHA-256-controlesommen in beide richtingen
+* Voortgang met snelheid en resterende tijd; annuleren aan beide kanten. Een versleutelde ontvangstgeschiedenis
+* Op de achtergrond (optioneel): blijf ontvangen met SendCtrl gesloten, met Accepteren en Weigeren in de melding
+* App-vergrendeling met pincode en vingerafdruk, verbergen in schermafbeeldingen en recente apps, een instellingenback-up die werkt met SendCtrl voor Linux
+* Engels, Nederlands, Frans en Duits, volgens de taal van je telefoon
+
+Rechten: netwerktoegang (alleen apparaten op je eigen netwerk), netwerkstatus, de wifi-multicastvergrendeling (alleen terwijl het tabblad Versturen open is), een voorgronddienst en meldingen (alleen met Op de achtergrond, of tijdens een overdracht), starten bij het opstarten (alleen met Op de achtergrond), biometrie (optioneel ontgrendelen met vingerafdruk) en het verbergen van zwevende vensters van andere apps boven het vergrendelscherm. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en ont-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app maakt nooit contact met Google. Hij werkt hetzelfde op ont-Googlede telefoons (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analyses, crashrapporten, gebruiksstatistieken of tracking van welke soort ook. SendCtrl praat alleen met apparaten op je eigen netwerk.
+
+Open source en open gebouwd: SendCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code, het LocalSend-protocol wordt bij elke build door unittests gecontroleerd, en hij is altijd met dezelfde sleutel ondertekend.

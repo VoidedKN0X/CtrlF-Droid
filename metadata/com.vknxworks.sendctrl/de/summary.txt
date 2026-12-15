@@ -1,0 +1,1 @@
+Dateien und Text mit LocalSend an Geräte in der Nähe senden

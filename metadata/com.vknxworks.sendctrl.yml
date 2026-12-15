@@ -1,0 +1,15 @@
+Categories:
+- Connectivity
+License: GPL-3.0-only
+AuthorName: VKNXWorks
+WebSite: https://github.com/VoidedKN0X/SendCtrl
+SourceCode: https://github.com/VoidedKN0X/SendCtrl
+IssueTracker: https://github.com/VoidedKN0X/SendCtrl/issues
+Changelog: https://github.com/VoidedKN0X/SendCtrl/releases
+Donate: https://github.com/sponsors/VoidedKN0X
+Name: SendCtrl
+
+# SHA-256 of the release signing certificate. APKs signed by any other key are
+# rejected and nothing is published (scripts/add_apk.py and fdroid update).
+AllowedAPKSigningKeys:
+- 3fb10eb08da089d8ca10595cb6f7b248a456e307d10bb48fc758ada5b4aaa723
