@@ -1,0 +1,23 @@
+Une app de discussion IA privée : parlez à Claude (Anthropic), aux modèles d'OpenAI ou à tout serveur compatible OpenAI (Ollama, OpenRouter, llama.cpp, vLLM, LM Studio…) via leurs API, avec vos propres clés. Aucun compte chez nous et aucun serveur intermédiaire : une discussion part de votre téléphone directement vers le fournisseur de son modèle, et vos discussions restent chiffrées sur votre téléphone.
+
+* Discussions avec recherche, épinglage et classement par jour ; renommer, épingler, déplacer vers un projet, exporter ou supprimer
+* Un sélecteur de modèle par discussion avec les prix catalogue ; récupérez les listes de modèles des fournisseurs ou saisissez un identifiant
+* Réponses en continu avec Arrêter, Régénérer (aussi avec un autre modèle), modification d'un message précédent en nouvelle branche et flèches pour passer d'une branche à l'autre
+* Markdown avec code coloré et bouton de copie, tableaux, listes, citations et mathématiques affichées simplement
+* Réflexion (la réflexion adaptative de Claude, l'effort de raisonnement d'OpenAI) repliée au-dessus de la réponse, et recherche web avec les sources sous la réponse
+* Pièces jointes : images, PDF et fichiers texte depuis les sélecteurs ou l'appareil photo, ou partagés depuis une autre app
+* Projets avec leurs propres instructions et modèle, et instructions personnalisées pour chaque discussion
+* Un compteur d'utilisation et de coût par fournisseur et par modèle, et les jetons et le coût de chaque réponse
+* Mise en cache des prompts et repli en cas de refus pour Claude
+* Verrouillage de l'app par code PIN et empreinte, masquage dans les captures d'écran et les apps récentes, sauvegarde des réglages au même format qu'AskCtrl pour Linux
+* Anglais, néerlandais, français et allemand, selon la langue de votre téléphone
+
+L'utilisation des API est facturée au jeton par Anthropic et OpenAI, séparément d'un abonnement Claude ou ChatGPT ; il vous faut une clé d'API avec du crédit, ou votre propre serveur.
+
+Autorisations : réseau (uniquement vers les fournisseurs que vous configurez), biométrie (déverrouillage par empreinte facultatif) et masquage des fenêtres flottantes d'autres apps au-dessus de l'écran de verrouillage. Aucune autorisation de stockage, d'appareil photo ou de micro. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres bibliothèques Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans apps Google).
+
+Sans télémétrie : aucune analyse, aucun rapport de plantage, aucune statistique d'utilisation ni aucun pistage. Les clés d'API sont chiffrées avec une clé du matériel sécurisé du téléphone et ne sont envoyées qu'à leur propre fournisseur.
+
+Open source et développé publiquement : AskCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions, son code d'API est vérifié par des tests unitaires contre un serveur factice local à chaque compilation, et elle est signée avec la même clé.

@@ -1,0 +1,23 @@
+Een privé AI-chatapp: praat met Claude (Anthropic), de modellen van OpenAI of elke OpenAI-compatibele server (Ollama, OpenRouter, llama.cpp, vLLM, LM Studio…) via hun API's, met je eigen sleutels. Geen account bij ons en geen server ertussen: een chat gaat van je telefoon rechtstreeks naar de aanbieder van zijn model, en je chats blijven versleuteld op je telefoon.
+
+* Chats met zoeken, vastgezette chats en indeling per dag; hernoemen, vastzetten, naar een project verplaatsen, exporteren of verwijderen
+* Een modelkiezer per chat met catalogusprijzen; haal de modellijsten van de aanbieders op of typ een model-id
+* Antwoorden die binnenstromen, met Stoppen, Opnieuw genereren (ook met een ander model), een eerder bericht bewerken tot een nieuwe tak, en pijlen om tussen takken te wisselen
+* Markdown met kleuren in code en een kopieerknop, tabellen, lijsten, citaten en eenvoudig getoonde wiskunde
+* Nadenken (het adaptieve nadenken van Claude, de redeneerinspanning van OpenAI) ingeklapt boven het antwoord, en zoeken op het web met de bronnen onder het antwoord
+* Bijlagen: afbeeldingen, pdf's en tekstbestanden uit de kiezers of de camera, of gedeeld vanuit een andere app
+* Projecten met eigen instructies en model, en eigen instructies voor elke chat
+* Een teller voor gebruik en kosten per aanbieder en model, en de tokens en kosten van elk antwoord
+* Prompt-caching en terugvallen bij geweigerde verzoeken voor Claude
+* App-vergrendeling met pincode en vingerafdruk, verbergen in schermafbeeldingen en recente apps, back-up van de instellingen in hetzelfde formaat als AskCtrl voor Linux
+* Engels, Nederlands, Frans en Duits, volgens de taal van je telefoon
+
+API-gebruik wordt per token gefactureerd door Anthropic en OpenAI, los van een Claude- of ChatGPT-abonnement; je hebt een API-sleutel met tegoed nodig, of een eigen server.
+
+Machtigingen: netwerk (alleen naar de aanbieders die je instelt), biometrie (optioneel ontgrendelen met vingerafdruk) en het verbergen van zwevende vensters van andere apps boven het vergrendelscherm. Geen opslag-, camera- of microfoonmachtiging. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij: geen Google Play-services, Firebase of andere Google-bibliotheken. Werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Telemetrievrij: geen analyses, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. API-sleutels worden versleuteld met een sleutel in de beveiligde hardware van je telefoon en gaan alleen naar hun eigen aanbieder.
+
+Open source en openlijk ontwikkeld: AskCtrl is een eenmansproject van VoidedKN0X, grotendeels geschreven met hulp van AI (Claude). Elke versie wordt door GitHub Actions gebouwd uit de openbare code, de API-code wordt bij elke build getest tegen een lokale nepserver, en elke versie is met dezelfde sleutel ondertekend.

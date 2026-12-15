@@ -1,0 +1,23 @@
+Ein privater KI-Chat: Sprich mit Claude (Anthropic), den Modellen von OpenAI oder jedem OpenAI-kompatiblen Server (Ollama, OpenRouter, llama.cpp, vLLM, LM Studio…) über deren APIs, mit deinen eigenen Schlüsseln. Kein Konto bei uns und kein Server dazwischen: Ein Chat geht von deinem Telefon direkt zum Anbieter seines Modells, und deine Chats bleiben verschlüsselt auf deinem Telefon.
+
+* Chats mit Suche, angehefteten Chats und Abschnitten nach Tag; umbenennen, anheften, in ein Projekt verschieben, exportieren oder löschen
+* Eine Modellauswahl pro Chat mit Listenpreisen; hol die Modelllisten der Anbieter oder tippe eine Modell-ID ein
+* Gestreamte Antworten mit Stopp, Neu erzeugen (auch mit einem anderen Modell), Bearbeiten einer früheren Nachricht zu einem neuen Zweig und Pfeilen zum Wechseln zwischen Zweigen
+* Markdown mit farbigem Code und Kopierknopf, Tabellen, Listen, Zitaten und einfach dargestellter Mathematik
+* Nachdenken (Claudes adaptives Nachdenken, OpenAIs Denkaufwand) eingeklappt über der Antwort, und Websuche mit den Quellen unter der Antwort
+* Anhänge: Bilder, PDFs und Textdateien aus den Auswahlen oder der Kamera, oder aus einer anderen App geteilt
+* Projekte mit eigenen Anweisungen und eigenem Modell, und eigene Anweisungen für jeden Chat
+* Ein Nutzungs- und Kostenzähler pro Anbieter und Modell, und Token und Kosten jeder Antwort
+* Prompt-Caching und Ausweichen bei abgelehnten Anfragen für Claude
+* App-Sperre mit PIN und Fingerabdruck, Ausblenden in Screenshots und zuletzt verwendeten Apps, Sicherung der Einstellungen im selben Format wie AskCtrl für Linux
+* Englisch, Niederländisch, Französisch und Deutsch, je nach Sprache deines Telefons
+
+API-Nutzung wird von Anthropic und OpenAI pro Token abgerechnet, getrennt von einem Claude- oder ChatGPT-Abo; du brauchst einen API-Schlüssel mit Guthaben oder einen eigenen Server.
+
+Berechtigungen: Netzwerk (nur zu den Anbietern, die du einrichtest), Biometrie (optionales Entsperren per Fingerabdruck) und Ausblenden schwebender Fenster anderer Apps über dem Sperrbildschirm. Keine Speicher-, Kamera- oder Mikrofonberechtigung. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Telefon.
+
+Google-frei: keine Google Play-Dienste, kein Firebase oder andere Google-Bibliotheken. Sie funktioniert genauso auf Telefonen ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. API-Schlüssel werden mit einem Schlüssel in der sicheren Hardware des Telefons verschlüsselt und gehen nur an ihren eigenen Anbieter.
+
+Open Source und öffentlich entwickelt: AskCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, großteils mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut, der API-Code wird bei jedem Build mit Unit-Tests gegen einen lokalen Testserver geprüft, und jede Version ist mit demselben Schlüssel signiert.

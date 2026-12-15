@@ -1,0 +1,15 @@
+Categories:
+- Internet
+License: GPL-3.0-only
+AuthorName: VKNXWorks
+WebSite: https://github.com/VoidedKN0X/AskCtrl
+SourceCode: https://github.com/VoidedKN0X/AskCtrl
+IssueTracker: https://github.com/VoidedKN0X/AskCtrl/issues
+Changelog: https://github.com/VoidedKN0X/AskCtrl/releases
+Donate: https://github.com/sponsors/VoidedKN0X
+Name: AskCtrl
+
+# SHA-256 of the release signing certificate. APKs signed by any other key are
+# rejected and nothing is published (scripts/add_apk.py and fdroid update).
+AllowedAPKSigningKeys:
+- 1495b97ccb51b071ba13c59e695099e79c85ec7b08ca02b9d2fdc3aa8c869010

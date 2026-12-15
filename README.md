@@ -35,6 +35,7 @@ F-Droid is an app store for free and open-source Android apps. You don't need a 
 | --- | --- |
 | [AdCtrl](https://github.com/VoidedKN0X/AdCtrl) | Control your AdGuard Home DNS server |
 | [ArrCtrl](https://github.com/VoidedKN0X/ArrCtrl) | Radarr, Sonarr, Prowlarr, Bazarr, qBittorrent, autobrr and Cleanuparr in one app |
+| [AskCtrl](https://github.com/VoidedKN0X/AskCtrl) | Chat with Claude, OpenAI and your own AI servers, with your own keys |
 | [AuthCtrl](https://github.com/VoidedKN0X/AuthCtrl) | Offline two-factor authenticator with an encrypted, Aegis-compatible vault |
 | [BeamCtrl](https://github.com/VoidedKN0X/BeamCtrl) | TV remote for phones with an IR blaster |
 | [BinCtrl](https://github.com/VoidedKN0X/BinCtrl) | Waste collection calendar for Belgium, with reminders |

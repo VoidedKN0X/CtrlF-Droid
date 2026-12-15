@@ -1,0 +1,1 @@
+Privater KI-Chat für Claude, OpenAI und eigene Server
