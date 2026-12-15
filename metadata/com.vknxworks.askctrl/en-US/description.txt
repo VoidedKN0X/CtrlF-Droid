@@ -1,0 +1,23 @@
+A private AI chat client: talk to Claude (Anthropic), OpenAI's models or any OpenAI-compatible server (Ollama, OpenRouter, llama.cpp, vLLM, LM Studio…) through their APIs, with your own keys. No account with us and no server in between: a chat goes from your phone straight to the provider of its model, and your chats stay on your phone, encrypted.
+
+* Chats with search, pinned chats and sections by day; rename, pin, move to a project, export or delete
+* A model picker per chat with list prices; fetch the providers' model lists or type any model id
+* Streaming answers with Stop, Regenerate (also with another model), editing an earlier message into a new branch and arrows to flip between branches
+* Markdown with code colours and a copy button, tables, lists, quotes and maths shown simply
+* Thinking (Claude's adaptive thinking, OpenAI's reasoning effort) folded above the answer, and web search with the sources under the answer
+* Attachments: pictures, PDFs and text files from the pickers or the camera, or shared to AskCtrl from another app
+* Projects with their own instructions and model, and custom instructions for every chat
+* A usage and cost counter per provider and model, and every answer's tokens and cost
+* Prompt caching and declined-request fallbacks for Claude
+* App lock with PIN and fingerprint, hiding in screenshots and recent apps, settings backup in the same format as AskCtrl for Linux
+* English, Dutch, French and German, following your phone's language
+
+API use is billed per token by Anthropic and OpenAI, separately from a Claude or ChatGPT subscription; you need an API key with credit, or a server of your own.
+
+Permissions: network (only to the providers you set up), biometrics (optional fingerprint unlock) and hiding other apps' floating windows over the lock screen. No storage, camera or microphone permission. Requires Android 15 or newer on a 64-bit ARM phone.
+
+Google-free: no Google Play services, Firebase or other Google libraries. It works the same on phones without Google (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
+
+Telemetry-free: no analytics, crash reports, usage statistics or tracking of any kind. API keys are encrypted with a key in the phone's secure hardware and never leave it except to their own provider.
+
+Open source and built in the open: AskCtrl is a one-person project by VoidedKN0X, largely written with the help of AI (Claude). Every release is built from the public code by GitHub Actions, its API code is checked by unit tests against a local mock server on every build, and it's signed with the same key.

@@ -1,0 +1,1 @@
+Privé AI-chat voor Claude, OpenAI en je eigen servers
