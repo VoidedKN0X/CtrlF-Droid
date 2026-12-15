@@ -1,0 +1,21 @@
+Ein privater Offline-Betrachter für PDFs, EPUB-E-Books, Comics und Bilder. Wie der PDF-Viewer von GrapheneOS kann er nicht online gehen und führt nie die Skripte aus, die ein PDF enthalten kann; anders als dieser liest er auch E-Books und Comics, füllt PDF-Formulare aus und merkt sich, wo du warst.
+
+* PDFs über Androids eigene PDF-Engine: fortlaufendes Scrollen oder Seite für Seite, Zoomen mit zwei Fingern und Doppeltippen, an Breite oder Seite anpassen, drehen
+* Suche mit hervorgehobenen Treffern, Text auswählen und kopieren
+* Das Inhaltsverzeichnis des Dokuments, deine eigenen Lesezeichen und die darin hinterlassenen Notizen in einem Blatt; zu einer Seite nach Nummer oder eigener Seitenbezeichnung springen; alle Seiten als kleine Bilder
+* Links innerhalb des Dokuments mit Zurück; Weblinks fragen zuerst. Links, die ein Skript ausführen, ein Programm starten oder eine andere Datei öffnen würden, werden abgelehnt
+* PDF-Formulare ausfüllen und eine Kopie speichern; passwortgeschützte PDFs; Dokumenteigenschaften
+* EPUB-E-Books als fließender Text in deiner Schrift und Größe, mit Inhaltsverzeichnis, Suche und Lesezeichen
+* Comics (CBZ, CBT) und Bilder als Seiten
+* Seitenfarben Nacht (Farbtöne bleiben erhalten) und Sepia, Präsentationsmodus, Öffnen mit, Teilen, Kopie speichern und Drucken
+* Zuletzt geöffnete Dokumente mit deiner Stelle (verschlüsselt gespeichert oder ausgeschaltet) und eine Bibliothek der Ordner, die du hinzufügst
+* App-Sperre mit PIN und Fingerabdruck, Ausblenden in Screenshots und zuletzt verwendeten Apps, Sicherung der Einstellungen
+* Englisch, Niederländisch, Französisch und Deutsch, je nach Sprache deines Telefons
+
+Berechtigungen: Biometrie (optionales Entsperren per Fingerabdruck) und Ausblenden schwebender Fenster anderer Apps über dem Sperrbildschirm. Keine Internet- und keine Speicherberechtigung: Dokumente kommen aus Androids Dateiauswahl, den Ordnern, die du hinzufügst, und Öffnen mit in anderen Apps. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Telefon.
+
+Google-frei: keine Google Play-Dienste, kein Firebase oder andere Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Telefonen ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. DocCtrl hat überhaupt keine Internetberechtigung und verbindet sich daher nie mit irgendetwas.
+
+Open Source und öffentlich entwickelt: DocCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, großteils mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut, die Dokumentleser werden bei jedem Build von Unit-Tests geprüft, und jede Version ist mit demselben Schlüssel signiert.
