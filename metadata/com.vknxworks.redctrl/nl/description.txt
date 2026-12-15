@@ -1,0 +1,23 @@
+Een onofficiële Reddit-client via de officiële API van Reddit met een gratis eigen app-id: geen advertenties, geen gepromote posts, geen trackers, geen webviews. Niet verbonden aan Reddit Inc.; Reddit is een handelsmerk van Reddit Inc.
+
+* Je eigen Reddit-app-id, ingesteld op het eerste scherm in vijf stappen; meld je aan op de eigen pagina van Reddit in je browser, of lees gewoon zonder account
+* Home, Populair en Alles met elke sortering, eindeloos scrollen, kaarten of een compacte weergave, geopende posts gedimd
+* Community's met banner, leden, Lid worden, zoeken erin, zijbalk, regels en flairs; je community's en eigen feeds
+* Posts met Reddit-markdown en spoilers, een afbeeldingsviewer op volledig scherm met knijpzoom en galerijen, Reddit-video's met geluid, linkvoorbeelden, peilingen en crossposts
+* De volledige reactieboom met gekleurde draadlijnen, inklappen, zeven sorteringen, meer laden en losse draden
+* Stemmen, reageren, je eigen bewerken en verwijderen, bewaren, verbergen, delen, melden, blokkeren; tekst, links en afbeeldingen posten met flair, NSFW en spoiler
+* Inbox met reacties, vermeldingen en berichten, en meldingen elke 15 minuten of minder vaak
+* Profielen, zoeken en een geschiedenis van de posts die je opende, versleuteld op de telefoon
+* NSFW-, spoiler- en woordfilters, de databespaarder, gedempte en herhalende video's
+* reddit:-links en (na toestemming) reddit.com-links openen in de app
+* Houdt zich aan de API-regels van Reddit: de User-Agent en de limieten
+* App-vergrendeling met pincode en vingerafdruk, verbergen in schermafbeeldingen en recente apps, instellingenback-up die werkt met RedCtrl voor Linux
+* Engels, Nederlands, Frans en Duits, volgens de taal van je telefoon
+
+Rechten: netwerk (de API, afbeeldingen en video's van Reddit), netwerkstatus (de databespaarder op mobiele data), meldingen (de inbox), starten bij opstarten (houdt de inboxcontrole gepland), biometrie (optioneel ontgrendelen met vingerafdruk) en zwevende vensters van andere apps verbergen boven het vergrendelscherm. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en ont-Googled: geen Google Play-services, Firebase of ML Kit, en de app maakt nooit contact met Google. Hij werkt hetzelfde op ont-Googlede telefoons (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analyses, crashrapporten, gebruiksstatistieken of tracking van welke soort ook. RedCtrl praat alleen met Reddit, met je eigen app-id.
+
+Open source en openlijk gebouwd: RedCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code, de Reddit-client wordt bij elke build gecontroleerd door unittests, en hij is ondertekend met dezelfde sleutel.

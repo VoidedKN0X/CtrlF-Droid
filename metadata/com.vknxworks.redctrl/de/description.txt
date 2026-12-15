@@ -1,0 +1,23 @@
+Ein inoffizieller Reddit-Client über die offizielle API von Reddit mit einer kostenlosen eigenen App-ID: keine Werbung, keine gesponserten Beiträge, keine Tracker, keine Webansichten. Nicht mit Reddit Inc. verbunden; Reddit ist eine Marke von Reddit Inc.
+
+* Deine eigene Reddit-App-ID, eingerichtet auf dem ersten Bildschirm in fünf Schritten; melde dich auf Reddits eigener Seite in deinem Browser an, oder lies einfach ohne Konto
+* Startseite, Beliebt und Alle mit jeder Sortierung, endlosem Scrollen, Karten oder kompakter Ansicht, geöffnete Beiträge abgeblendet
+* Communitys mit Banner, Mitgliedern, Beitreten, Suche darin, Seitenleiste, Regeln und Flairs; deine Communitys und eigenen Feeds
+* Beiträge mit Reddit-Markdown und Spoilern, ein Vollbild-Bildbetrachter mit Zoom und Galerien, Reddit-Videos mit Ton, Linkvorschauen, Umfragen und Crossposts
+* Der ganze Kommentarbaum mit farbigen Fadenlinien, Einklappen, sieben Sortierungen, mehr laden und einzelnen Fäden
+* Abstimmen, antworten, eigene bearbeiten und löschen, speichern, ausblenden, teilen, melden, blockieren; Text, Links und Bilder posten mit Flair, NSFW und Spoiler
+* Posteingang mit Antworten, Erwähnungen und Nachrichten, und Benachrichtigungen alle 15 Minuten oder seltener
+* Profile, Suche und ein Verlauf der geöffneten Beiträge, verschlüsselt auf dem Handy
+* NSFW-, Spoiler- und Wortfilter, der Datensparer, stumme und wiederholte Videos
+* reddit:-Links und (nach Erlaubnis) reddit.com-Links öffnen sich in der App
+* Hält sich an die API-Regeln von Reddit: den User-Agent und die Limits
+* App-Sperre mit PIN und Fingerabdruck, Verbergen in Screenshots und den letzten Apps, Einstellungssicherung kompatibel mit RedCtrl für Linux
+* Englisch, Niederländisch, Französisch und Deutsch, nach der Sprache deines Handys
+
+Berechtigungen: Netzwerk (Reddits API, Bilder und Videos), Netzwerkstatus (der Datensparer bei mobilen Daten), Benachrichtigungen (der Posteingang), Start beim Hochfahren (hält die Posteingangsprüfung geplant), Biometrie (optionales Entsperren per Fingerabdruck) und das Ausblenden schwebender Fenster anderer Apps über dem Sperrbildschirm. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei und entgoogelt: keine Google Play-Dienste, kein Firebase oder ML Kit, und die App kontaktiert Google nie. Sie funktioniert gleich auf entgoogelten Handys (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeder Art. RedCtrl spricht nur mit Reddit, mit deiner eigenen App-ID.
+
+Open Source und offen gebaut: RedCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, großteils mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut, ihr Reddit-Client bei jedem Build durch Unit-Tests geprüft und mit demselben Schlüssel signiert.
