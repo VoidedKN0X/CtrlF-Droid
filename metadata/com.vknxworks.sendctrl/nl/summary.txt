@@ -1,0 +1,1 @@
+Bestanden en tekst naar apparaten in de buurt sturen met LocalSend

@@ -1,0 +1,21 @@
+Send files, folders, text and links to nearby devices, and receive them, over your own Wi-Fi. SendCtrl speaks the LocalSend protocol (v2.2, and v1 for old apps), so it works with the official LocalSend apps on Android, iOS, Windows, macOS and Linux, and with SendCtrl on Linux phones. No account, no internet, no cloud: everything goes straight from one device to the other, encrypted. SendCtrl is not made by or affiliated with the LocalSend project.
+
+* Receive: see who sends what, tick the files you want, pick another folder, accept or decline. Quick save off, from favourites, or on
+* Files go to Downloads/SendCtrl (no storage permission) or a folder you pick; folders keep their structure
+* Text and links arrive as a message: copy, open the link, or reply
+* Send files, a folder, a text or the clipboard, or share from any app with "Send with SendCtrl"
+* Nearby devices found by multicast, a network scan when you ask, or by address; favourites you can reach by their last address
+* Send to one device, several at once, or share via a link for devices without LocalSend
+* HTTPS with the phone's own certificate, a receive PIN, SHA-256 checksums both ways
+* Progress with speed and time left; cancel either way. An encrypted receive history
+* Run in the background (optional): keep receiving with SendCtrl closed, with Accept and Decline in the notification
+* App lock with PIN and fingerprint, hide in screenshots and recent apps, settings backup that works with SendCtrl for Linux
+* English, Dutch, French and German, following your phone's language
+
+Permissions: network access (devices on your own network only), network state, the Wi-Fi multicast lock (only while the Send tab is open), a foreground service and notifications (only with Run in the background, or while a transfer runs), start at boot (only with Run in the background), biometrics (optional fingerprint unlock) and hiding other apps' floating windows over the lock screen. Needs Android 15 or newer on a 64-bit ARM phone.
+
+Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
+
+Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind. SendCtrl only talks to devices on your own network.
+
+Open source and built in the open: SendCtrl is a one-person project by VoidedKN0X, much of it written with the help of AI (Claude). Every release is built from the public code by GitHub Actions, its LocalSend protocol is checked by unit tests on every build, and it is signed with the same key.
