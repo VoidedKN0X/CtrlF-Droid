@@ -1,0 +1,15 @@
+Categories:
+- Internet
+License: GPL-3.0-only
+AuthorName: VKNXWorks
+WebSite: https://github.com/VoidedKN0X/FluxCtrl
+SourceCode: https://github.com/VoidedKN0X/FluxCtrl
+IssueTracker: https://github.com/VoidedKN0X/FluxCtrl/issues
+Changelog: https://github.com/VoidedKN0X/FluxCtrl/releases
+Donate: https://github.com/sponsors/VoidedKN0X
+Name: FluxCtrl
+
+# SHA-256 of the release signing certificate. APKs signed by any other key are
+# rejected and nothing is published (scripts/add_apk.py and fdroid update).
+AllowedAPKSigningKeys:
+- b61585a81741755d9d76f6ec400e39c3eae6914f5200e942f96acfbd6913a304

@@ -1,0 +1,18 @@
+Ein nativer Client für Fluxer, die freie und offene Chat-Plattform: deine Chats, Gruppen und Communitys in einer kleinen App, mit Sprach- und Videoanrufen, ohne Webansicht um Fluxers Web-App und ohne Google-Dienste. Er funktioniert mit fluxer.com und mit selbst gehosteten Fluxer-Servern. Benachrichtigungen folgen deinen eigenen Benachrichtigungseinstellungen auf dem Server und kommen über FluxCtrls eigene Verbindung, sie funktionieren also auch auf Telefonen ohne Google.
+
+* Anmelden auf fluxer.com oder deinem eigenen Fluxer-Server mit E-Mail-Adresse oder Benutzername und Passwort; Fluxers Rechenprüfung löst das Telefon selbst; zweiter Faktor, eine neue Anmeldung per E-Mail bestätigen, Konto erstellen und Passwort zurücksetzen
+* Chats und Gruppen mit der letzten Nachricht und „schreibt…", angeheftete oben; Freunde, Anfragen und blockierte Personen; neue Gespräche und Gruppen
+* Communitys in der Reihenfolge deiner Ordner mit Kategorien, Threads, Foren, Link- und Sprachkanälen (wer da ist), Ungelesenem und Erwähnungen, Einladungslinks
+* Nachrichten mit Fluxers Formatierung, Erwähnungen, eigenen Emoji, Zeitstempeln, Antworten, Bildern, Videos, Audio und Dateien, Linkvorschauen, Stickern, Umfragen und Reaktionen
+* Antworten, bearbeiten, löschen, kopieren, anheften, einen Thread starten, als ungelesen markieren und speichern; Dateien (auch als Spoiler); Vorschläge für Personen, Rollen, Kanäle und Emoji
+* Mitgliederlisten, Profile, angeheftete Nachrichten, Suche mit Filtern, Threads und Forenbeiträge und der Posteingang mit deinen Erwähnungen und gespeicherten Nachrichten
+* Sprach- und Videoanrufe in Direktnachrichten, Gruppen und Sprachkanälen über das LiveKit des Servers, mit demselben Anrufbildschirm wie FluxCtrl für Linux; eingehende Anrufe klingeln mit Annehmen und Ablehnen
+* Benachrichtigungen pro Kanal mit Als gelesen markieren und Antworten, nach deinen Einstellungen auf dem Server
+* Im Hintergrund laufen (standardmäßig an): eine Verbindung, die nur für den Herzschlag des Gateways etwa alle 41 Sekunden aufwacht
+* Oder Push über UnifiedPush (standardmäßig aus): Fluxers verschlüsselter Push über eine Verteiler-App wie ntfy, ohne dass etwas im Hintergrund läuft
+* App-Sperre mit PIN und Fingerabdruck, In Screenshots und zuletzt verwendeten Apps ausblenden, Sicherung der Einstellungen im selben Format wie FluxCtrl für Linux
+* Englisch, Niederländisch, Französisch und Deutsch, nach der Sprache deines Telefons
+
+FluxCtrl ist ein unabhängiger Client, geschrieben nach Fluxers öffentlicher API-Dokumentation, und wird nicht von Fluxer gemacht oder unterstützt.
+
+Berechtigungen: Internet und Netzwerkstatus (nur dein Fluxer-Server und sein Anrufserver), Benachrichtigungen, ein Vordergrunddienst für Im Hintergrund laufen, Start nach einem Neustart, Mikrofon und Kamera für Anrufe (erfragt, wenn ein Anruf beginnt), ein Mikrofondienst während Anrufen, Audioeinstellungen für den Lautsprecher, Biometrie (optional Entsperren per Fingerabdruck) und das Ausblenden schwebender Fenster anderer Apps über dem Sperrbildschirm. Kein Standort, keine Kontakte, kein Speicher. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Telefon.

@@ -1,0 +1,18 @@
+A native client for Fluxer, the free and open chat platform: your chats, groups and communities in a small app, with voice and video calls, no web view around Fluxer's web app and no Google services. It works with fluxer.com and with self-hosted Fluxer servers. Notifications follow your own notification settings on the server and come from FluxCtrl's own connection, so they also work on de-Googled phones.
+
+* Sign in on fluxer.com or your own Fluxer server with email or username and password; Fluxer's proof-of-work check is solved on the phone by itself; second factor, approving a new sign-in by email, creating an account and password reset
+* Chats and groups with the latest message and "typing…", pinned ones on top; friends, requests and blocked people; new conversations and groups
+* Communities in your folders' order with categories, threads, forums, link and voice channels (who's there), unread and mention counts, invite links
+* Messages with Fluxer's markdown, mentions, custom emoji, timestamps, replies, pictures, videos, audio and files, link previews, stickers, polls and reactions
+* Reply, edit, delete, copy, pin, start a thread, mark unread and save; files (also as spoilers); suggestions for people, roles, channels and emoji
+* Member lists, profiles, pinned messages, search with filters, threads and forum posts, and the Inbox with your mentions and saved messages
+* Voice and video calls in direct messages, groups and voice channels through the server's LiveKit, with the same call screen as FluxCtrl for Linux; incoming calls ring with Answer and Decline
+* Notifications per channel with Mark as read and Reply, following your settings on the server
+* Run in the background (on by default): a connection that only wakes for the Gateway's heartbeat about every 41 seconds
+* Or push through UnifiedPush (off by default): Fluxer's encrypted push through a distributor app such as ntfy, with nothing running in the background
+* App lock with PIN and fingerprint, Hide in screenshots and recent apps, settings backup in the same format as FluxCtrl for Linux
+* English, Dutch, French and German, following your phone's language
+
+FluxCtrl is an independent client written from Fluxer's public API documentation and is not made or endorsed by Fluxer.
+
+Permissions: internet and network state (your Fluxer server and its call server only), notifications, a foreground service for Run in the background, starting after a restart, microphone and camera for calls (asked for when a call starts), a microphone foreground service during calls, audio settings for the loudspeaker, biometrics (optional fingerprint unlock) and hiding other apps' floating windows over the lock screen. No location, contacts or storage permission. Needs Android 15 or newer on a 64-bit ARM phone.
