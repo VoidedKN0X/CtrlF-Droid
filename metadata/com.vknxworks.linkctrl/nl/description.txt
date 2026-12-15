@@ -1,0 +1,19 @@
+LinkCtrl verbindt je telefoon met je computer via je eigen wifi. Het spreekt het KDE Connect-protocol (versie 8), dus het koppelt met KDE Connect op Linux, Windows en macOS, GSConnect, Valent en de KDE Connect-apps. Alles blijft op je lokale netwerk, versleuteld, en gaat alleen naar apparaten die je hebt gekoppeld. LinkCtrl is niet gemaakt door of verbonden met KDE.
+
+* Vindt apparaten via broadcast en mDNS, of via IP-adres; koppelen met dezelfde sleutel op beide schermen, en het certificaat van het gekoppelde apparaat vastgezet
+* Bestanden, tekst en links in beide richtingen; ontvangen bestanden komen in Download/LinkCtrl of een map die je kiest; Delen met LinkCtrl in andere apps
+* Klembord in beide richtingen, batterij, ping, en vind mijn telefoon (rinkelt op vol volume, ook in stille modus)
+* De meldingen van deze telefoon op de computer, van de apps die je toestaat (wegvegen, knoppen en antwoorden vanaf daar); de meldingen van de computer op de telefoon
+* De muziek van de computer met hoes, spoelen en volume; zijn commando's en geluidsuitgangen; de telefoon als touchpad, toetsenbord en presenter
+* Voor de computer: de muziekapps en het volume van deze telefoon, sms'jes (lezen en versturen), oproepen met de naam van de beller, contacten en mobiel signaal
+* Op de achtergrond draaien (standaard uit): blijft verbonden met de app dicht en wordt alleen wakker voor het netwerk
+* App-vergrendeling met pincode en vingerafdruk, verbergen in schermafbeeldingen en recente apps, back-up van instellingen die werkt met LinkCtrl voor Linux
+* Engels, Nederlands, Frans en Duits, volgens de taal van je telefoon
+
+Rechten: netwerk (alleen het lokale netwerk), meldingen en, alleen als je die plug-ins aanzet, sms, telefoonstatus en oproeplijst, en contacten. Toegang tot meldingen is optioneel, om de meldingen en media van deze telefoon te versturen. Vraagt Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app maakt nooit contact met Google of iets anders op het internet.
+
+Zonder telemetrie: geen analyses, crashrapporten, gebruiksstatistieken of tracking van welke aard ook, geen account en geen relayserver.
+
+Open source en openlijk gebouwd: LinkCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code, het KDE Connect-protocol wordt bij elke build door unittests gecontroleerd, en ze is ondertekend met dezelfde sleutel.

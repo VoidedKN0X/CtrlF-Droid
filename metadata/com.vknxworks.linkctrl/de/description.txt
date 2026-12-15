@@ -1,0 +1,19 @@
+LinkCtrl verbindet dein Handy über dein eigenes WLAN mit deinem Computer. Es spricht das KDE-Connect-Protokoll (Version 8) und koppelt sich daher mit KDE Connect unter Linux, Windows und macOS, GSConnect, Valent und den KDE-Connect-Apps. Alles bleibt in deinem lokalen Netzwerk, verschlüsselt, und geht nur an Geräte, die du gekoppelt hast. LinkCtrl ist nicht von KDE und nicht mit KDE verbunden.
+
+* Findet Geräte per Broadcast und mDNS oder über die IP-Adresse; Kopplung mit demselben Schlüssel auf beiden Bildschirmen und angeheftetem Zertifikat des gekoppelten Geräts
+* Dateien, Text und Links in beide Richtungen; empfangene Dateien landen in Download/LinkCtrl oder einem Ordner deiner Wahl; Mit LinkCtrl teilen in anderen Apps
+* Zwischenablage in beide Richtungen, Akku, Ping und Mein Handy finden (klingelt mit voller Lautstärke, auch im Lautlos-Modus)
+* Die Benachrichtigungen dieses Handys auf dem Computer, von den Apps, die du erlaubst (dort wegwischen, Knöpfe und Antworten); die des Computers auf dem Handy
+* Die Musik des Computers mit Cover, Spulen und Lautstärke; seine Befehle und Audioausgänge; das Handy als Touchpad, Tastatur und Präsentationsfernbedienung
+* Für den Computer: die Musik-Apps und die Lautstärke dieses Handys, SMS (lesen und senden), Anrufe mit dem Namen des Anrufers, Kontakte und Mobilfunksignal
+* Im Hintergrund laufen (standardmäßig aus): bleibt bei geschlossener App verbunden und wird nur fürs Netzwerk wach
+* App-Sperre mit PIN und Fingerabdruck, in Screenshots und den letzten Apps verbergen, Sicherung der Einstellungen kompatibel mit LinkCtrl für Linux
+* Englisch, Niederländisch, Französisch und Deutsch, nach der Sprache deines Handys
+
+Berechtigungen: Netzwerk (nur das lokale Netzwerk), Benachrichtigungen und, nur wenn du diese Plugins einschaltest, SMS, Telefonstatus und Anrufliste sowie Kontakte. Der Zugriff auf Benachrichtigungen ist optional, um die Benachrichtigungen und Medien dieses Handys zu senden. Braucht Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+
+Google-frei und de-googelt: keine Google-Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert nie Google oder sonst etwas im Internet.
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art, kein Konto und kein Relay-Server.
+
+Open Source und offen gebaut: LinkCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu großen Teilen mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut, ihr KDE-Connect-Protokoll wird bei jedem Build von Unit-Tests geprüft, und sie ist mit demselben Schlüssel signiert.
