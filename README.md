@@ -77,6 +77,7 @@ F-Droid is an app store for free and open-source Android apps. You don't need a 
 | [TapoCtrl](https://github.com/VoidedKN0X/TapoCtrl) | Tapo plugs and bulbs on your home network |
 | [TextCtrl](https://github.com/VoidedKN0X/TextCtrl) | Texts and picture messages (SMS and MMS), with no internet |
 | [TrueCtrl](https://github.com/VoidedKN0X/TrueCtrl) | Monitor and manage your TrueNAS server |
+| [TubeCtrl](https://github.com/VoidedKN0X/TubeCtrl) | YouTube without ads, with SponsorBlock, Return YouTube Dislike and DeArrow |
 | [VaultCtrl](https://github.com/VoidedKN0X/VaultCtrl) | Bitwarden and Vaultwarden password manager |
 | [WakeCtrl](https://github.com/VoidedKN0X/WakeCtrl) | Keep the screen awake, per app or while charging |
 | [WrtCtrl](https://github.com/VoidedKN0X/WrtCtrl) | Manage your OpenWrt router |

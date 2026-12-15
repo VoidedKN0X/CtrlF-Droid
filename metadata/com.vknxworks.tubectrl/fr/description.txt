@@ -1,0 +1,19 @@
+YouTube sans publicités, avec SponsorBlock, Return YouTube Dislike et DeArrow intégrés. TubeCtrl utilise l'API InnerTube de YouTube, comme NewPipe et yt-dlp, et ne demande ni ne lit jamais de publicité. Aucun compte Google n'est nécessaire ; la connexion est facultative.
+
+* Page de lecture comme dans l'appli YouTube : description avec horodatages cliquables, chapitres, j'aime et je n'aime pas, commentaires, file d'attente et vidéos similaires avec lecture automatique
+* Jusqu'en 1080p H.264 ou 4K AV1, limites séparées en Wi-Fi et en données mobiles ; pistes audio doublées, vitesse, sous-titres (aussi traduits), minuterie de mise en veille, reprise
+* Mini-lecteur, picture-in-picture, son seul, et lecture en arrière-plan avec commandes dans la notification et sur l'écran de verrouillage
+* SponsorBlock par catégorie avec avis de saut et Annuler, temps fort, repères sur la barre de progression et le temps économisé ; titres et miniatures DeArrow
+* Shorts dans un lecteur vertical plein écran ; Accueil avec Explorer, nouveautés de vos abonnements et « Parce que vous avez regardé » ; recherche avec suggestions et filtres ; chaînes, playlists et commentaires
+* Votre bibliothèque sur le téléphone, chiffrée : abonnements avec notifications de nouvelles vidéos, historique, playlists, À regarder plus tard ; import depuis YouTube Takeout, NewPipe, FreeTube et LibreTube
+* Connexion Google facultative (page de Google ou code TV) pour vos recommandations, votre flux, votre historique et vos playlists
+* Verrouillage par code PIN et empreinte, masquage dans les captures et les applis récentes, sauvegarde des réglages partagée avec TubeCtrl pour Linux
+* Anglais, néerlandais, français et allemand
+
+Autorisations : réseau, lecture en arrière-plan (service de premier plan, wake lock), notifications et démarrage au boot pour les nouvelles vidéos, biométrie (déverrouillage par empreinte facultatif) et masquage des superpositions sur l'écran de verrouillage. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, Firebase ni ML Kit ; l'appli communique avec YouTube (et, seulement si vous vous connectez, avec la connexion Google). Le lecteur est AndroidX Media3.
+
+Sans télémétrie : ni statistiques, ni rapports de plantage, ni pistage. SponsorBlock et DeArrow ne reçoivent qu'un préfixe de hachage de quatre caractères de l'ID de la vidéo.
+
+Libre et construit en public : un projet individuel de VoidedKN0X, en grande partie écrit avec l'aide d'une IA (Claude). Chaque version est construite à partir du code public par GitHub Actions et signée avec la même clé.

@@ -1,0 +1,20 @@
+Categories:
+- Multimedia
+- Internet
+License: GPL-3.0-only
+AuthorName: VKNXWorks
+WebSite: https://github.com/VoidedKN0X/TubeCtrl
+SourceCode: https://github.com/VoidedKN0X/TubeCtrl
+IssueTracker: https://github.com/VoidedKN0X/TubeCtrl/issues
+Changelog: https://github.com/VoidedKN0X/TubeCtrl/releases
+Donate: https://github.com/sponsors/VoidedKN0X
+Name: TubeCtrl
+
+# Uses YouTube's (non-free) network service; no Google libraries in the app.
+AntiFeatures:
+  NonFreeNet: {}
+
+# SHA-256 of the release signing certificate. APKs signed by any other key are
+# rejected and nothing is published (scripts/add_apk.py and fdroid update).
+AllowedAPKSigningKeys:
+- aab8b4a609ec1a344a7ed108f45bf5f12f871026ba8c36d4bd34b639471d6309
