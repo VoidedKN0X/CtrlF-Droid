@@ -1,0 +1,15 @@
+Categories:
+- Science & Education
+License: GPL-3.0-only
+AuthorName: VKNXWorks
+WebSite: https://github.com/VoidedKN0X/SkyCtrl
+SourceCode: https://github.com/VoidedKN0X/SkyCtrl
+IssueTracker: https://github.com/VoidedKN0X/SkyCtrl/issues
+Changelog: https://github.com/VoidedKN0X/SkyCtrl/releases
+Donate: https://github.com/sponsors/VoidedKN0X
+Name: SkyCtrl
+
+# SHA-256 of the release signing certificate. APKs signed by any other key are
+# rejected and nothing is published (scripts/add_apk.py and fdroid update).
+AllowedAPKSigningKeys:
+- b90c5e78da87d0831f4a196ee4c6263d3e03528339981f71642e42663e406abc

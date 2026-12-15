@@ -1,0 +1,23 @@
+Une app météo sans compte ni clé : elle parle directement à des services météo publics (Open-Meteo, MET Norway, MeteoAlarm) et ne leur envoie que les lieux que vous consultez.
+
+* Des lieux trouvés dans votre langue, renommés et réordonnés, chacun avec sa météo actuelle ; la position actuelle par le service de localisation d'Android lui-même (approximative seulement, désactivée tant que vous ne l'autorisez pas)
+* Aujourd'hui : les alertes, la météo actuelle sur un ciel animé, la pluie des 2 prochaines heures par quart d'heure, les 24 prochaines heures, la semaine et des tuiles de détail
+* Graphiques heure par heure sur 48 heures (température, précipitations, vent, UV, humidité, pression, nuages) et jusqu'à 16 jours, avec une page par jour
+* Qualité de l'air (indice européen et américain, chaque polluant) et pollens pour l'Europe, par CAMS
+* Les alertes météo officielles des services météo nationaux d'Europe via MeteoAlarm
+* Soleil et lune calculés sur le téléphone : lever et coucher du soleil, phase, lever et coucher de la lune
+* Open-Meteo ou MET Norway ; vos unités de température, vent, pluie, pression, distance et heure
+* Notifications (désactivées tant que vous ne les activez pas) : nouvelles alertes, pluie imminente, une notification de la météo actuelle toujours à jour et des prévisions du matin
+* La dernière prévision de chaque lieu s'affiche hors ligne ; lieux et prévisions sont stockés chiffrés
+* Verrouillage par code PIN et empreinte, masquage dans les captures d'écran et les apps récentes, sauvegarde et restauration compatibles avec SkyCtrl pour Linux
+* Anglais, néerlandais, français et allemand, selon la langue de votre téléphone
+
+Autorisations : internet et état du réseau (les services météo), position approximative (seulement pour la position actuelle), notifications, lancement au démarrage (la vérification en arrière-plan après un redémarrage), biométrie (déverrouillage par empreinte facultatif) et masquage des fenêtres flottantes d'autres apps au-dessus de l'écran de verrouillage. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : ni services Google Play, ni Firebase, ni services de localisation de Google. Fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans apps Google).
+
+Sans télémétrie : aucune analyse, aucun rapport de plantage, aucune statistique d'utilisation ni aucun pistage.
+
+Open source et construit au grand jour : SkyCtrl est le projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est construite à partir du code public par GitHub Actions, la lecture des données météo est testée à chaque build, et elle est signée avec la même clé.
+
+Données météo d'Open-Meteo.com et de MET Norway (CC BY 4.0) ; qualité de l'air et pollens de CAMS ; alertes de MeteoAlarm.

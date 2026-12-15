@@ -30,6 +30,7 @@ VoidedKN0X/RecorderCtrl
 VoidedKN0X/RideCtrl
 VoidedKN0X/SeerrCtrl
 VoidedKN0X/ShutterCtrl
+VoidedKN0X/SkyCtrl
 VoidedKN0X/SoundCtrl
 VoidedKN0X/SumCtrl
 VoidedKN0X/SynapseCtrl
