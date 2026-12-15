@@ -1,0 +1,18 @@
+ReelCtrl speelt je video's en muziek af, en netwerkstreams, met de gebaren, ondertitels, equalizer en het afspelen op de achtergrond die je van VLC kent. Geen accounts, geen analyses; het gaat alleen online voor de streams die je opent.
+
+* Video's als raster, lijst of per map, met miniaturen, hoe ver je was, Verder kijken en hervatten waar je gebleven was
+* Muziek per artiest, album, nummer of genre met tags en albumhoezen; Alles shuffelen, albums zonder pauzes
+* Afspelen op de achtergrond met de mediamelding en bediening op het vergrendelscherm; miniplayer en Nu aan het afspelen met de wachtrij
+* Gebaren in de speler: helderheid, volume tot 200 %, spoelen, dubbeltikken om te springen, knijpen om te zoomen; vergrendelde bediening en beeldverhoudingen
+* Snelheid met behoud van toonhoogte, A-B herhalen, naar tijd springen, hoofdstukken, slaaptimer, schermafbeeldingen, als audio afspelen, beeld-in-beeld
+* Ondertitels (ingebed en bestanden) met grootte, kleur en vertraging; audiosporen en audiovertraging; voorkeurstalen
+* Equalizer met 10 banden, 18 voorinstellingen en een voorversterker
+* Netwerkstreams: http, https, HLS, DASH, RTSP, internetradio
+* Blader door de mappen van de telefoon en mappen die je toevoegt (usb, sd-kaarten, opslag-apps); open bestanden en M3U/PLS-afspeellijsten
+* Afspeellijsten: maken, importeren, bewerken, opslaan als M3U; geschiedenis
+* Hardwaredecodering met terugval op software en een waakhond
+* App-vergrendeling met pincode en vingerafdruk, verbergen in schermafbeeldingen en recente apps; geschiedenis en afspeellijsten versleuteld opgeslagen
+* Back-up van de instellingen in hetzelfde formaat als ReelCtrl voor Linux
+* Engels, Nederlands, Frans en Duits
+
+Zonder Google en zonder telemetrie. Afspelen met AndroidX Media3.

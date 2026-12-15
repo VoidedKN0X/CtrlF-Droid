@@ -1,0 +1,15 @@
+Categories:
+- Multimedia
+License: GPL-3.0-only
+AuthorName: VKNXWorks
+WebSite: https://github.com/VoidedKN0X/ReelCtrl
+SourceCode: https://github.com/VoidedKN0X/ReelCtrl
+IssueTracker: https://github.com/VoidedKN0X/ReelCtrl/issues
+Changelog: https://github.com/VoidedKN0X/ReelCtrl/releases
+Donate: https://github.com/sponsors/VoidedKN0X
+Name: ReelCtrl
+
+# SHA-256 of the release signing certificate. APKs signed by any other key are
+# rejected and nothing is published (scripts/add_apk.py and fdroid update).
+AllowedAPKSigningKeys:
+- 402dcec82ca0fdc1a9585a11384b6bd690d0586d010a2e4925dc3eac24631f6e
