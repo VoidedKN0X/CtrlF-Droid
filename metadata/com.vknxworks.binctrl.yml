@@ -1,0 +1,15 @@
+Categories:
+- Time
+License: GPL-3.0-only
+AuthorName: VKNXWorks
+WebSite: https://github.com/VoidedKN0X/BinCtrl
+SourceCode: https://github.com/VoidedKN0X/BinCtrl
+IssueTracker: https://github.com/VoidedKN0X/BinCtrl/issues
+Changelog: https://github.com/VoidedKN0X/BinCtrl/releases
+Donate: https://github.com/sponsors/VoidedKN0X
+Name: BinCtrl
+
+# SHA-256 of the release signing certificate. APKs signed by any other key are
+# rejected and nothing is published (scripts/add_apk.py and fdroid update).
+AllowedAPKSigningKeys:
+- c76f446f0cf58b300f6638eac932ceca4deba6414bd7cd1d27ce41ee03869082

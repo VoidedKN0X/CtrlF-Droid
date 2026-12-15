@@ -1,0 +1,20 @@
+BinCtrl vertelt je wanneer je afval wordt opgehaald en herinnert je er de avond voordien aan. Het vervangt de Recycle!-app van Fost Plus: het leest dezelfde openbare Recycle!-gegevens die de webapp recycleapp.be gebruikt, voor elke gemeente waarvan de afvalintercommunale haar kalender via Recycle! publiceert, zonder account, reclame of tracking.
+
+* Tot 12 adressen, toegevoegd in drie stappen (postcode, straat, huisnummer) en gecontroleerd bij Recycle!, elk met je eigen naam
+* Binnenkort: de volgende ophaling groot met de eigen logo's en kleuren van de fracties, wijzigingen door feestdagen in een eigen kaart, elke ophaaldag van de komende weken, de activiteiten van je afvalintercommunale en "Afval niet opgehaald?"
+* Een maandkalender met een gekleurde stip voor elke ophaling en gewijzigde dagen gemarkeerd
+* Herinneringen de avond voordien en/of de ochtend zelf, per adres en per fractie, desgewenst ook voor activiteiten. De wekker van Android wekt BinCtrl op die tijden; er blijft niets draaien tussendoor
+* De sorteerwijzer met afbeeldingen, en een zoekfunctie die toont waar iets in mag en waar het zeker niet in mag
+* Recyclageparken: nu open of wanneer ze weer opengaan, de openingsuren van de week, feestdagen en Openen in kaarten; glasbollen, Bebat-punten en kringwinkels in de buurt
+* De ophalingen aan je agenda-app toevoegen (een .ics-bestand voor DateCtrl of een andere agenda-app), of het bestand exporteren
+* Alles wordt versleuteld op de telefoon bewaard en offline getoond
+* Back-up en herstel van adressen en instellingen (hetzelfde formaat als BinCtrl voor Linux), app-vergrendeling met pincode en vingerafdruk, verbergen in screenshots en recente apps
+* Engels, Nederlands, Frans en Duits, volgens de taal van je telefoon; de ophaalgegevens komen in dezelfde taal
+
+Machtigingen: netwerk (de API van Recycle! en zijn afbeeldingen, alleen via HTTPS), meldingen (de herinneringen, gevraagd wanneer je er een aanzet), uitvoeren bij opstarten (om de herinneringstijden na een herstart opnieuw in te stellen), biometrie (optioneel ontgrendelen met vingerafdruk) en het verbergen van zwevende vensters van andere apps boven het vergrendelscherm. Geen machtiging voor locatie, contacten, agenda of opslag. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Googlevrij: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt even goed op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
+
+Zonder telemetrie: geen analyses, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. BinCtrl stuurt Recycle! alleen de postcodes, straten en huisnummers van je adressen. BinCtrl is niet gemaakt of goedgekeurd door Fost Plus of een afvalintercommunale.
+
+Open source en openbaar ontwikkeld: BinCtrl is een eenmansproject van VoidedKN0X, grotendeels geschreven met hulp van AI (Claude). Elke versie wordt door GitHub Actions gebouwd uit de openbare code, bij elke build gecontroleerd door unittests (ook met vijandige serverantwoorden) en ondertekend met dezelfde sleutel.

@@ -1,0 +1,20 @@
+BinCtrl sagt dir, wann dein Abfall abgeholt wird, und erinnert dich am Abend davor daran. Es ersetzt die Recycle!-App von Fost Plus: Es liest dieselben öffentlichen Recycle!-Daten wie die Web-App recycleapp.be, für jede Gemeinde, deren Abfallverband seinen Kalender über Recycle! veröffentlicht, ohne Konto, Werbung oder Tracking.
+
+* Bis zu 12 Adressen, in drei Schritten hinzugefügt (Postleitzahl, Straße, Hausnummer) und bei Recycle! geprüft, jede mit deinem eigenen Namen
+* Demnächst: die nächste Abholung groß mit den Logos und Farben der Fraktionen, Änderungen wegen Feiertagen in einer eigenen Karte, jeder Abholtag der kommenden Wochen, die Aktionen deines Abfallverbands und „Abfall nicht abgeholt?“
+* Ein Monatskalender mit einem farbigen Punkt für jede Abholung und markierten geänderten Tagen
+* Erinnerungen am Abend davor und/oder am Morgen selbst, pro Adresse und pro Fraktion, auf Wunsch auch für Aktionen. Der Wecker von Android weckt BinCtrl zu diesen Zeiten; dazwischen läuft nichts weiter
+* Die Trennhilfe mit Bildern und eine Suche, die zeigt, wo etwas hineingehört und wo es auf keinen Fall hinein darf
+* Recyclinghöfe: jetzt geöffnet oder wann sie wieder öffnen, die Öffnungszeiten der Woche, Feiertage und In Karten öffnen; Glascontainer, Bebat-Sammelstellen und Secondhand-Läden in der Nähe
+* Die Abholungen zu deiner Kalender-App hinzufügen (eine .ics-Datei für DateCtrl oder eine andere Kalender-App) oder die Datei exportieren
+* Alles wird verschlüsselt auf dem Telefon gespeichert und offline angezeigt
+* Sicherung und Wiederherstellung von Adressen und Einstellungen (dasselbe Format wie BinCtrl für Linux), App-Sperre mit PIN und Fingerabdruck, Ausblenden in Screenshots und zuletzt verwendeten Apps
+* Englisch, Niederländisch, Französisch und Deutsch, je nach Sprache deines Telefons; die Abholdaten kommen in derselben Sprache
+
+Berechtigungen: Netzwerk (die API von Recycle! und ihre Bilder, nur über HTTPS), Benachrichtigungen (die Erinnerungen, erfragt, wenn du eine einschaltest), Ausführen beim Start (um die Erinnerungszeiten nach einem Neustart wieder zu setzen), Biometrie (optionales Entsperren per Fingerabdruck) und Ausblenden schwebender Fenster anderer Apps über dem Sperrbildschirm. Keine Berechtigung für Standort, Kontakte, Kalender oder Speicher. Benötigt Android 15 oder neuer auf einem 64-Bit-ARM-Telefon.
+
+Google-frei: keine Google Play-Dienste, kein Firebase oder andere Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Telefonen ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
+
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. BinCtrl schickt Recycle! nur die Postleitzahlen, Straßen und Hausnummern deiner Adressen. BinCtrl wird nicht von Fost Plus oder einem Abfallverband erstellt oder unterstützt.
+
+Open Source und öffentlich entwickelt: BinCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, großteils mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut, bei jedem Build von Unit-Tests geprüft (auch mit feindseligen Serverantworten) und mit demselben Schlüssel signiert.

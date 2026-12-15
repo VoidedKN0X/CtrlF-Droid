@@ -1,0 +1,20 @@
+BinCtrl vous dit quand vos déchets sont collectés et vous le rappelle la veille au soir. Il remplace l'app Recycle! de Fost Plus : il lit les mêmes données publiques de Recycle! que l'app web recycleapp.be, pour chaque commune dont l'intercommunale publie son calendrier via Recycle!, sans compte, sans publicité ni pistage.
+
+* Jusqu'à 12 adresses, ajoutées en trois étapes (code postal, rue, numéro) et vérifiées auprès de Recycle!, chacune avec le nom que vous lui donnez
+* À venir : la prochaine collecte en grand avec les logos et couleurs des fractions, les changements dus aux jours fériés dans leur propre carte, chaque jour de collecte des semaines à venir, les événements de votre intercommunale et « Déchets non collectés ? »
+* Un calendrier mensuel avec un point coloré pour chaque collecte et les jours modifiés signalés
+* Des rappels la veille au soir et/ou le matin même, par adresse et par fraction, et si vous voulez pour les événements. L'alarme d'Android réveille BinCtrl à ces heures ; rien ne reste actif entre-temps
+* Le guide de tri avec images, et une recherche qui montre où va un déchet et où il ne doit surtout pas aller
+* Parcs à conteneurs : ouverts maintenant ou quand ils rouvrent, les horaires de la semaine, les jours fériés et Ouvrir dans les cartes ; bulles à verre, points Bebat et magasins de seconde main autour
+* Ajouter les collectes à votre app d'agenda (un fichier .ics pour DateCtrl ou une autre app d'agenda), ou exporter le fichier
+* Tout est conservé chiffré sur le téléphone et affiché hors ligne
+* Sauvegarde et restauration des adresses et réglages (le même format que BinCtrl pour Linux), verrouillage de l'app par code PIN et empreinte, masquage dans les captures d'écran et les apps récentes
+* Anglais, néerlandais, français et allemand, selon la langue de votre téléphone ; les données de collecte arrivent dans la même langue
+
+Autorisations : réseau (l'API de Recycle! et ses images, en HTTPS uniquement), notifications (les rappels, demandées quand vous en activez un), exécution au démarrage (pour reprogrammer les rappels après un redémarrage), biométrie (déverrouillage par empreinte facultatif) et masquage des fenêtres flottantes d'autres apps au-dessus de l'écran de verrouillage. Aucune autorisation de localisation, de contacts, d'agenda ni de stockage. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+
+Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'app ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans apps Google).
+
+Sans télémétrie : aucune analyse, aucun rapport de plantage, aucune statistique d'utilisation ni aucun pistage. BinCtrl n'envoie à Recycle! que les codes postaux, rues et numéros de vos adresses. BinCtrl n'est ni fait ni approuvé par Fost Plus ou une intercommunale.
+
+Open source et développé publiquement : BinCtrl est un projet d'une seule personne, VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est compilée à partir du code public par GitHub Actions, vérifiée par des tests unitaires (y compris des réponses hostiles du serveur) à chaque compilation, et signée avec la même clé.

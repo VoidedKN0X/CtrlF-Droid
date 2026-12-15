@@ -37,6 +37,7 @@ F-Droid is an app store for free and open-source Android apps. You don't need a 
 | [ArrCtrl](https://github.com/VoidedKN0X/ArrCtrl) | Radarr, Sonarr, Prowlarr, Bazarr, qBittorrent, autobrr and Cleanuparr in one app |
 | [AuthCtrl](https://github.com/VoidedKN0X/AuthCtrl) | Offline two-factor authenticator with an encrypted, Aegis-compatible vault |
 | [BeamCtrl](https://github.com/VoidedKN0X/BeamCtrl) | TV remote for phones with an IR blaster |
+| [BinCtrl](https://github.com/VoidedKN0X/BinCtrl) | Waste collection calendar for Belgium, with reminders |
 | [CallCtrl](https://github.com/VoidedKN0X/CallCtrl) | Offline phone app: dialer, call history and call screen |
 | [CameraCtrl](https://github.com/VoidedKN0X/CameraCtrl) | Private camera with RAW (DNG) on every lens |
 | [ChatCtrl](https://github.com/VoidedKN0X/ChatCtrl) | Matrix chat client for matrix.org and self-hosted Synapse |
