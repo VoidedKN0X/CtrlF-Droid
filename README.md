@@ -44,6 +44,7 @@ F-Droid is an app store for free and open-source Android apps. You don't need a 
 | [ChatCtrl](https://github.com/VoidedKN0X/ChatCtrl) | Matrix chat client for matrix.org and self-hosted Synapse |
 | [ClockCtrl](https://github.com/VoidedKN0X/ClockCtrl) | Offline alarms, world clock, timers and stopwatch |
 | [ContactCtrl](https://github.com/VoidedKN0X/ContactCtrl) | Offline contacts app for your phone and sync accounts |
+| [CordCtrl](https://github.com/VoidedKN0X/CordCtrl) | Unofficial, native Discord client |
 | [CraftyCtrl](https://github.com/VoidedKN0X/CraftyCtrl) | Manage Minecraft servers on Crafty Controller |
 | [DateCtrl](https://github.com/VoidedKN0X/DateCtrl) | Offline calendar for your phone and sync accounts |
 | [DiagCtrl](https://github.com/VoidedKN0X/DiagCtrl) | Offline phone tests and PDF reports for repairs and resale |
