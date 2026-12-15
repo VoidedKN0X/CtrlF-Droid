@@ -1,0 +1,26 @@
+An unofficial, native Discord client: your servers, channels, threads and direct messages in a small app, with no web view around Discord's web client and no Google services. Notifications follow your own Discord notification settings and come from CordCtrl's own connection, so they also work on de-Googled phones.
+
+* Sign in on Discord's own login page (two-factor codes and CAPTCHAs work there) or with a QR code scanned by the Discord app on another phone; CordCtrl never sees your password
+* Servers in your folders' order, channel lists with categories, threads, forums and voice channels (who's there), unread and mention counts, mutes
+* Messages with Discord markdown, mentions, custom emoji, timestamps, replies, forwarded messages and system messages
+* Pictures and videos full screen, voice messages and files; send files (also as spoilers)
+* Link previews and bot embeds, stickers, polls, bot buttons and menus
+* Reactions with a full emoji picker, replies, editing, deleting, pins, mark unread, typing indicators and suggestions for people, roles, channels, emoji and slash commands
+* Slash commands with a form for their options, member list, profiles, pinned messages, search and the Mentions inbox
+* Your status and custom status
+* Notifications per channel with Mark as read, following your Discord settings (per server, channel and DM, Do Not Disturb, @silent messages); incoming DM calls are announced
+* Run in the background (on by default): a connection that only wakes for Discord's heartbeat about every 41 seconds
+* App lock with PIN and fingerprint, Hide in screenshots and recent apps, settings backup in the same format as CordCtrl for Linux
+* English, Dutch, French and German, following your phone's language
+
+Not in CordCtrl: voice and video calls (answer those in the Discord app) and account management.
+
+Discord's terms don't allow third-party clients; accounts using them can (rarely) be flagged. CordCtrl behaves like Discord's own web app and never automates anything, but use it at your own risk. CordCtrl is not made by or affiliated with Discord.
+
+Permissions: internet and network state (Discord only), notifications, a foreground service for Run in the background, starting after a restart, biometrics (optional fingerprint unlock) and hiding other apps' floating windows over the lock screen. No camera, microphone, location, contacts or storage permission. Needs Android 15 or newer on a 64-bit ARM phone.
+
+Google-free: no Google Play services, Firebase or other Google libraries. Notifications don't need Google either.
+
+Telemetry-free: no analytics, crash reports, usage statistics or tracking of any kind. CordCtrl talks to nobody but Discord.
+
+Open source and built in the open: CordCtrl is a one-person project by VoidedKN0X, much of it written with the help of AI (Claude). Every release is built from the public code by GitHub Actions, its Discord protocol and markdown are checked by unit tests in every build, and it's signed with the same key.

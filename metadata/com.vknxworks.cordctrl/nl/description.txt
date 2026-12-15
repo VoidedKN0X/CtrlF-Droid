@@ -1,0 +1,26 @@
+Een onofficiële, native Discord-app: je servers, kanalen, threads en privéberichten in een kleine app, zonder webweergave rond de webclient van Discord en zonder Google-diensten. Meldingen volgen je eigen Discord-meldingsinstellingen en komen van CordCtrls eigen verbinding, dus ze werken ook op telefoons zonder Google.
+
+* Aanmelden op de eigen aanmeldpagina van Discord (tweestapscodes en CAPTCHA's werken daar) of met een QR-code die je scant met de Discord-app op een andere telefoon; CordCtrl ziet je wachtwoord nooit
+* Servers in de volgorde van je mappen, kanaallijsten met categorieën, threads, forums en spraakkanalen (wie er is), ongelezen berichten en vermeldingen, dempen
+* Berichten met Discord-markdown, vermeldingen, eigen emoji, tijdstippen, antwoorden, doorgestuurde berichten en systeemberichten
+* Afbeeldingen en video's schermvullend, spraakberichten en bestanden; bestanden versturen (ook als spoiler)
+* Linkvoorbeelden en embeds van bots, stickers, peilingen, knoppen en menu's van bots
+* Reacties met een volledige emojikiezer, antwoorden, bewerken, verwijderen, vastmaken, als ongelezen markeren, typindicatoren en suggesties voor mensen, rollen, kanalen, emoji en slash-commando's
+* Slash-commando's met een formulier voor hun opties, ledenlijst, profielen, vastgemaakte berichten, zoeken en het postvak Vermeldingen
+* Je status en aangepaste status
+* Meldingen per kanaal met Markeren als gelezen, volgens je Discord-instellingen (per server, kanaal en DM, Niet storen, @silent-berichten); inkomende DM-oproepen worden gemeld
+* Op de achtergrond draaien (standaard aan): een verbinding die alleen wakker wordt voor de hartslag van Discord, ongeveer elke 41 seconden
+* App-vergrendeling met pincode en vingerafdruk, verbergen in schermafbeeldingen en recente apps, back-up van de instellingen in hetzelfde formaat als CordCtrl voor Linux
+* Engels, Nederlands, Frans en Duits, volgens de taal van je telefoon
+
+Niet in CordCtrl: spraak- en videogesprekken (die beantwoord je in de Discord-app) en accountbeheer.
+
+De voorwaarden van Discord staan apps van derden niet toe; accounts die ze gebruiken kunnen (zelden) gemarkeerd worden. CordCtrl gedraagt zich als de eigen web-app van Discord en automatiseert nooit iets, maar gebruik het op eigen risico. CordCtrl is niet gemaakt door of verbonden met Discord.
+
+Rechten: internet en netwerkstatus (alleen Discord), meldingen, een voorgronddienst voor Op de achtergrond draaien, starten na een herstart, biometrie (optioneel ontgrendelen met vingerafdruk) en het verbergen van zwevende vensters van andere apps boven het vergrendelscherm. Geen camera, microfoon, locatie, contacten of opslag. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+
+Zonder Google: geen Google Play-services, Firebase of andere Google-bibliotheken. Ook meldingen hebben Google niet nodig.
+
+Zonder telemetrie: geen analyses, crashrapporten, gebruiksstatistieken of tracking van welke soort ook. CordCtrl praat met niemand behalve Discord.
+
+Open source en openlijk gemaakt: CordCtrl is een eenmansproject van VoidedKN0X, grotendeels geschreven met hulp van AI (Claude). Elke versie wordt door GitHub Actions gebouwd uit de openbare code, het Discord-protocol en de markdown worden bij elke build door unittests gecontroleerd, en elke versie is met dezelfde sleutel ondertekend.

@@ -1,0 +1,18 @@
+Categories:
+- Internet
+License: GPL-3.0-only
+AuthorName: VKNXWorks
+WebSite: https://github.com/VoidedKN0X/CordCtrl
+SourceCode: https://github.com/VoidedKN0X/CordCtrl
+IssueTracker: https://github.com/VoidedKN0X/CordCtrl/issues
+Changelog: https://github.com/VoidedKN0X/CordCtrl/releases
+Donate: https://github.com/sponsors/VoidedKN0X
+Name: CordCtrl
+AntiFeatures:
+  NonFreeNet:
+    en-US: Talks to Discord, a proprietary service. Discord's terms don't allow third-party clients.
+
+# SHA-256 of the release signing certificate. APKs signed by any other key are
+# rejected and nothing is published (scripts/add_apk.py and fdroid update).
+AllowedAPKSigningKeys:
+- 3920809f98e62b8956a2b32f50845cd32fa408ac9273646b4537243e7ce322dc

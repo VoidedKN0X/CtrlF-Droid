@@ -10,6 +10,7 @@ VoidedKN0X/CameraCtrl
 VoidedKN0X/ChatCtrl
 VoidedKN0X/ClockCtrl
 VoidedKN0X/ContactCtrl
+VoidedKN0X/CordCtrl
 VoidedKN0X/CraftyCtrl
 VoidedKN0X/DateCtrl
 VoidedKN0X/DiagCtrl
