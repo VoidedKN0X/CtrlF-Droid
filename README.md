@@ -36,18 +36,18 @@ F-Droid is an app store for free and open-source Android apps. You don't need a 
 | [AdCtrl](https://github.com/VoidedKN0X/AdCtrl) | Control your AdGuard Home DNS server |
 | [ArrCtrl](https://github.com/VoidedKN0X/ArrCtrl) | Radarr, Sonarr, Prowlarr, Bazarr, qBittorrent, autobrr and Cleanuparr in one app |
 | [AskCtrl](https://github.com/VoidedKN0X/AskCtrl) | Chat with Claude, OpenAI and your own AI servers, with your own keys |
-| [AuthCtrl](https://github.com/VoidedKN0X/AuthCtrl) | Offline two-factor authenticator with an encrypted, Aegis-compatible vault |
+| [AuthCtrl](https://github.com/VoidedKN0X/AuthCtrl) | Offline two-factor authenticator with an encrypted vault |
 | [BeamCtrl](https://github.com/VoidedKN0X/BeamCtrl) | TV remote for phones with an IR blaster |
 | [BinCtrl](https://github.com/VoidedKN0X/BinCtrl) | Waste collection calendar for Belgium, with reminders |
-| [CallCtrl](https://github.com/VoidedKN0X/CallCtrl) | Offline phone app: dialer, call history and call screen |
+| [CallCtrl](https://github.com/VoidedKN0X/CallCtrl) | Phone app: dialer, call history and in-call screen |
 | [CameraCtrl](https://github.com/VoidedKN0X/CameraCtrl) | Private camera with RAW (DNG) on every lens |
 | [ChatCtrl](https://github.com/VoidedKN0X/ChatCtrl) | Matrix chat client for matrix.org and self-hosted Synapse |
-| [ClockCtrl](https://github.com/VoidedKN0X/ClockCtrl) | Offline alarms, world clock, timers and stopwatch |
-| [ContactCtrl](https://github.com/VoidedKN0X/ContactCtrl) | Offline contacts app for your phone and sync accounts |
+| [ClockCtrl](https://github.com/VoidedKN0X/ClockCtrl) | Alarms, timers, stopwatch and world clock |
+| [ContactCtrl](https://github.com/VoidedKN0X/ContactCtrl) | Contacts: browse, edit, import and export |
 | [CordCtrl](https://github.com/VoidedKN0X/CordCtrl) | Unofficial, native Discord client |
 | [CraftyCtrl](https://github.com/VoidedKN0X/CraftyCtrl) | Manage Minecraft servers on Crafty Controller |
-| [DateCtrl](https://github.com/VoidedKN0X/DateCtrl) | Offline calendar for your phone and sync accounts |
-| [DiagCtrl](https://github.com/VoidedKN0X/DiagCtrl) | Offline phone tests and PDF reports for repairs and resale |
+| [DateCtrl](https://github.com/VoidedKN0X/DateCtrl) | Calendar for the calendars on your phone and your accounts |
+| [DiagCtrl](https://github.com/VoidedKN0X/DiagCtrl) | Offline phone tests and reports |
 | [DocCtrl](https://github.com/VoidedKN0X/DocCtrl) | Private, offline viewer for PDFs, e-books and comics |
 | [FilesCtrl](https://github.com/VoidedKN0X/FilesCtrl) | File manager with NFS, SMB, SFTP, FTP and WebDAV |
 | [FluxCtrl](https://github.com/VoidedKN0X/FluxCtrl) | Native Fluxer chat client with voice and video calls |
@@ -56,29 +56,29 @@ F-Droid is an app store for free and open-source Android apps. You don't need a 
 | [HomeCtrl](https://github.com/VoidedKN0X/HomeCtrl) | Native app for your Home Assistant |
 | [ImmichCtrl](https://github.com/VoidedKN0X/ImmichCtrl) | Photos and backup for your Immich server |
 | [JellyCtrl](https://github.com/VoidedKN0X/JellyCtrl) | Movies, shows, music and Live TV from Jellyfin |
-| [LijnCtrl](https://github.com/VoidedKN0X/LijnCtrl) | Live De Lijn bus and tram departures for your stops |
+| [LijnCtrl](https://github.com/VoidedKN0X/LijnCtrl) | Live De Lijn bus and tram departures |
 | [LinkCtrl](https://github.com/VoidedKN0X/LinkCtrl) | Connect your phone and computer (KDE Connect) |
 | [LumenCtrl](https://github.com/VoidedKN0X/LumenCtrl) | Private, offline photo and video editor |
-| [MailCtrl](https://github.com/VoidedKN0X/MailCtrl) | Email for Gmail, Proton Mail and any IMAP account |
+| [MailCtrl](https://github.com/VoidedKN0X/MailCtrl) | Email for Gmail and Proton Mail |
 | [MapsCtrl](https://github.com/VoidedKN0X/MapsCtrl) | Private, offline maps and navigation |
 | [MemoCtrl](https://github.com/VoidedKN0X/MemoCtrl) | Notes on your Memos server |
 | [NaviCtrl](https://github.com/VoidedKN0X/NaviCtrl) | Music player for Navidrome servers |
 | [PaperCtrl](https://github.com/VoidedKN0X/PaperCtrl) | Scan and browse documents on Paperless-ngx |
 | [PrintCtrl](https://github.com/VoidedKN0X/PrintCtrl) | Bambu Lab printers through Bambuddy, and Spoolman spools |
 | [ProxCtrl](https://github.com/VoidedKN0X/ProxCtrl) | Manage your Proxmox VE server |
-| [RecorderCtrl](https://github.com/VoidedKN0X/RecorderCtrl) | Offline voice recorder with private storage |
+| [RecorderCtrl](https://github.com/VoidedKN0X/RecorderCtrl) | Private, offline voice recorder |
 | [ReelCtrl](https://github.com/VoidedKN0X/ReelCtrl) | Video and music player for the files on your phone and network streams |
 | [RideCtrl](https://github.com/VoidedKN0X/RideCtrl) | Offline maintenance, fuel and mod log for your vehicles |
 | [SeerrCtrl](https://github.com/VoidedKN0X/SeerrCtrl) | Request movies and shows on Seerr / Jellyseerr |
 | [SendCtrl](https://github.com/VoidedKN0X/SendCtrl) | Send files and text to nearby devices with LocalSend |
-| [ShutterCtrl](https://github.com/VoidedKN0X/ShutterCtrl) | Wi-Fi remote and photo transfer for Canon cameras |
+| [ShutterCtrl](https://github.com/VoidedKN0X/ShutterCtrl) | Remote control and photo transfer for Canon cameras |
 | [SkyCtrl](https://github.com/VoidedKN0X/SkyCtrl) | Weather, air quality, pollen and warnings for your places |
 | [SoundCtrl](https://github.com/VoidedKN0X/SoundCtrl) | JBL headphones and speakers, without the account |
 | [SumCtrl](https://github.com/VoidedKN0X/SumCtrl) | Offline calculator, unit converter and work tools |
 | [SynapseCtrl](https://github.com/VoidedKN0X/SynapseCtrl) | Administer your Matrix Synapse server |
-| [TalkCtrl](https://github.com/VoidedKN0X/TalkCtrl) | Cardo intercom settings, FM radio and firmware updates |
-| [TapoCtrl](https://github.com/VoidedKN0X/TapoCtrl) | Tapo plugs and bulbs on your home network |
-| [TextCtrl](https://github.com/VoidedKN0X/TextCtrl) | Texts and picture messages (SMS and MMS), with no internet |
+| [TalkCtrl](https://github.com/VoidedKN0X/TalkCtrl) | Cardo intercom settings, radio and updates |
+| [TapoCtrl](https://github.com/VoidedKN0X/TapoCtrl) | Tapo plugs, bulbs and cameras on your home network |
+| [TextCtrl](https://github.com/VoidedKN0X/TextCtrl) | Private SMS and MMS messaging |
 | [TrueCtrl](https://github.com/VoidedKN0X/TrueCtrl) | Monitor and manage your TrueNAS server |
 | [TubeCtrl](https://github.com/VoidedKN0X/TubeCtrl) | YouTube without ads, with SponsorBlock, Return YouTube Dislike and DeArrow |
 | [VaultCtrl](https://github.com/VoidedKN0X/VaultCtrl) | Bitwarden and Vaultwarden password manager |
