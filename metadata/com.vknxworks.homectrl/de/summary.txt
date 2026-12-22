@@ -1,1 +1,1 @@
-Native App für dein Home Assistant
+Dein ganzes Home Assistant in einer nativen App

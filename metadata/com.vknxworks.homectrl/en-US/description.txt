@@ -1,21 +1,17 @@
-A native app for your Home Assistant: your own dashboards drawn natively (no web view), every entity's controls, history, Activity, Assist, and Home Assistant's notifications on your phone, without Google services.
+Your whole Home Assistant in a native app: every dashboard and card, settings, add-ons and automations, with an encrypted sign-in, an app lock and Home Assistant's notifications on your phone, without Google services.
 
-* Sign in to one or several servers with a local and a remote address, through the browser (also with two-factor codes) or with a long-lived access token; self-signed certificates only after you confirm their fingerprint
-* Live states over Home Assistant's WebSocket API, with areas, floors and devices
-* Home Assistant's layout: the drawer with your sidebar, view tabs, subviews and the ⋮ menu
-* Your dashboards: sections in Home Assistant's grid, masonry and panel views, badges, visibility rules, and tile, entities, button, glance, heading, gauge, graphs, thermostat, light, media, weather, alarm, area, picture, markdown, to-do, calendar, stack and conditional cards
-* Custom cards drawn natively: the Bambu Lab printer and AMS cards, the Chromecast with Google TV remote, the universal remote and the vacuum map card
-* The Overview Home Assistant generates, and HomeCtrl's own layout by area with favourites
-* Details for every entity: the brightness slider, the circular thermostat, colours, covers, media, locks (asking first), alarm panels, vacuums, helpers, live camera streams, weather forecasts, history, attributes and logbook
-* Search, Assist, Activity, History, Energy, Media, To-do lists, Calendar, Map and Notifications
-* In the background, per server: Home Assistant's notifications, events, this phone as a notify target over Home Assistant's own push channel, and battery sensors
-* App lock with PIN and fingerprint (your sign-in sealed with it), private notifications, hide in screenshots and recent apps, settings backup
-* English, Dutch, French and German, following your phone's language
+HomeCtrl shows Home Assistant's own pages, straight from your server, in a locked-down web view inside a native shell. Everything Home Assistant can do is there, and it feels like an app.
 
-Permissions: network (your own servers only), notifications (only when you turn them on), a foreground service and start at boot (only for the background connections you turn on), biometrics (optional fingerprint unlock) and hiding other apps' floating windows over the lock screen. Needs Android 15 or newer on a 64-bit ARM phone.
+* All of Home Assistant: your dashboards with every card (also custom cards such as Mushroom), cameras, Energy, Map, History, Assist and all of Settings
+* Feels native: no address bar, no login page after the first sign-in, a start screen in your theme's colours, system bars that follow Home Assistant's theme, Back closes dialogs, no reload when you rotate or unlock
+* Sign in once on Home Assistant's own page (also with two-factor codes) or with a long-lived access token; the sign-in is kept encrypted with a key in the phone's secure hardware
+* Several servers, each with a local and a remote address; HomeCtrl uses the one that answers
+* Self-signed certificates only after you confirm their fingerprint
+* Locked down: only your server's addresses can fill the screen or get your sign-in; other websites open in your browser; pages can't read files; the location is always refused
+* Downloads go to the Downloads folder; the camera and microphone are asked for only when a page of your Home Assistant wants them
+* In the background, opt-in per server: Home Assistant's notifications, events, this phone as a notify target with action buttons (over Home Assistant's own connection, no Google), and battery sensors
+* Easy on the battery: off screen the page closes its connection and its timers stop
+* App lock with a PIN and optional fingerprint, private notifications, settings backup
+* English, Dutch, French and German
 
-Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. Notifications come straight from your Home Assistant, so they work the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
-
-Telemetry-free: no analytics, crash reporting, usage stats or tracking of any kind. HomeCtrl only connects to the Home Assistant servers you add.
-
-Open source and built in the open: HomeCtrl is a one-person project by VoidedKN0X, much of it written with the help of AI (Claude). Every release is built from the public code by GitHub Actions, checked by unit tests on every build, and signed with the same key. Not made by or affiliated with Home Assistant.
+No analytics, no tracking. What your own dashboards embed from other websites is loaded without your sign-in.

@@ -1,21 +1,17 @@
-Une application native pour votre Home Assistant : vos propres tableaux de bord dessinés nativement (sans vue web), les commandes de chaque entité, l'historique, l'Activité, Assist, et les notifications de Home Assistant sur votre téléphone, sans services Google.
+Tout votre Home Assistant dans une app native : chaque tableau de bord et chaque carte, les paramètres, les modules complémentaires et les automatisations, avec une connexion chiffrée, un verrouillage de l'app et les notifications de Home Assistant sur votre téléphone, sans services Google.
 
-* Connectez-vous à un ou plusieurs serveurs avec une adresse locale et une adresse distante, par le navigateur (aussi avec des codes à deux facteurs) ou avec un jeton d'accès longue durée ; certificats auto-signés seulement après confirmation de leur empreinte
-* États en direct par l'API WebSocket de Home Assistant, avec pièces, étages et appareils
-* La disposition de Home Assistant : le tiroir avec votre barre latérale, les onglets de vues, les sous-vues et le menu ⋮
-* Vos tableaux de bord : sections dans la grille de Home Assistant, vues maçonnerie et panneau, badges, règles de visibilité, et cartes tuile, entités, bouton, aperçu, titre, jauge, graphiques, thermostat, lumière, média, météo, alarme, pièce, image, markdown, liste de tâches, calendrier, pile et conditionnelle
-* Cartes personnalisées dessinées nativement : les cartes d'imprimante et d'AMS Bambu Lab, la télécommande Chromecast avec Google TV, la télécommande universelle et la carte de plan d'aspirateur
-* La Vue d'ensemble générée par Home Assistant, et la disposition propre à HomeCtrl par pièce avec favoris
-* Détails de chaque entité : le curseur de luminosité, le thermostat circulaire, les couleurs, les volets, les médias, les serrures (avec confirmation), les alarmes, les aspirateurs, les entrées, les flux de caméra en direct, les prévisions météo, l'historique, les attributs et le journal
-* Recherche, Assist, Activité, Historique, Énergie, Médias, Listes de tâches, Calendrier, Carte et Notifications
-* En arrière-plan, par serveur : les notifications de Home Assistant, les événements, ce téléphone comme cible de notification par le canal push de Home Assistant, et les capteurs de batterie
-* Verrouillage de l'app par code PIN et empreinte (votre connexion chiffrée avec lui), notifications privées, masquage dans les captures d'écran et les apps récentes, sauvegarde des réglages
-* Anglais, néerlandais, français et allemand, selon la langue du téléphone
+HomeCtrl affiche les propres pages de Home Assistant, directement depuis votre serveur, dans une vue web verrouillée au sein d'une coque native. Tout ce que Home Assistant sait faire est là, et cela se comporte comme une app.
 
-Autorisations : réseau (vos propres serveurs uniquement), notifications (seulement si vous les activez), un service de premier plan et le démarrage au lancement du téléphone (seulement pour les connexions en arrière-plan que vous activez), biométrie (empreinte facultative) et masquage des fenêtres flottantes d'autres apps au-dessus de l'écran de verrouillage. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+* Tout Home Assistant : vos tableaux de bord avec chaque carte (aussi les cartes personnalisées comme Mushroom), les caméras, Énergie, Carte, Historique, Assist et tous les paramètres
+* Comme une app native : pas de barre d'adresse, pas de page de connexion après la première fois, un écran de démarrage aux couleurs de votre thème, des barres système qui suivent le thème de Home Assistant, Retour ferme les dialogues, pas de rechargement en tournant ou en déverrouillant
+* Une seule connexion, sur la propre page de Home Assistant (aussi avec codes à deux facteurs) ou avec un jeton d'accès longue durée ; elle est conservée chiffrée avec une clé dans le matériel sécurisé du téléphone
+* Plusieurs serveurs, chacun avec une adresse locale et une adresse distante ; HomeCtrl utilise celle qui répond
+* Certificats auto-signés seulement après confirmation de leur empreinte
+* Verrouillé : seules les adresses de votre serveur peuvent remplir l'écran ou recevoir votre connexion ; les autres sites s'ouvrent dans votre navigateur ; les pages ne peuvent pas lire de fichiers ; la position est toujours refusée
+* Les téléchargements vont dans le dossier Téléchargements ; la caméra et le micro ne sont demandés que lorsqu'une page de votre Home Assistant en a besoin
+* En arrière-plan, à activer par serveur : notifications de Home Assistant, événements, ce téléphone comme cible de notification avec boutons d'action (par la propre connexion de Home Assistant, sans Google) et capteurs de batterie
+* Économe : hors écran, la page ferme sa connexion et ses minuteries s'arrêtent
+* Verrouillage par code PIN et empreinte en option, notifications privées, sauvegarde des paramètres
+* Français, anglais, néerlandais et allemand
 
-Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Les notifications viennent directement de votre Home Assistant et fonctionnent donc de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
-
-Sans télémétrie : aucune analyse, aucun rapport de plantage, aucune statistique d'utilisation ni aucun suivi. HomeCtrl se connecte uniquement aux serveurs Home Assistant que vous ajoutez.
-
-Open source et construit au grand jour : HomeCtrl est un projet individuel de VoidedKN0X, en grande partie écrit avec l'aide de l'IA (Claude). Chaque version est construite à partir du code public par GitHub Actions, vérifiée par des tests unitaires à chaque build et signée avec la même clé. Ni conçu par Home Assistant ni affilié à Home Assistant.
+Pas d'analyse, pas de pistage. Ce que vos propres tableaux de bord intègrent d'autres sites est chargé sans votre connexion.

@@ -53,7 +53,7 @@ F-Droid is an app store for free and open-source Android apps. You don't need a 
 | [FluxCtrl](https://github.com/VoidedKN0X/FluxCtrl) | Native Fluxer chat client with voice and video calls |
 | [FrigateCtrl](https://github.com/VoidedKN0X/FrigateCtrl) | Watch and review your Frigate NVR cameras |
 | [GalleryCtrl](https://github.com/VoidedKN0X/GalleryCtrl) | Private, offline gallery with an encrypted vault |
-| [HomeCtrl](https://github.com/VoidedKN0X/HomeCtrl) | Native app for your Home Assistant |
+| [HomeCtrl](https://github.com/VoidedKN0X/HomeCtrl) | Your whole Home Assistant in a native app |
 | [ImmichCtrl](https://github.com/VoidedKN0X/ImmichCtrl) | Photos and backup for your Immich server |
 | [JellyCtrl](https://github.com/VoidedKN0X/JellyCtrl) | Movies, shows, music and Live TV from Jellyfin |
 | [LijnCtrl](https://github.com/VoidedKN0X/LijnCtrl) | Live De Lijn bus and tram departures |
