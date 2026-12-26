@@ -126,10 +126,21 @@ A mirror is a second address serving an exact copy of the signed repo. Store app
 4. **Check it** from any machine: `python mirror_sync.py --check "https://<your host>/fdroid/repo?fingerprint=<fingerprint>"`.
 5. **List it in the repo:** create `config/mirrors.yml` in this repo with one line, `- https://<your host>/fdroid`, and push. The next run puts the mirror in the signed index (store apps pick it up on their next refresh) and from then on checks it after every publish, as a warning only, since the mirror syncs on its own schedule. To stop using a mirror, delete the line (or the file); keep the mirror running for a few days after that, until store apps have refreshed.
 
+## Privacy
+
+- **The website** has no scripts, cookies, analytics or trackers, and its pages load their pictures and styles from the same address only.
+- **GitHub hosts it.** The website, the repo index and the APKs are on GitHub Pages, so GitHub sees the IP address of whoever opens a page, refreshes the repo or downloads an app, and which file was asked for. What GitHub does with that is in its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+- **No accounts.** You don't sign in to use this repo, and nothing in the update run counts or stores who uses it.
+- **Your store app** decides how often it asks the repo for updates. What each Ctrl app itself connects to is in the Privacy section of that app's README.
+
+## Security
+
+Found a security problem in this repo? Please don't open a public issue: [report it privately](https://github.com/VoidedKN0X/CtrlF-Droid/security/advisories/new). For a problem in one of the apps, use that app's own repo. [SECURITY.md](SECURITY.md) says what counts and how the repo is protected.
+
 ## Support
 
 The Ctrl apps are free and open source. If they're useful to you, you can [support development on GitHub Sponsors](https://github.com/sponsors/VoidedKN0X).
 
-A problem with an app? Open an issue in that app's repo. A security problem? Please report it privately; see [SECURITY.md](SECURITY.md).
+A problem with an app? Open an issue in that app's repo.
 
 The Ctrl apps are independent and aren't made by or affiliated with the projects whose servers they connect to.
