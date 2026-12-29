@@ -19,7 +19,7 @@ Een volledige muziekspeler voor zelfgehoste Navidrome-servers, of voor muziek op
 * App-vergrendeling met eigen pincode en vingerafdruk (de muziek speelt door), Verbergen in screenshots en Verbergen in recente apps
 * Engels en Nederlands, volgens de taal van je telefoon
 
-NaviCtrl praat alleen met je eigen Navidrome-server, en met LRCLIB voor songteksten die je server niet heeft (alleen de titel, artiest, album en lengte van het nummer). Muziek op je telefoon gaat nooit online. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
+NaviCtrl praat alleen met je eigen Navidrome-server, met een internetradiozender waar je op tikt, en, als je dat aanzet, met LRCLIB voor songteksten die je server niet heeft (alleen de titel, artiest, album en lengte van het nummer). Muziek op je telefoon gaat nooit online. Vereist Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 

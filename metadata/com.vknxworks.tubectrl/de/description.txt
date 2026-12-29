@@ -14,6 +14,6 @@ Berechtigungen: Netzwerk, Wiedergabe im Hintergrund (Vordergrunddienst, Wakelock
 
 Google-frei: keine Google-Play-Dienste, Firebase oder ML Kit; es spricht mit YouTube (und nur wenn du dich anmeldest, mit Googles Anmeldung). Der Player ist AndroidX Media3.
 
-Ohne Telemetrie: keine Analysen, Absturzberichte oder Tracking. SponsorBlock und DeArrow bekommen nur ein vierstelliges Hash-Präfix einer Video-ID.
+Ohne Telemetrie: keine Analysen, Absturzberichte oder Tracking. SponsorBlock und DeArrow werden nur mit einem vierstelligen Hash-Präfix einer Video-ID gefragt. Mit DeArrow-Vorschaubildern (aus, bis du sie einschaltest) bekommt DeArrows Bildserver die ID des Videos.
 
 Quelloffen und öffentlich gebaut: ein Ein-Personen-Projekt von VoidedKN0X, größtenteils mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

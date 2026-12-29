@@ -21,6 +21,6 @@ Permissions: internet and network state (Discord only), notifications, a foregro
 
 Google-free: no Google Play services, Firebase or other Google libraries. Notifications don't need Google either.
 
-Telemetry-free: no analytics, crash reports, usage statistics or tracking of any kind. CordCtrl talks to nobody but Discord.
+Telemetry-free: no analytics, crash reports, usage statistics or tracking of any kind. CordCtrl talks to nobody but Discord, and to hCaptcha when Discord asks for a CAPTCHA.
 
 Open source and built in the open: CordCtrl is a one-person project by VoidedKN0X, much of it written with the help of AI (Claude). Every release is built from the public code by GitHub Actions, its Discord protocol and markdown are checked by unit tests in every build, and it's signed with the same key.

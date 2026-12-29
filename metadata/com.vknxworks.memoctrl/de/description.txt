@@ -18,7 +18,7 @@ Eine App für selbst gehostete Memos-Server: halte Gedanken, Links und To-dos fe
 * App-Sperre mit eigener PIN und Fingerabdruck, In Screenshots ausblenden und In letzten Apps ausblenden
 * Englisch und Niederländisch, je nach Sprache deines Handys
 
-MemoCtrl spricht nur mit deinem eigenen Memos-Server, dazu openstreetmap.org für die Karte in Orte, wenn du sie einschaltest. Dein Standort wird nur gelesen, wenn du bei einem Memo auf Aktuellen Standort verwenden tippst. Benötigt Memos 0.21 oder 0.27 bis 0.31 (oder keinen Server) und Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
+MemoCtrl spricht nur mit deinem eigenen Memos-Server, dazu mit openstreetmap.org für die Karte in Orte und mit anderen Websites für deren Bilder, jeweils nur, wenn du das einschaltest. Dein Standort wird nur gelesen, wenn du bei einem Memo auf Aktuellen Standort verwenden tippst. Benötigt Memos 0.21 oder 0.27 bis 0.31 (oder keinen Server) und Android 15 oder neuer auf einem 64-Bit-ARM-Handy.
 
 Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie. Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
 

@@ -18,7 +18,7 @@ An app for self-hosted Memos servers: capture thoughts, links and to-dos like tw
 * App lock with its own PIN and fingerprint, Hide in screenshots and Hide in recent apps
 * English and Dutch, following your phone's language
 
-MemoCtrl only talks to your own Memos server, plus openstreetmap.org for the Places map if you turn that on. Your location is only read when you tap Use current location on a memo. Needs Memos 0.21 or 0.27 to 0.31 (or no server), and Android 15 or newer on a 64-bit ARM phone.
+MemoCtrl only talks to your own Memos server, plus openstreetmap.org for the Places map and other websites for their pictures, each only if you turn that on. Your location is only read when you tap Use current location on a memo. Needs Memos 0.21 or 0.27 to 0.31 (or no server), and Android 15 or newer on a 64-bit ARM phone.
 
 Google-free and de-Googled: no Google Play services, Firebase or other Google services, and the app never contacts Google. It works the same on de-Googled phones (GrapheneOS, CalyxOS, /e/OS, LineageOS without Google apps).
 

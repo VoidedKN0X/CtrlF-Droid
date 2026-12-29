@@ -22,6 +22,6 @@ Berechtigungen: Internet (deine Mailserver), Netzwerkstatus, Benachrichtigungen 
 
 Google-frei: keine Google Play-Dienste, kein Firebase und keine anderen Google-Dienste, und die App kontaktiert Google nie (außer den Mailservern von Gmail, wenn du ein Gmail-Konto hinzufügst). Sie funktioniert genauso auf Handys ohne Google (GrapheneOS, CalyxOS, /e/OS, LineageOS ohne Google-Apps).
 
-Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. MailCtrl verbindet sich nur mit deinen eigenen Mailservern (IMAP und SMTP), mit deiner eigenen ntfy-Adresse, wenn du einen Test sendest, und mit der Maildomain eines Kontakts, wenn du für einen fehlenden OpenPGP-Schlüssel auf Nachschlagen tippst. Es gibt keinen MailCtrl-Server und keine Online-Suche nach Servereinstellungen.
+Ohne Telemetrie: keine Analysen, Absturzberichte, Nutzungsstatistiken oder Tracking jeglicher Art. MailCtrl verbindet sich nur mit deinen eigenen Mailservern (IMAP und SMTP), mit anderen Websites, wenn die Bilder einer Nachricht geladen werden, mit deiner eigenen ntfy-Adresse, wenn du einen Test sendest, und mit der Maildomain eines Kontakts, wenn du für einen fehlenden OpenPGP-Schlüssel auf Nachschlagen tippst. Es gibt keinen MailCtrl-Server und keine Online-Suche nach Servereinstellungen.
 
 Open Source und öffentlich gebaut: MailCtrl ist ein Ein-Personen-Projekt von VoidedKN0X, zu einem großen Teil mit Hilfe von KI (Claude) geschrieben. Jede Version wird von GitHub Actions aus dem öffentlichen Code gebaut und mit demselben Schlüssel signiert.

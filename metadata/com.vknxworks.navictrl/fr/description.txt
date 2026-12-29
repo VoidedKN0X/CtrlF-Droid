@@ -19,7 +19,7 @@ Un lecteur de musique complet pour les serveurs Navidrome auto-hébergés, ou po
 * Verrouillage avec son propre code PIN et empreinte digitale (la musique continue), Masquer dans les captures d'écran et Masquer dans les applications récentes
 * Anglais et néerlandais, selon la langue de votre téléphone
 
-NaviCtrl ne communique qu'avec votre propre serveur Navidrome, et avec LRCLIB pour les paroles que votre serveur n'a pas (seulement le titre, l'artiste, l'album et la durée du morceau). La musique du téléphone ne va jamais en ligne. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
+NaviCtrl ne communique qu'avec votre propre serveur Navidrome, avec une station de radio Internet que vous touchez et, si vous l'activez, avec LRCLIB pour les paroles que votre serveur n'a pas (seulement le titre, l'artiste, l'album et la durée du morceau). La musique du téléphone ne va jamais en ligne. Nécessite Android 15 ou plus récent sur un téléphone ARM 64 bits.
 
 Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
 

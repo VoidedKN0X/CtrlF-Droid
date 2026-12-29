@@ -14,6 +14,6 @@ Autorisations : réseau, lecture en arrière-plan (service de premier plan, wake
 
 Sans Google : pas de services Google Play, Firebase ni ML Kit ; l'appli communique avec YouTube (et, seulement si vous vous connectez, avec la connexion Google). Le lecteur est AndroidX Media3.
 
-Sans télémétrie : ni statistiques, ni rapports de plantage, ni pistage. SponsorBlock et DeArrow ne reçoivent qu'un préfixe de hachage de quatre caractères de l'ID de la vidéo.
+Sans télémétrie : ni statistiques, ni rapports de plantage, ni pistage. SponsorBlock et DeArrow ne sont interrogés qu'avec un préfixe de hachage de quatre caractères de l'ID de la vidéo. Avec les miniatures DeArrow (désactivées tant que vous ne les activez pas), le serveur d'images de DeArrow reçoit l'ID de la vidéo.
 
 Libre et construit en public : un projet individuel de VoidedKN0X, en grande partie écrit avec l'aide d'une IA (Claude). Chaque version est construite à partir du code public par GitHub Actions et signée avec la même clé.

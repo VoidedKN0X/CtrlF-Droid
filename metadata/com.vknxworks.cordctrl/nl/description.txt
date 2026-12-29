@@ -21,6 +21,6 @@ Rechten: internet en netwerkstatus (alleen Discord), meldingen, een voorgronddie
 
 Zonder Google: geen Google Play-services, Firebase of andere Google-bibliotheken. Ook meldingen hebben Google niet nodig.
 
-Zonder telemetrie: geen analyses, crashrapporten, gebruiksstatistieken of tracking van welke soort ook. CordCtrl praat met niemand behalve Discord.
+Zonder telemetrie: geen analyses, crashrapporten, gebruiksstatistieken of tracking van welke soort ook. CordCtrl praat met niemand behalve Discord, en met hCaptcha als Discord om een CAPTCHA vraagt.
 
 Open source en openlijk gemaakt: CordCtrl is een eenmansproject van VoidedKN0X, grotendeels geschreven met hulp van AI (Claude). Elke versie wordt door GitHub Actions gebouwd uit de openbare code, het Discord-protocol en de markdown worden bij elke build door unittests gecontroleerd, en elke versie is met dezelfde sleutel ondertekend.

@@ -22,6 +22,6 @@ Toestemmingen: internet (je mailservers), netwerkstatus, meldingen (nieuwe mail)
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google (behalve met de mailservers van Gmail zelf, als je een Gmail-account toevoegt). Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 
-Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. MailCtrl maakt alleen verbinding met je eigen mailservers (IMAP en SMTP), met je eigen ntfy-adres als je een test verstuurt, en met het maildomein van een contact als je op Opzoeken tikt voor een ontbrekende OpenPGP-sleutel. Er is geen MailCtrl-server en serverinstellingen worden niet online opgezocht.
+Zonder telemetrie: geen analytics, crashrapporten, gebruiksstatistieken of tracking van welke aard ook. MailCtrl maakt alleen verbinding met je eigen mailservers (IMAP en SMTP), met andere websites wanneer de afbeeldingen van een bericht geladen worden, met je eigen ntfy-adres als je een test verstuurt, en met het maildomein van een contact als je op Opzoeken tikt voor een ontbrekende OpenPGP-sleutel. Er is geen MailCtrl-server en serverinstellingen worden niet online opgezocht.
 
 Open source en openlijk gebouwd: MailCtrl is een eenmansproject van VoidedKN0X, voor een groot deel geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions gebouwd uit de openbare code en met dezelfde sleutel ondertekend.

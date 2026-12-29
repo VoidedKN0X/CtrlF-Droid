@@ -14,6 +14,6 @@ Machtigingen: netwerk, afspelen op de achtergrond (voorgrondservice, wakelock), 
 
 Zonder Google: geen Google Play-services, Firebase of ML Kit; het praat met YouTube (en alleen als je je aanmeldt, met Google's aanmelding). De speler is AndroidX Media3.
 
-Zonder telemetrie: geen analyses, crashrapporten of tracking. SponsorBlock en DeArrow krijgen alleen een hashvoorvoegsel van vier tekens van een video-ID.
+Zonder telemetrie: geen analyses, crashrapporten of tracking. SponsorBlock en DeArrow worden alleen met een hashvoorvoegsel van vier tekens van een video-ID gevraagd. Met DeArrow-miniaturen aan (uit tot je ze aanzet) krijgt de afbeeldingsserver van DeArrow de ID van de video.
 
 Open source en openlijk gebouwd: een eenmansproject van VoidedKN0X, grotendeels geschreven met hulp van AI (Claude). Elke release wordt door GitHub Actions uit de openbare code gebouwd en met dezelfde sleutel ondertekend.

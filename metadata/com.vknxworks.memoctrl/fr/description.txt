@@ -18,7 +18,7 @@ Une application pour les serveurs Memos auto-hébergés : notez idées, liens et
 * Verrouillage avec son propre code PIN et empreinte digitale, Masquer dans les captures d'écran et Masquer dans les applications récentes
 * Anglais et néerlandais, selon la langue de votre téléphone
 
-MemoCtrl ne communique qu'avec votre propre serveur Memos, plus openstreetmap.org pour la carte de Lieux si vous l'activez. Votre position n'est lue que quand vous touchez Utiliser la position actuelle sur un mémo. Nécessite Memos 0.21 ou 0.27 à 0.31 (ou aucun serveur), et Android 15 ou plus récent sur un téléphone ARM 64 bits.
+MemoCtrl ne communique qu'avec votre propre serveur Memos, plus openstreetmap.org pour la carte de Lieux et d'autres sites web pour leurs images, chacun seulement si vous l'activez. Votre position n'est lue que quand vous touchez Utiliser la position actuelle sur un mémo. Nécessite Memos 0.21 ou 0.27 à 0.31 (ou aucun serveur), et Android 15 ou plus récent sur un téléphone ARM 64 bits.
 
 Sans Google : pas de services Google Play, de Firebase ni d'autres services Google, et l'application ne contacte jamais Google. Elle fonctionne de la même façon sur les téléphones sans Google (GrapheneOS, CalyxOS, /e/OS, LineageOS sans applications Google).
 

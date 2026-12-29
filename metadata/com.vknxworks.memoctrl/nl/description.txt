@@ -18,7 +18,7 @@ Een app voor zelfgehoste Memos-servers: noteer gedachten, links en to-do's alsof
 * App-vergrendeling met eigen pincode en vingerafdruk, Verbergen in screenshots en Verbergen in recente apps
 * Engels en Nederlands, volgens de taal van je telefoon
 
-MemoCtrl praat alleen met je eigen Memos-server, plus openstreetmap.org voor de kaart in Plaatsen als je die aanzet. Je locatie wordt alleen gelezen als je bij een memo op Huidige locatie gebruiken tikt. Vereist Memos 0.21 of 0.27 tot 0.31 (of geen server), en Android 15 of nieuwer op een 64-bit ARM-telefoon.
+MemoCtrl praat alleen met je eigen Memos-server, plus openstreetmap.org voor de kaart in Plaatsen en andere websites voor hun afbeeldingen, elk alleen als je dat aanzet. Je locatie wordt alleen gelezen als je bij een memo op Huidige locatie gebruiken tikt. Vereist Memos 0.21 of 0.27 tot 0.31 (of geen server), en Android 15 of nieuwer op een 64-bit ARM-telefoon.
 
 Google-vrij en de-Googled: geen Google Play-services, Firebase of andere Google-diensten, en de app neemt nooit contact op met Google. Hij werkt net zo op telefoons zonder Google (GrapheneOS, CalyxOS, /e/OS, LineageOS zonder Google-apps).
 
